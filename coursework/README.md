@@ -41,9 +41,9 @@ python -m streamlit run app/dashboard.py
 
 Хакатонная документация указывает Claude Code, ChatGPT и Codex. При подготовке курсовых материалов Codex последовательно выполнял роли проверяющего и автора: применил [собственный SKILL.md](SKILL.md), собрал [таблицу сверки](evidence_check.md), затем использовал результаты в презентации и отчёте. Это две роли в одном диалоге.
 
-При проверке приложения использован [DeepWiki MCP](https://mcp.deepwiki.com/mcp). `ask_wiki_question` для `streamlit/streamlit` подтвердил, что новый сеанс сбрасывает значения полей. Ответ сверили с [документацией Streamlit](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state#caveats-and-limitations) и проверкой AppTest. [Журнал вызова](A2_deepwiki.png), [запрос и ответ](deepwiki_receipt.json).
+При проверке приложения использован [DeepWiki MCP](https://mcp.deepwiki.com/mcp). `ask_wiki_question` для `streamlit/streamlit` подтвердил, что новый сеанс сбрасывает значения полей. Ответ сверили с [документацией Streamlit](https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state#caveats-and-limitations) и проверкой AppTest. [Запрос и ответ](deepwiki_receipt.json). Ниже — скриншот повторного вызова из MCP Inspector от 2 декабря 2026 года.
 
-![Журнал вызова DeepWiki MCP и результат](A2_deepwiki.png)
+![Вызов ask_wiki_question и ответ DeepWiki в MCP Inspector](A2_deepwiki.png)
 
 Для учебной проверки использован [Microsoft Learn MCP](https://learn.microsoft.com/api/mcp). `microsoft_docs_search` нашёл материал о Git, `microsoft_docs_fetch` открыл страницу. Вызовы выполнены отдельно при подготовке курсовой. Логистика от этого сервера не зависит. [Скриншот журнала](A2_mcp.png) и [параметры вызовов](mcp_receipt.json).
 

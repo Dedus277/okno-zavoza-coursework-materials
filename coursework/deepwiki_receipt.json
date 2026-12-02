@@ -17,5 +17,19 @@
   "verification": {
     "official": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state#caveats-and-limitations",
     "local": "ca89076. Новый AppTest-сеанс сбросил поля, повторный выбор 2019 вернул прежние результаты."
+  },
+  "inspector_verification": {
+    "date": "2026-12-02",
+    "client": "MCP Inspector 2.13.0",
+    "server": "https://mcp.deepwiki.com/mcp",
+    "method": "tools/call",
+    "tool": "ask_wiki_question",
+    "arguments": {
+      "repoName": "streamlit/streamlit",
+      "question": "When a browser tab reloads, do Streamlit widget values in st.session_state survive? Answer in two short sentences and cite the official Session State docs."
+    },
+    "visible_server_response": "No—widget values in `st.session_state` are session-bound, and a full tab reload creates a new session, so those values do not survive. The official [Session State documentation](https://docs.streamlit.io/develop/concepts/architecture/session-state) describes session state as temporary and lost when the tab closes or the server restarts.   \n\n## Notes\nA temporary WebSocket reconnection can preserve a session; that is distinct from a full page reload. \n\nWiki pages you might want to explore:\n- [Session State API & Query Params (streamlit/streamlit)](/wiki/streamlit/streamlit#5.1)\n\nView this search on DeepWiki: https://deepwiki.com/search/a99f09a1-1fbb-4277-ae53-2d980aee5ed7",
+    "screenshot": "A2_deepwiki.png",
+    "official_reference": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state#caveats-and-limitations"
   }
 }
