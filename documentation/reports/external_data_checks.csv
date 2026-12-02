@@ -1,0 +1,35 @@
+таблица,проверка,результат,детали
+road_events.csv,схема колонок 3.1,прошла,"колонок 11: road, region, hydro_year, kind, announced_date, announced_published, actual_date, actual_published, source_announced, source_actual, comment"
+road_events.csv,объём выборки ≥ 100 событий (цель VALIDATION_PLAN),прошла,"всего 194 событий (Якутия: 100, другие 4 региона: 94)"
+road_events.csv,Якутия ≥ 60 событий (роль Б),прошла,Якутия: 100 событий
+road_events.csv,другие 4 региона ≥ 40 событий (роль В),прошла,"вне Якутии: 94 событий по регионам {'irkutsk': np.int64(33), 'yanao': np.int64(25), 'krasnoyarsk': np.int64(21), 'arkhangelsk': np.int64(15)}"
+road_events.csv,все регионы входят в okno/regions.py,прошла,"регионы: ['arkhangelsk', 'irkutsk', 'krasnoyarsk', 'yakutia', 'yanao']"
+road_events.csv,покрыты все 5 регионов сервиса,прошла,"покрыто 5 из 5: ['arkhangelsk', 'irkutsk', 'krasnoyarsk', 'yakutia', 'yanao']"
+road_events.csv,допустимые значения kind (open|close|limit30|limit20),прошла,"распределение kind: {'open': np.int64(84), 'close': np.int64(78), 'limit20': np.int64(19), 'limit30': np.int64(13)}"
+road_events.csv,формат ISO-дат и заполненность фактов,прошла,все фактические даты и даты публикаций заполнены
+road_events.csv,все ссылки https:// валидны,прошла,проверено 194 ссылок source_actual
+road_events.csv,соответствие hydro_year сезону Сен..Авг,прошла,все строки согласованы с гидрологическим годом
+road_events.csv,нет утечки будущего в объявленных датах (правило 1.2),прошла,пар «объявлено + факт»: 53
+road_events.csv,привязка point_id к точкам okno/regions.py,прошла,уникальных точек модели: 23
+road_events.csv,отсутствие дублей событий,прошла,дублей: 0
+road_events.csv,порог H2: ≥ 30 официальных событий open/close («дорога × сезон»),прошла,"уникальных пар «дорога × сезон» (open/close): 128, всего записей open/close: 162, дорог: 61"
+road_events.csv,порог H2a: наличие пар «объявленный план + факт»,прошла,подтверждённых пар «объявлено → факт»: 53
+tariffs.csv,схема колонок 3.2,прошла,"колонки: contract_id, year, route, mode, price_rub_per_t, deadline, penalty, url"
+tariffs.csv,объём выборки ≥ 15 контрактов/тарифов (роль В),прошла,строк: 30
+tariffs.csv,допустимые виды транспорта (зимник|авиа|река|ж/д|СВП),прошла,"распределение mode: {'река': np.int64(7), 'зимник': np.int64(7), 'авиа': np.int64(7), 'ж/д': np.int64(5), 'СВП': np.int64(4)}"
+tariffs.csv,цены price_rub_per_t > 0,прошла,"диапазон 64 … 211,000 ₽/т"
+tariffs.csv,все ссылки url начинаются с https://,прошла,валидных ссылок: 30 из 30
+tariffs.csv,уникальность contract_id,прошла,дублей contract_id: 0
+incidents.csv,схема колонок 3.3,прошла,"колонки: year, road, what, tonnage, extra_cost, source"
+incidents.csv,случаи срывов собраны (≥ 10 кейсов для R4/H5),прошла,кейсов: 25
+incidents.csv,допустимые типы срывов what,прошла,"распределение what: {'переход на авиа': np.int64(11), 'позднее открытие': np.int64(5), 'недовоз': np.int64(5), 'ранняя распутица': np.int64(4)}"
+incidents.csv,все ссылки source начинаются с https://,прошла,валидных ссылок: 25 из 25
+incidents.csv,указана дорога/направление в каждом кейсе,прошла,уникальных направлений: 24
+northern_supply_volumes.csv,схема колонок п. 3.4 (объёмы),прошла,"колонки: year, region, scope, plan_thousand_t, fact_thousand_t, unit_note, source, published_date"
+northern_supply_volumes.csv,объёмы завоза со ссылками https://,прошла,"строк: 13, невалидных ссылок: 0"
+ice_thickness_bulletins.csv,схема колонок п. 3.4 (толщина льда),прошла,"колонки: obs_date, hydro_year, river, location, point_id, ice_cm, norm_cm, tonnage_limit_t, source, published_date, comment"
+ice_thickness_bulletins.csv,замеры толщины льда после 2015 г. со ссылками https://,прошла,"замеров: 48, все после 2015: True, в пределах (0; 300] см: True"
+prices.csv,схема колонок цен хранения и ожидания,прошла,"колонки: item, value, unit, region, year, source, comment"
+prices.csv,"цены со ссылками https://, числовые значения, без дублей",прошла,"строк: 31, в ₽/т·сут: 23, плохих ссылок: 0, плохих чисел: 0, дублей: 0"
+hydro_post2012_phenology.csv,схема колонок фенологии рек после 2012 г.,прошла,"колонки: point_id, river, location, region, hydro_year, freezeup_date, source_freezeup, breakup_date, source_breakup, comment"
+hydro_post2012_phenology.csv,"даты явлений после 2012 со ссылками https://, валидные точки, без дублей",прошла,"строк: 42, сезоны 2013..2026, точек: 6, регионов: 4, без главных страниц (корневых: 0), без толщины льда (0)"

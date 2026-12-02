@@ -1,0 +1,21 @@
+{
+  "server": "https://mcp.deepwiki.com/mcp",
+  "date": "2026-12-01",
+  "request": {
+    "jsonrpc": "2.0",
+    "method": "tools/call",
+    "params": {
+      "name": "ask_wiki_question",
+      "arguments": {
+        "repoName": "streamlit/streamlit",
+        "question": "In Streamlit, what happens to st.session_state when the page is reloaded and its WebSocket is reset? Identify an exact documentation page. Does it persist form widget values across browser sessions without an explicit storage layer?"
+      }
+    },
+    "id": 3
+  },
+  "response": "`st.session_state` is per-session state, not durable browser storage: a full page reload that resets the WebSocket creates a new session, so the previous session’s state is lost. By contrast, a temporary WebSocket disconnect can reconnect to the existing session and preserve its state. \n\nThe exact documentation page is **Session State concepts**: `https://docs.streamlit.io/develop/concepts/architecture/session-state`. \n\nNo: form widget values in `st.session_state` do not persist across browser sessions without an explicit storage layer. Session state is temporary and per-user, per-tab; use a database or another external persistence mechanism for durable storage. \n\n## Notes\n\nThe reconnection test confirms preservation for a WebSocket reconnect using the same session ID; it does not imply persistence after a page reload creates a new session. \n\nWiki pages you might want to explore:\n- [Overview (streamlit/streamlit)](/wiki/streamlit/streamlit#1)\n- [Session State API & Query Params (streamlit/streamlit)](/wiki/streamlit/streamlit#5.1)\n\nView this search on DeepWiki: https://deepwiki.com/search/90989fe9-3a86-42f9-bd15-ba404c908676\n",
+  "verification": {
+    "official": "https://docs.streamlit.io/develop/api-reference/caching-and-state/st.session_state#caveats-and-limitations",
+    "local": "ca89076. Новый AppTest-сеанс сбросил поля, повторный выбор 2019 вернул прежние результаты."
+  }
+}
