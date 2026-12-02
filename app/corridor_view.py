@@ -1,5 +1,7 @@
 """A3 presentation; factual dates are separate from operator assumptions."""
+import json
 from dataclasses import asdict
+from math import isclose
 from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
@@ -46,7 +48,7 @@ def render_service(cfg,case,version,rasputitsa):
                'Оптимизатор найдёт минимум расходов на перевозку и хранение при этом ограничении. Цена дня ожидания '
                'в расходы не входит — ничего не нужно предполагать. Даты окна у обоих способов одинаковые (календарь).')
     share=st.select_slider('Ожидание получателя относительно привычной схемы',
-                           options=[1.5,1.25,1.0,0.75,0.5,0.25,0.1],value=1.0,key='corr_service_share',
+                           options=_SERVICE_SHARES,value=None if 'corr_service_share' in st.session_state else 1.0,key='corr_service_share',
                            format_func=lambda x:'как сейчас' if x==1.0 else f'{x:.0%} от текущего')
     frontier,base,plan,lever=_service(asdict(cfg),case,version,rasputitsa,share)
     if plan is None:
@@ -115,6 +117,78 @@ def render_weekly_dispatches(results,case,names):
                         'corridor-weekly.csv','text/csv',key='corr_weekly_download')
 
 
+
+_SERVICE_SHARES = (1.5, 1.25, 1.0, 0.75, 0.5, 0.25, 0.1)
+_SETTINGS_FORMAT = "okno-zavoza-corridor-v1"
+_SETTINGS_MAX_BYTES = 16_384
+_PARAMETER_LIMITS = {
+    'corr_d': (10., 50., 1.),
+    'corr_qmax': (35., 120., 5.),
+    'corr_qalt': (0., 20., 1.),
+    'corr_vmax': (300., 1200., 50.),
+    'corr_crail': (4000., 15000., 500.),
+    'corr_hnb': (5., 1000., 2.5),
+    'corr_cnorm': (100., 4000., 25.),
+    'corr_calt': (15000., 60000., 1000.),
+    'corr_hyak': (5., 500., 2.5),
+    'corr_hover': (300., 1200., 25.),
+    'corr_pdef': (0., 25000., 500.),
+    'corr_rasp_len': (15, 60, 1),
+    'corr_rail_days': (0, 20, None),
+    'corr_rail_cap': (1., 1000., None),
+    'corr_overflow_cap': (0., 5000., None),
+}
+
+
+def _parameter(container, label, key, default, **kwargs):
+    lower, upper, step = _PARAMETER_LIMITS[key]
+    value = None if key in st.session_state else default
+    if step is None:
+        return container.number_input(label, lower, upper, value, key=key, **kwargs)
+    return container.slider(label, lower, upper, value, step, key=key, **kwargs)
+
+
+def _export_settings(state):
+    keys = (*_PARAMETER_LIMITS, "corr_scenario", "corr_service_share")
+    return json.dumps(
+        {"format": _SETTINGS_FORMAT, "settings": {key: state[key] for key in keys}},
+        ensure_ascii=False, allow_nan=False, indent=2,
+    ).encode("utf-8")
+
+
+def _load_settings(raw, scenarios):
+    if len(raw) > _SETTINGS_MAX_BYTES:
+        raise ValueError("Файл настроек слишком большой.")
+    try:
+        payload = json.loads(raw)
+    except (ValueError, RecursionError):
+        raise ValueError("Файл не содержит корректный JSON.") from None
+    if not isinstance(payload, dict) or payload.get("format") != _SETTINGS_FORMAT:
+        raise ValueError("Выберите JSON, сохранённый из сквозного коридора А3.")
+    settings = payload.get("settings")
+    if not isinstance(settings, dict) or set(settings) != {
+        *_PARAMETER_LIMITS, "corr_scenario", "corr_service_share",
+    }:
+        raise ValueError("В файле отсутствуют настройки или есть неизвестные поля.")
+    if type(settings["corr_scenario"]) not in (int, str) or settings["corr_scenario"] not in scenarios:
+        raise ValueError("В файле указан недоступный сезон.")
+    share = settings["corr_service_share"]
+    if type(share) not in (int, float) or share not in _SERVICE_SHARES:
+        raise ValueError("В файле указан недоступный лимит ожидания.")
+    for key, (lower, upper, step) in _PARAMETER_LIMITS.items():
+        value = settings[key]
+        kinds = (int,) if type(lower) is int else (int, float)
+        if type(value) not in kinds or not lower <= value <= upper:
+            raise ValueError("Одно из значений выходит за допустимые пределы.")
+        if step is not None:
+            scaled = (value - lower) / step
+            if not isclose(scaled, round(scaled), rel_tol=0, abs_tol=1e-8):
+                raise ValueError("Одно из значений не соответствует шагу настройки.")
+        settings[key] = type(lower)(value)
+    settings["corr_service_share"] = float(share)
+    return settings
+
+
 def render_corridor():
     st.subheader("Сквозной логистический коридор из 4 звеньев (Кейс А3)")
     st.caption("Хаб → железная дорога → Нижний Бестях → переправа → склад Якутска. "
@@ -123,6 +197,18 @@ def render_corridor():
                "ж/д и переправы по минимуму затрат при известных на день решения данных.")
     decision_panel = st.container()
     options=sorted(verified_years(),reverse=True)+['synthetic']
+    with st.expander("Сохранить или восстановить настройки расчёта"):
+        st.caption("Файл хранится у вас. В новом сеансе загрузите его, чтобы вернуть сезон, тарифы, мощности и лимит ожидания.")
+        upload = st.file_uploader("Файл настроек", type=["json"], key="corr_settings_upload")
+        if st.button("Восстановить настройки", disabled=upload is None, key="corr_settings_restore"):
+            try:
+                restored = _load_settings(upload.getvalue(), options)
+            except ValueError as error:
+                st.error(str(error))
+            else:
+                st.session_state.update(restored)
+                st.success("Настройки восстановлены. Ниже показан пересчитанный план.")
+        settings_download = st.empty()
     case=st.selectbox("Сценарий / подтверждённый сезон",options,key='corr_scenario',
                       format_func=lambda y:'Искусственный сценарий (не CatBoost)' if y=='synthetic' else f'{y}: реальные даты переправы')
     with st.expander("Параметры и тарифы 4 звеньев маршрута",expanded=False):
@@ -130,21 +216,21 @@ def render_corridor():
                    "воздушной подушке 25 000 ₽/т (2026), хранение на нефтебазах Якутии ≈ 22 ₽/т·сут (2024); источники — "
                    "data/external/tariffs.csv и prices.csv. Спрос, мощности, склады и цена дня ожидания — допущения.")
         k1,k2,k3=st.columns(3)
-        vals=dict(daily_demand_tons=k1.slider('Суточная потребность d, т/сут',10.,50.,25.,1.,key='corr_d'),
-            crossing_cap_normal_tons=k1.slider('Штатная пропускная способность, т/сут',35.,120.,60.,5.,key='corr_qmax'),
-            crossing_cap_alt_tons=k1.slider('Лимит резерва в распутицу, т/сут',0.,20.,8.,1.,key='corr_qalt'),
-            yak_warehouse_cap_tons=k1.slider('Ёмкость основного склада, т',300.,1200.,650.,50.,key='corr_vmax'),
-            rail_cost_per_ton=k2.slider('1. Тариф ж/д, ₽/т',4000.,15000.,11000.,500.,key='corr_crail'),
-            nb_holding_cost_per_ton_day=k2.slider('2. Хранение в Н. Бестяхе, ₽/т·сут',5.,1000.,22.5,2.5,key='corr_hnb'),
-            crossing_cost_normal=k2.slider('3а. Штатная переправа, ₽/т',100.,4000.,375.,25.,key='corr_cnorm'),
-            crossing_cost_alt=k2.slider('3б. Резервная переправа, ₽/т',15000.,60000.,25000.,1000.,key='corr_calt'),
-            yak_holding_cost_per_ton_day=k3.slider('4а. Хранение в Якутске, ₽/т·сут',5.,500.,22.5,2.5,key='corr_hyak'),
-            yak_overflow_cost_per_ton_day=k3.slider('4б. Хранение на доп. складе, ₽/т·сут',300.,1200.,600.,25.,key='corr_hover'),
-            shortage_penalty_per_ton_day=k3.slider('Штраф ожидания, ₽/т·сут',0.,25000.,12000.,500.,key='corr_pdef'))
-        ras=k3.slider('Распутица только для искусственного сценария, сут',15,60,38,key='corr_rasp_len',disabled=case!='synthetic')
-        vals['rail_lead_time_days']=k1.number_input('Ход по железной дороге, сут',0,20,6,key='corr_rail_days')
-        vals['rail_cap_tons']=k2.number_input('Лимит отправки по ж/д, т/сут',1.,1000.,120.,key='corr_rail_cap')
-        vals['yak_overflow_capacity_tons']=k3.number_input('Доступный дополнительный склад, т',0.,5000.,0.,key='corr_overflow_cap')
+        vals=dict(daily_demand_tons=_parameter(k1, 'Суточная потребность d, т/сут', 'corr_d', 25.),
+            crossing_cap_normal_tons=_parameter(k1, 'Штатная пропускная способность, т/сут', 'corr_qmax', 60.),
+            crossing_cap_alt_tons=_parameter(k1, 'Лимит резерва в распутицу, т/сут', 'corr_qalt', 8.),
+            yak_warehouse_cap_tons=_parameter(k1, 'Ёмкость основного склада, т', 'corr_vmax', 650.),
+            rail_cost_per_ton=_parameter(k2, '1. Тариф ж/д, ₽/т', 'corr_crail', 11000.),
+            nb_holding_cost_per_ton_day=_parameter(k2, '2. Хранение в Н. Бестяхе, ₽/т·сут', 'corr_hnb', 22.5),
+            crossing_cost_normal=_parameter(k2, '3а. Штатная переправа, ₽/т', 'corr_cnorm', 375.),
+            crossing_cost_alt=_parameter(k2, '3б. Резервная переправа, ₽/т', 'corr_calt', 25000.),
+            yak_holding_cost_per_ton_day=_parameter(k3, '4а. Хранение в Якутске, ₽/т·сут', 'corr_hyak', 22.5),
+            yak_overflow_cost_per_ton_day=_parameter(k3, '4б. Хранение на доп. складе, ₽/т·сут', 'corr_hover', 600.),
+            shortage_penalty_per_ton_day=_parameter(k3, 'Штраф ожидания, ₽/т·сут', 'corr_pdef', 12000.))
+        ras=_parameter(k3, 'Распутица только для искусственного сценария, сут', 'corr_rasp_len', 38,disabled=case!='synthetic')
+        vals['rail_lead_time_days']=_parameter(k1, 'Ход по железной дороге, сут', 'corr_rail_days', 6)
+        vals['rail_cap_tons']=_parameter(k2, 'Лимит отправки по ж/д, т/сут', 'corr_rail_cap', 120.)
+        vals['yak_overflow_capacity_tons']=_parameter(k3, 'Доступный дополнительный склад, т', 'corr_overflow_cap', 0.)
     cfg=CorridorConfig(**vals)
     if min(cfg.crossing_cap_normal_tons,cfg.rail_cap_tons)<=cfg.daily_demand_tons:
         st.warning('Пропускная способность ж/д или переправы не превышает суточное потребление: резерва под предзавоз нет.')
@@ -185,6 +271,10 @@ def render_corridor():
             st.markdown(f"[Источник {'закрытия' if i==0 else 'открытия'}]({url})")
     # Сначала — проверенный результат без допущения о цене ожидания; сравнение шести способов ниже зависит от «штрафа ожидания».
     render_service(cfg,case,version,ras)
+    settings_download.download_button(
+        "Скачать настройки", _export_settings(st.session_state),
+        "okno-corridor-settings.json", "application/json", key="corr_settings_download", on_click="ignore",
+    )
     st.subheader('Сравнение шести способов планирования')
     st.caption('Это сравнение включает условный «штраф ожидания» из параметров выше (по умолчанию 12 000 ₽ за тонну в сутки — '
                'допущение, реальную цену знает только получатель). При высоком штрафе экономический план выглядит намного выгоднее, '
