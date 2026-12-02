@@ -1,0 +1,41 @@
+{
+  "server": "https://learn.microsoft.com/api/mcp",
+  "date": "2026-12-01",
+  "events": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "microsoft_docs_search",
+          "arguments": {
+            "query": "Microsoft Learn Git add staging area git commit git push introductory Git"
+          }
+        },
+        "id": 3
+      },
+      "response_summary": {
+        "title": "Get started with Git in Azure Repos",
+        "url": "https://learn.microsoft.com/azure/devops/repos/git/gitquickstart?view=azure-devops#commit-your-work"
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "microsoft_docs_fetch",
+          "arguments": {
+            "url": "https://learn.microsoft.com/azure/devops/repos/git/gitquickstart?view=azure-devops"
+          }
+        },
+        "id": 4
+      },
+      "response_summary": {
+        "document_heading": "# Get started with Git in Azure Repos",
+        "received_characters": 39048,
+        "contains_git_push": true
+      }
+    }
+  ]
+}

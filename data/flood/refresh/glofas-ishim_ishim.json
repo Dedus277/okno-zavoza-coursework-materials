@@ -1,0 +1,15 @@
+{
+  "kind": "glofas",
+  "pid": "ishim_ishim",
+  "state": "ok",
+  "checked_at": "2026-11-30T14:00:50.212113+00:00",
+  "last_success_at": "2026-11-30T14:00:50.212113+00:00",
+  "result": {
+    "state": "ok",
+    "fetched_at": "2026-11-30T14:00:50.205026+00:00",
+    "start": "2026-12-01",
+    "end": "2026-12-07",
+    "members": 50,
+    "version": "6d7ebf0720f22487df7e9d61c39061d2b711bb6b1dfd708a61088aba6797d1ce"
+  }
+}

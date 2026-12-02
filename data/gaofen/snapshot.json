@@ -1,0 +1,1327 @@
+{
+  "schema_version": 1,
+  "provider": "NSOAS",
+  "provider_url": "https://osdds.nsoas.org.cn",
+  "checked_at": "2026-11-30T14:14:11.878120+00:00",
+  "query_days": 90,
+  "asset_kind": "browse_png",
+  "ml_ready": false,
+  "points": {
+    "lensk": {
+      "name": "Ленск",
+      "lat": 60.7276,
+      "lon": 114.9322,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        114.90464231844335,
+        60.71412533237514,
+        114.95975768155664,
+        60.741074667624865
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2124470780359020546",
+          "product_name": "GF3_MYC_FSII_054145_E114.1_N60.7_20261122_L1A_HHHV_L10007506506",
+          "acquired_at_source": "2026-11-22 09:58:53",
+          "acquired_date": "2026-11-22",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  113.008426,
+                  61.028223
+                ],
+                [
+                  114.932908,
+                  61.222509
+                ],
+                [
+                  115.248061,
+                  60.432747
+                ],
+                [
+                  113.3702,
+                  60.240816
+                ],
+                [
+                  113.008426,
+                  61.028223
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261122/GF3_FSII_L1A_20261122954915_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2120120896348688385",
+          "product_name": "GF3_MYC_FSII_053972_E114.9_N60.9_20261110_L1A_HHHV_L10007497486",
+          "acquired_at_source": "2026-11-10 09:55:28",
+          "acquired_date": "2026-11-10",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  113.751978,
+                  61.298998
+                ],
+                [
+                  115.688781,
+                  61.493677
+                ],
+                [
+                  116.100429,
+                  60.469064
+                ],
+                [
+                  114.224614,
+                  60.27748
+                ],
+                [
+                  113.751978,
+                  61.298998
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261110/GF3_FSII_L1A_20261110642866_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2115775278272679938",
+          "product_name": "GF3_MYC_FSII_053799_E115.7_N61.0_20261029_L1A_HHHV_L10007486812",
+          "acquired_at_source": "2026-10-29 09:52:03",
+          "acquired_date": "2026-10-29",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  114.561547,
+                  61.431966
+                ],
+                [
+                  116.50707,
+                  61.627098
+                ],
+                [
+                  116.920378,
+                  60.604374
+                ],
+                [
+                  115.036301,
+                  60.412373
+                ],
+                [
+                  114.561547,
+                  61.431966
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261029/GF3_FSII_L1A_20261029259680_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2113963382963900418",
+          "product_name": "GF3_MYC_FSII_053727_E114.1_N60.7_20261024_L1A_HHHV_L10007483025",
+          "acquired_at_source": "2026-10-24 09:58:52",
+          "acquired_date": "2026-10-24",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  112.983273,
+                  61.139735
+                ],
+                [
+                  114.910222,
+                  61.333917
+                ],
+                [
+                  115.294633,
+                  60.371391
+                ],
+                [
+                  113.424448,
+                  60.180074
+                ],
+                [
+                  112.983273,
+                  61.139735
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261024/GF3_FSII_L1A_20261024959514_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 4,
+      "covered_count": 4,
+      "scene": {
+        "id": "2124470780359020546",
+        "product_name": "GF3_MYC_FSII_054145_E114.1_N60.7_20261122_L1A_HHHV_L10007506506",
+        "acquired_at_source": "2026-11-22 09:58:53",
+        "acquired_date": "2026-11-22",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                113.008426,
+                61.028223
+              ],
+              [
+                114.932908,
+                61.222509
+              ],
+              [
+                115.248061,
+                60.432747
+              ],
+              [
+                113.3702,
+                60.240816
+              ],
+              [
+                113.008426,
+                61.028223
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261122/GF3_FSII_L1A_20261122954915_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/dd52e4e6b82a8c848e0f1854.png",
+          "sha256": "22940015d87f4c4951b6acd80f2a0bc0553ab5ea1eedcac6330ca15844f40bc2",
+          "bytes": 1371176,
+          "width": 1674,
+          "height": 1186,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "olekminsk": {
+      "name": "Олёкминск",
+      "lat": 60.3843,
+      "lon": 120.4483,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        120.42103328587821,
+        60.37082533237514,
+        120.4755667141218,
+        60.397774667624866
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2125574109537439745",
+          "product_name": "GF3_MYC_FSII_054188_E120.3_N60.2_20261125_L1A_HHHV_L10007508772",
+          "acquired_at_source": "2026-11-25 09:34:33",
+          "acquired_date": "2026-11-25",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  119.217229,
+                  60.629517
+                ],
+                [
+                  121.126516,
+                  60.823449
+                ],
+                [
+                  121.557938,
+                  59.715277
+                ],
+                [
+                  119.711919,
+                  59.524473
+                ],
+                [
+                  119.217229,
+                  60.629517
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261125/GF3_FSII_L1A_20261125027753_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2121200730223087618",
+          "product_name": "GF3_MYC_FSII_054015_E121.1_N60.4_20261113_L1A_HHHV_L10007499965",
+          "acquired_at_source": "2026-11-13 09:31:12",
+          "acquired_date": "2026-11-13",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  119.969544,
+                  60.872992
+                ],
+                [
+                  121.895856,
+                  61.067916
+                ],
+                [
+                  122.331703,
+                  59.959845
+                ],
+                [
+                  120.469776,
+                  59.768131
+                ],
+                [
+                  119.969544,
+                  60.872992
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261113/GF3_FSII_L1A_20261113713805_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2115079748722823170",
+          "product_name": "GF3_MYC_FSII_053770_E120.4_N60.1_20261027_L1A_HHHV_L10007485486",
+          "acquired_at_source": "2026-10-27 09:34:33",
+          "acquired_date": "2026-10-27",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  119.25747,
+                  60.58367
+                ],
+                [
+                  121.167911,
+                  60.777852
+                ],
+                [
+                  121.598301,
+                  59.669484
+                ],
+                [
+                  119.75103,
+                  59.478413
+                ],
+                [
+                  119.25747,
+                  60.58367
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261027/GF3_FSII_L1A_20261027416849_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 3,
+      "covered_count": 3,
+      "scene": {
+        "id": "2125574109537439745",
+        "product_name": "GF3_MYC_FSII_054188_E120.3_N60.2_20261125_L1A_HHHV_L10007508772",
+        "acquired_at_source": "2026-11-25 09:34:33",
+        "acquired_date": "2026-11-25",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.217229,
+                60.629517
+              ],
+              [
+                121.126516,
+                60.823449
+              ],
+              [
+                121.557938,
+                59.715277
+              ],
+              [
+                119.711919,
+                59.524473
+              ],
+              [
+                119.217229,
+                60.629517
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261125/GF3_FSII_L1A_20261125027753_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/dbe71007a14059abeb0da496.png",
+          "sha256": "b5ef4c7c754123bb7ca2080efff66b55801e7d2b77d8aabf3795333037ae510a",
+          "bytes": 2005268,
+          "width": 1681,
+          "height": 1663,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "pokrovsk": {
+      "name": "Покровск",
+      "lat": 61.4848,
+      "lon": 129.1651,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        129.13687440997404,
+        61.47132533237514,
+        129.19332559002595,
+        61.49827466762486
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2124106613869449217",
+          "product_name": "GF3_MH1_FSII_054130_E128.6_N61.2_20261121_L1A_HHHV_L10007505710",
+          "acquired_at_source": "2026-11-21 09:00:24",
+          "acquired_date": "2026-11-21",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  127.376342,
+                  61.60717
+                ],
+                [
+                  129.431514,
+                  61.812003
+                ],
+                [
+                  129.878445,
+                  60.705082
+                ],
+                [
+                  127.893839,
+                  60.503835
+                ],
+                [
+                  127.376342,
+                  61.60717
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261121/GF3_FSII_L1A_20261121929896_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2119749714495606786",
+          "product_name": "GF3_MDJ_FSII_053957_E129.3_N61.5_20261109_L1A_HHHV_L10007496591",
+          "acquired_at_source": "2026-11-09 08:57:03",
+          "acquired_date": "2026-11-09",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  128.099843,
+                  61.918642
+                ],
+                [
+                  130.096372,
+                  62.117187
+                ],
+                [
+                  130.552216,
+                  61.010295
+                ],
+                [
+                  128.625019,
+                  60.815335
+                ],
+                [
+                  128.099843,
+                  61.918642
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261109/GF3_FSII_L1A_20261109618796_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2113582224187002881",
+          "product_name": "GF3_MYC_FSII_053712_E128.5_N61.0_20261023_L1A_HHHV_L10007482385",
+          "acquired_at_source": "2026-10-23 09:00:21",
+          "acquired_date": "2026-10-23",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  127.469833,
+                  61.464162
+                ],
+                [
+                  129.361112,
+                  61.654235
+                ],
+                [
+                  129.810514,
+                  60.546881
+                ],
+                [
+                  127.983792,
+                  60.360118
+                ],
+                [
+                  127.469833,
+                  61.464162
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261023/GF3_FSII_L1A_20261023932706_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 5,
+      "covered_count": 3,
+      "scene": {
+        "id": "2124106613869449217",
+        "product_name": "GF3_MH1_FSII_054130_E128.6_N61.2_20261121_L1A_HHHV_L10007505710",
+        "acquired_at_source": "2026-11-21 09:00:24",
+        "acquired_date": "2026-11-21",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                127.376342,
+                61.60717
+              ],
+              [
+                129.431514,
+                61.812003
+              ],
+              [
+                129.878445,
+                60.705082
+              ],
+              [
+                127.893839,
+                60.503835
+              ],
+              [
+                127.376342,
+                61.60717
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261121/GF3_FSII_L1A_20261121929896_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/36f8780899c458fdaa3be325.png",
+          "sha256": "e759c3dcc29953a4fe2e931eae6628ceb88fd25c7008d6a3af93ed93523f0e39",
+          "bytes": 2044355,
+          "width": 1761,
+          "height": 1659,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "yakutsk_crossing": {
+      "name": "Переправа Якутск — Нижний Бестях",
+      "lat": 61.9964,
+      "lon": 129.841,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        129.81230161523627,
+        61.98292533237514,
+        129.86969838476375,
+        62.009874667624864
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2125913375824089089",
+          "product_name": "GF3_MH1_FSII_054202_E130.2_N61.6_20261126_L1A_HHHV_L10007509832",
+          "acquired_at_source": "2026-11-26 08:53:37",
+          "acquired_date": "2026-11-26",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  128.898754,
+                  62.027217
+                ],
+                [
+                  130.977464,
+                  62.233004
+                ],
+                [
+                  131.432978,
+                  61.126458
+                ],
+                [
+                  129.426772,
+                  60.924411
+                ],
+                [
+                  128.898754,
+                  62.027217
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261126/GF3_FSII_L1A_20261126057123_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2123353048834052098",
+          "product_name": "GF3_MDJ_FSII_054029_E130.8_N61.8_20261114_L1A_HHHV_L10007504187",
+          "acquired_at_source": "2026-11-14 08:50:15",
+          "acquired_date": "2026-11-14",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  129.658651,
+                  62.238677
+                ],
+                [
+                  131.679397,
+                  62.438681
+                ],
+                [
+                  132.142071,
+                  61.332079
+                ],
+                [
+                  130.192346,
+                  61.135792
+                ],
+                [
+                  129.658651,
+                  62.238677
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261119/GF3_FSII_L1A_20261119870618_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2119754481179496449",
+          "product_name": "GF3_MDJ_FSII_053957_E128.7_N62.6_20261109_L1A_HHHV_L10007496592",
+          "acquired_at_source": "2026-11-09 08:57:20",
+          "acquired_date": "2026-11-09",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  127.446558,
+                  63.225811
+                ],
+                [
+                  129.52618,
+                  63.428488
+                ],
+                [
+                  130.150296,
+                  61.994639
+                ],
+                [
+                  128.167895,
+                  61.797192
+                ],
+                [
+                  127.446558,
+                  63.225811
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261109/GF3_FSII_L1A_20261109618928_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2119749714495606786",
+          "product_name": "GF3_MDJ_FSII_053957_E129.3_N61.5_20261109_L1A_HHHV_L10007496591",
+          "acquired_at_source": "2026-11-09 08:57:03",
+          "acquired_date": "2026-11-09",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  128.099843,
+                  61.918642
+                ],
+                [
+                  130.096372,
+                  62.117187
+                ],
+                [
+                  130.552216,
+                  61.010295
+                ],
+                [
+                  128.625019,
+                  60.815335
+                ],
+                [
+                  128.099843,
+                  61.918642
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261109/GF3_FSII_L1A_20261109618796_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2115395859406327809",
+          "product_name": "GF3_MH1_FSII_053784_E130.2_N61.6_20261028_L1A_HHHV_L10007486114",
+          "acquired_at_source": "2026-10-28 08:53:38",
+          "acquired_date": "2026-10-28",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  128.91784,
+                  62.02996
+                ],
+                [
+                  130.996232,
+                  62.235706
+                ],
+                [
+                  131.451645,
+                  61.129068
+                ],
+                [
+                  129.445712,
+                  60.927055
+                ],
+                [
+                  128.91784,
+                  62.02996
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261028/GF3_FSII_L1A_20261028793307_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 7,
+      "covered_count": 5,
+      "scene": {
+        "id": "2125913375824089089",
+        "product_name": "GF3_MH1_FSII_054202_E130.2_N61.6_20261126_L1A_HHHV_L10007509832",
+        "acquired_at_source": "2026-11-26 08:53:37",
+        "acquired_date": "2026-11-26",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                128.898754,
+                62.027217
+              ],
+              [
+                130.977464,
+                62.233004
+              ],
+              [
+                131.432978,
+                61.126458
+              ],
+              [
+                129.426772,
+                60.924411
+              ],
+              [
+                128.898754,
+                62.027217
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261126/GF3_FSII_L1A_20261126057123_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/979265c161c2561496b0cdbc.png",
+          "sha256": "462d84c85633958a2f2b5234a552698bddca72aae6c741b38d8811044ac0755c",
+          "bytes": 2122576,
+          "width": 1757,
+          "height": 1659,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "sangar": {
+      "name": "Сангар",
+      "lat": 63.925,
+      "lon": 127.4904,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        127.45974421404584,
+        63.911525332375135,
+        127.52105578595415,
+        63.93847466762486
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2124103199701798913",
+          "product_name": "GF3_MH1_FSII_054130_E127.2_N64.1_20261121_L1A_HHHV_L10007505713",
+          "acquired_at_source": "2026-11-21 09:01:14",
+          "acquired_date": "2026-11-21",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  125.87309,
+                  64.544158
+                ],
+                [
+                  128.111,
+                  64.757351
+                ],
+                [
+                  128.627714,
+                  63.653378
+                ],
+                [
+                  126.475699,
+                  63.445008
+                ],
+                [
+                  125.87309,
+                  64.544158
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261121/GF3_FSII_L1A_20261121929799_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 1,
+      "covered_count": 1,
+      "scene": {
+        "id": "2124103199701798913",
+        "product_name": "GF3_MH1_FSII_054130_E127.2_N64.1_20261121_L1A_HHHV_L10007505713",
+        "acquired_at_source": "2026-11-21 09:01:14",
+        "acquired_date": "2026-11-21",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                125.87309,
+                64.544158
+              ],
+              [
+                128.111,
+                64.757351
+              ],
+              [
+                128.627714,
+                63.653378
+              ],
+              [
+                126.475699,
+                63.445008
+              ],
+              [
+                125.87309,
+                64.544158
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261121/GF3_FSII_L1A_20261121929799_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/35e98cad020c2dc7570bdea2.png",
+          "sha256": "bb3b3f640924e81c985c3784fc5c90272d953319e647ee127a544d741beaa63c",
+          "bytes": 2218039,
+          "width": 1735,
+          "height": 1659,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "zhigansk": {
+      "name": "Жиганск",
+      "lat": 66.7772,
+      "lon": 123.3451,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        123.31092701818754,
+        66.76372533237513,
+        123.37927298181246,
+        66.79067466762486
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2122290223902560258",
+          "product_name": "GF3_MH1_FSII_054058_E124.0_N66.7_20261116_L1A_HHHV_L10007501662",
+          "acquired_at_source": "2026-11-16 09:08:53",
+          "acquired_date": "2026-11-16",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  122.549046,
+                  67.181638
+                ],
+                [
+                  125.000579,
+                  67.406567
+                ],
+                [
+                  125.604422,
+                  66.305948
+                ],
+                [
+                  123.257501,
+                  66.087376
+                ],
+                [
+                  122.549046,
+                  67.181638
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261116/GF3_FSII_L1A_20261116786579_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2116129645387517954",
+          "product_name": "GF3_MH1_FSII_053813_E123.3_N66.6_20261030_L1A_HHHV_L10007487666",
+          "acquired_at_source": "2026-10-30 09:12:17",
+          "acquired_date": "2026-10-30",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  121.800451,
+                  67.037235
+                ],
+                [
+                  124.236152,
+                  67.261135
+                ],
+                [
+                  124.834289,
+                  66.160217
+                ],
+                [
+                  122.501881,
+                  65.942563
+                ],
+                [
+                  121.800451,
+                  67.037235
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261030/GF3_FSII_L1A_20261030353641_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 2,
+      "covered_count": 2,
+      "scene": {
+        "id": "2122290223902560258",
+        "product_name": "GF3_MH1_FSII_054058_E124.0_N66.7_20261116_L1A_HHHV_L10007501662",
+        "acquired_at_source": "2026-11-16 09:08:53",
+        "acquired_date": "2026-11-16",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                122.549046,
+                67.181638
+              ],
+              [
+                125.000579,
+                67.406567
+              ],
+              [
+                125.604422,
+                66.305948
+              ],
+              [
+                123.257501,
+                66.087376
+              ],
+              [
+                122.549046,
+                67.181638
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261116/GF3_FSII_L1A_20261116786579_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/42fa12e20e6b62e9ab8812da.png",
+          "sha256": "adfed34c52956a1e4a1011ec368c4aa2f23d8c2653e1804cebcfd2cf7e828034",
+          "bytes": 2105474,
+          "width": 1718,
+          "height": 1659,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    },
+    "kyusyur": {
+      "name": "Кюсюр",
+      "lat": 70.6863,
+      "lon": 127.3731,
+      "coordinate_source": "sentinel_1_index",
+      "bbox": [
+        127.33235903924752,
+        70.67282533237514,
+        127.41384096075247,
+        70.69977466762487
+      ],
+      "checked_at": "2026-11-30T14:14:11.878120+00:00",
+      "catalog": [
+        {
+          "id": "2119025140074221569",
+          "product_name": "GF3_MH1_FSII_053928_E128.5_N70.4_20261107_L1A_HHHV_L10007495150",
+          "acquired_at_source": "2026-11-07 08:42:23",
+          "acquired_date": "2026-11-07",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  126.673222,
+                  70.799647
+                ],
+                [
+                  129.548417,
+                  71.05153
+                ],
+                [
+                  130.333775,
+                  69.957652
+                ],
+                [
+                  127.602051,
+                  69.715383
+                ],
+                [
+                  126.673222,
+                  70.799647
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261107/GF3_FSII_L1A_20261107568740_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2117223326546857986",
+          "product_name": "GF3_MH1_FSII_053856_E126.4_N70.8_20261102_L1A_HHHV_L10007490099",
+          "acquired_at_source": "2026-11-02 08:49:24",
+          "acquired_date": "2026-11-02",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  124.557375,
+                  71.238863
+                ],
+                [
+                  127.474193,
+                  71.49332
+                ],
+                [
+                  128.290058,
+                  70.400532
+                ],
+                [
+                  125.52169,
+                  70.15615
+                ],
+                [
+                  124.557375,
+                  71.238863
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261102/GF3_FSII_L1A_20261102430370_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        },
+        {
+          "id": "2112931883116335105",
+          "product_name": "GF3_MH1_FSII_053683_E127.0_N71.1_20261021_L1A_HHHV_L10007481106",
+          "acquired_at_source": "2026-10-21 08:46:01",
+          "acquired_date": "2026-10-21",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  125.159741,
+                  71.529635
+                ],
+                [
+                  128.119251,
+                  71.786963
+                ],
+                [
+                  128.955758,
+                  70.694921
+                ],
+                [
+                  126.148877,
+                  70.44803
+                ],
+                [
+                  125.159741,
+                  71.529635
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261021/GF3_FSII_L1A_20261021458652_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false
+        }
+      ],
+      "catalog_count": 3,
+      "covered_count": 3,
+      "scene": {
+        "id": "2119025140074221569",
+        "product_name": "GF3_MH1_FSII_053928_E128.5_N70.4_20261107_L1A_HHHV_L10007495150",
+        "acquired_at_source": "2026-11-07 08:42:23",
+        "acquired_date": "2026-11-07",
+        "time_zone": "unspecified_by_catalogue",
+        "sensor": "FSII",
+        "processing_level": "L1A",
+        "polarization_code": "HHHV",
+        "footprint": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                126.673222,
+                70.799647
+              ],
+              [
+                129.548417,
+                71.05153
+              ],
+              [
+                130.333775,
+                69.957652
+              ],
+              [
+                127.602051,
+                69.715383
+              ],
+              [
+                126.673222,
+                70.799647
+              ]
+            ]
+          ]
+        },
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261107/GF3_FSII_L1A_20261107568740_browse.png",
+        "usage": "visual_review_only",
+        "ml_ready": false,
+        "preview": {
+          "file": "previews/691b6dc8f08ba13aab0ff68c.png",
+          "sha256": "c131c542b792314e7d987ffd6410ec65364ece9ffb57f2ddff0947e97d45a797",
+          "bytes": 2325782,
+          "width": 1719,
+          "height": 1658,
+          "downloaded_at": "2026-11-30T14:14:11.878120+00:00",
+          "validated_at": "2026-11-30T14:14:11.878120+00:00"
+        }
+      },
+      "status": "ready",
+      "last_success_at": "2026-11-30T14:14:11.878120+00:00"
+    }
+  }
+}

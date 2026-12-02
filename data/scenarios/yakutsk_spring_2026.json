@@ -1,0 +1,68 @@
+{
+  "scenario": {
+    "Q_t": 5000.0,
+    "base_trucks": 10.0,
+    "extra_trucks": 5.0,
+    "tare_t": 12.0,
+    "max_payload_t": 28.0,
+    "trips_per_workday": 1.0,
+    "weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "c_road": 4000.0,
+    "c_extra": 1500.0,
+    "c_backup": 20000.0,
+    "c_hold_week": 100.0,
+    "start_date": "2026-03-16",
+    "demand_date": "2026-04-16",
+    "backup_date": "2026-05-26",
+    "hydro_year": 2026,
+    "close_margin_days": 21.0,
+    "phase30_days": 14.0,
+    "phase20_days": 7.0,
+    "climatology_halfwidth_days": 9.0,
+    "n_scenarios": 1000,
+    "m2_max_age_days": 14,
+    "official_margin_days": 11.0
+  },
+  "announced_schedule": {
+    "date30": "2026-04-01",
+    "date20": "2026-04-08",
+    "last_open_date": "2026-04-15"
+  },
+  "actual_schedule_evaluation_only": {
+    "date30": "2026-03-27",
+    "date20": "2026-04-08",
+    "last_open_date": "2026-04-15"
+  },
+  "sources": {
+    "announced": "https://ysia.ru/gruzopodemnost-perepravy-yakutsk-nizhnij-bestyah-snizyat-s-1-aprelya/",
+    "actual_30t": "https://gtrksakha.ru/amp/2026/03/27/dosrochno-snizhena-gruzopoduemnost-na-pereprave-yakutsk-nizhnij-bestyah/",
+    "actual_20t": "https://yakutiamedia.ru/news/2456829/",
+    "actual_closure": "https://hotu.su/ru/news/20260416/30731.html",
+    "satellite": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+    "weather": "https://open-meteo.com/en/docs/historical-weather-api"
+  },
+  "season_volume_assumption": {
+    "route": "Якутск — Нижний Бестях",
+    "hydro_year": 2026,
+    "season_total_t": 400000.0,
+    "value_status": "user_assumption",
+    "scope": "Общий объём за сезон 2025/26 на указанном направлении; не подтверждённая статистика и не остаток на 16 марта.",
+    "remaining_on_2026_03_16_t": null,
+    "direction_split": null,
+    "note": "Остаток на дату решения и распределение по направлениям неизвестны. Прежняя партия 5 000 т остаётся отдельным иллюстративным расчётом."
+  },
+  "parameter_status": "Order, fleet, turnaround and economics are assumptions authorized by user; no operator savings claimed.",
+  "input_and_code_sha256": {
+    "data\\scenarios\\yakutsk_spring_2026_forecasts.csv": "3af412d8ce5b9b020585953a60006238dffdf07b751174a2cca24fddd369e36a",
+    "data\\scenarios\\yakutsk_spring_2026_observations.csv": "f9e491775ee724384fb4488f14f2a8c1208e1f9ded9a4e60a4d61922a2553252",
+    "data\\scenarios\\yakutsk_spring_2026_volume.json": "0e5234280d245a19d9ebca1b90ea3827a4d4fb56e6dd4476b194de25d3447c23",
+    "okno\\yakutsk_replay.py": "ad918f7bea30a6bc3df554ba6536cb3e08a30d841b63ddc17cf880758e4e7880",
+    "scripts\\prepare_yakutsk_replay.py": "7066d53b2ca9e340e280f2721726620a131e019e92b9f8d9a09322bc7485a976"
+  }
+}

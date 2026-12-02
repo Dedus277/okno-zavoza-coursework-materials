@@ -1,0 +1,6 @@
+# дополнительно к requirements.txt — только для пересчёта спутниковых слоёв из GeoTIFF
+# (python scripts/download_data.py --ice / --extract-only)
+-r requirements.txt
+# для М2: вырезки Sentinel-1 (scripts/s1_chips.py) и Sentinel-2 (scripts/download_flood_m2.py)
+pystac-client==0.9.1
+matplotlib==3.11.2

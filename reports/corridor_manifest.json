@@ -1,0 +1,50 @@
+{
+  "config": {
+    "daily_demand_tons": 25.0,
+    "horizon_days": 120,
+    "rail_lead_time_days": 6,
+    "rail_cap_tons": 120.0,
+    "rail_cost_per_ton": 8500.0,
+    "nb_holding_cost_per_ton_day": 450.0,
+    "crossing_cap_normal_tons": 60.0,
+    "crossing_cap_alt_tons": 8.0,
+    "crossing_cost_normal": 1800.0,
+    "crossing_cost_alt": 35000.0,
+    "yak_warehouse_cap_tons": 650.0,
+    "yak_overflow_capacity_tons": 0.0,
+    "yak_holding_cost_per_ton_day": 220.0,
+    "yak_overflow_cost_per_ton_day": 600.0,
+    "shortage_penalty_per_ton_day": 12000.0,
+    "safety_days": 3.0,
+    "initial_yak_tons": 225.0
+  },
+  "case": {
+    "label": "2024: подтверждённые даты переправы",
+    "start_date": "2024-03-01",
+    "ac": 46,
+    "ao": 84,
+    "cc": 45.0,
+    "co": 86.0,
+    "qc": 45.0,
+    "qo": 86.0,
+    "model_available": true,
+    "note": "Остальные параметры — допущения. Календарь — только прошлые подтверждённые годы; при отсутствии истории 15 апреля / 25 мая — явно заданный исходный сценарий. Преобразование спутника в дорожные даты: прошлые годы [2019, 2023] / [2019, 2020, 2021, 2022, 2023].",
+    "sources": [
+      "https://gtrksakha.ru/news/2024/04/15/ledovaya-pereprava-yakutsk-nizhnij-bestyah-zakryta-dlya-avtomobilnogo-dvizheniya/",
+      "https://ysia.ru/otkrylas-paromnaya-pereprava-po-marshrutu-yakutsk-nizhnij-bestyah/"
+    ]
+  },
+  "model_scope": "physical satellite breakup; road conversion estimated on earlier verified years",
+  "economic_scope": "operator demand, tariffs, allocated capacities, warehouse and opening stock are assumptions",
+  "objective": "minimum terminal shortfall first; then transport, holding, daily backlog and unpaid regular terminal transport",
+  "terminal_valuation": "hub * rail_rate + (hub + transit + NB) * normal_crossing_rate; future holding excluded",
+  "sha256": {
+    "okno/corridor.py": "648c8de20306a56c1f928aceff07239382c244f03e3b57c1537d2d64a3affd19",
+    "okno/economic_planner.py": "0d579559824b3ed7a9095ef9c7caa7330ccbb47a4a2ac5fb0f12fb9c5cbfa18a",
+    "okno/corridor_data.py": "d3f893bdd9f3616b3da3d8739e09b42629869a64564a3bd08af5d1f561dbc570",
+    "src/corridor_simulator.py": "cd090abd57cbb84fb7deb57493a4564dcac45170a1438a0004d1a9906a0e8c7a",
+    "src/model_window.py": "838deb8d730aaa53c16598b4ebb7a1734e2578f79cb0139ede5d0d33c40ab6cb",
+    "reports/window_forecasts_a3.csv": "47da4c7424abef0a7803edcbfda9f901f9506afe2108506f06f1f4f9fbf57379",
+    "data/rosstat_prices/yakutsk_mchs_crossing_dates.csv": "378bdc84c602e3dfdb28abb44db0eb45c71e357b72adac8bfe93e87415927c51"
+  }
+}

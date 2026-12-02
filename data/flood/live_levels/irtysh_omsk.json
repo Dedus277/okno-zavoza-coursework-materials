@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "pid": "irtysh_omsk",
+  "station": {
+    "geometry": {
+      "coordinates": [
+        73.32482,
+        55.00222
+      ],
+      "type": "Point"
+    },
+    "properties": {
+      "basin_code": "01",
+      "basin_name": null,
+      "bo_code": "14",
+      "bo_name": null,
+      "catchment_area_km2": 769000.0,
+      "has_discharge": true,
+      "name": "р.Иртыш - г.Омск",
+      "opened": "1891-01-01",
+      "post_code": "11048",
+      "subbasin_code": "01",
+      "subbasin_name": null,
+      "vhu_code": "14.01.01.003",
+      "vhu_name": null
+    },
+    "type": "Feature"
+  },
+  "checked_at": "2026-11-30T14:00:48.767631+00:00",
+  "last_success_at": null,
+  "records": [],
+  "sources": [
+    {
+      "source": "level_satellite",
+      "state": "no_data",
+      "records": 0,
+      "raw_sha256": "8f03a8f899ed0b4bb37b53abbf3654a545642c65ffea949ec529563fc84fa346",
+      "url": "https://level-satellite.ru/api/series",
+      "request": {
+        "post_code": "11048",
+        "date_from": "2026-10-16",
+        "date_to": "2026-11-30"
+      }
+    }
+  ]
+}

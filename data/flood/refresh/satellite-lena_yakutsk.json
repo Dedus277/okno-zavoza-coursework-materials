@@ -1,0 +1,13 @@
+{
+  "kind": "satellite",
+  "pid": "lena_yakutsk",
+  "state": "ok",
+  "checked_at": "2026-11-30T14:13:36.345354+00:00",
+  "last_success_at": "2026-11-30T14:13:36.345354+00:00",
+  "result": {
+    "state": "ok",
+    "acquired_at": "2026-11-16T03:00:11.024000Z",
+    "observed_fraction": 0.0206,
+    "version": "S2A_MSIL2A_20261116T030011_R032_T52VEP_20261116T053902"
+  }
+}
