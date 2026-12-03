@@ -2,12 +2,12 @@
   "kind": "satellite",
   "pid": "ishim_ishim",
   "state": "ok",
-  "checked_at": "2026-11-30T14:13:38.073638+00:00",
-  "last_success_at": "2026-11-30T14:13:38.073638+00:00",
+  "checked_at": "2026-12-03T00:24:04.179948+00:00",
+  "last_success_at": "2026-12-03T00:24:04.179948+00:00",
   "result": {
     "state": "ok",
-    "acquired_at": "2026-11-25T06:42:19.024000Z",
-    "observed_fraction": 0.0001361111111111111,
-    "version": "S2B_MSIL2A_20261125T064219_R120_T42VWH_20261125T085923"
+    "acquired_at": "2026-11-30T06:42:31.025000Z",
+    "observed_fraction": 0.09893333333333333,
+    "version": "S2C_MSIL2A_20261130T064231_R120_T42VWH_20261130T101404"
   }
 }
