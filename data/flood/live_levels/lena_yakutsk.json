@@ -26,8 +26,8 @@
     },
     "type": "Feature"
   },
-  "checked_at": "2026-12-03T00:03:08.685382+00:00",
-  "last_success_at": "2026-12-03T00:03:08.685382+00:00",
+  "checked_at": "2026-12-04T04:56:55.634735+00:00",
+  "last_success_at": "2026-12-04T04:56:55.634735+00:00",
   "records": [
     {
       "id": "d6bedfbb7697e2d21d3199ab",
@@ -767,8 +767,8 @@
       "available_at": "2026-12-03T00:03:07.639581+00:00",
       "first_seen_at": "2026-12-03T00:03:07.639581+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-03+00%3A00&time_offset=0",
-      "raw_sha256": "c09c1c5b1d806df422c6b63c9c9c32cd53a287475539ba110c597ce89d1e082e",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-04+00%3A00&time_offset=0",
+      "raw_sha256": "a6f6ddc3c99d82f86b52b030718678f022c96181fa0dfea96bf0a4d8fdf3a40c",
       "units": "cm above gauge zero"
     },
     {
@@ -781,8 +781,8 @@
       "available_at": "2026-12-03T00:03:07.639581+00:00",
       "first_seen_at": "2026-12-03T00:03:07.639581+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-03+00%3A00&time_offset=0",
-      "raw_sha256": "c09c1c5b1d806df422c6b63c9c9c32cd53a287475539ba110c597ce89d1e082e",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-04+00%3A00&time_offset=0",
+      "raw_sha256": "a6f6ddc3c99d82f86b52b030718678f022c96181fa0dfea96bf0a4d8fdf3a40c",
       "units": "cm above gauge zero"
     },
     {
@@ -795,8 +795,8 @@
       "available_at": "2026-11-30T14:00:44.723281+00:00",
       "first_seen_at": "2026-11-30T14:00:44.723281+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-03+00%3A00&time_offset=0",
-      "raw_sha256": "c09c1c5b1d806df422c6b63c9c9c32cd53a287475539ba110c597ce89d1e082e",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-04+00%3A00&time_offset=0",
+      "raw_sha256": "a6f6ddc3c99d82f86b52b030718678f022c96181fa0dfea96bf0a4d8fdf3a40c",
       "units": "cm above gauge zero"
     },
     {
@@ -809,8 +809,8 @@
       "available_at": "2026-12-03T00:03:07.639581+00:00",
       "first_seen_at": "2026-12-03T00:03:07.639581+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-03+00%3A00&time_offset=0",
-      "raw_sha256": "c09c1c5b1d806df422c6b63c9c9c32cd53a287475539ba110c597ce89d1e082e",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-04+00%3A00&time_offset=0",
+      "raw_sha256": "a6f6ddc3c99d82f86b52b030718678f022c96181fa0dfea96bf0a4d8fdf3a40c",
       "units": "cm above gauge zero"
     }
   ],
@@ -818,12 +818,12 @@
     {
       "source": "meteo_dv",
       "state": "ok",
-      "records": 5,
-      "raw_sha256": "c09c1c5b1d806df422c6b63c9c9c32cd53a287475539ba110c597ce89d1e082e",
-      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-03+00%3A00&time_offset=0",
+      "records": 4,
+      "raw_sha256": "a6f6ddc3c99d82f86b52b030718678f022c96181fa0dfea96bf0a4d8fdf3a40c",
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-04+00%3A00&time_offset=0",
       "request": {
         "station_code": "3045",
-        "date_loc": "2026-12-03 00:00",
+        "date_loc": "2026-12-04 00:00",
         "time_offset": 0
       }
     },
@@ -831,12 +831,12 @@
       "source": "level_satellite",
       "state": "no_data",
       "records": 0,
-      "raw_sha256": "4c74c9a2c9e3a3c67854b7d48724233780ba9243028c74059cbcac684c839414",
+      "raw_sha256": "39605c7715870183b09effdfc7db81f0c37fedc85798a07fb0b8dc4144051d72",
       "url": "https://level-satellite.ru/api/series",
       "request": {
         "post_code": "3045",
-        "date_from": "2026-10-19",
-        "date_to": "2026-12-03"
+        "date_from": "2026-10-20",
+        "date_to": "2026-12-04"
       }
     }
   ]

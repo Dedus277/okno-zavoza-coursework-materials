@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T00:25:05.924902+00:00",
+  "checked_at": "2026-12-04T05:10:32.459893+00:00",
   "source": "USGS Landsat Collection 2 Level-2 / Microsoft Planetary Computer",
   "points": {
     "lensk": {
@@ -16,7 +16,7 @@
       "valid_pixels": 3246,
       "river_pixels": 5891,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "olekminsk": {
       "item_id": "LC08_L2SP_126018_20261028_02_T1",
@@ -31,7 +31,7 @@
       "valid_pixels": 7769,
       "river_pixels": 8814,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "pokrovsk": {
       "item_id": "LC08_L2SP_121017_20261009_02_T1",
@@ -46,7 +46,7 @@
       "valid_pixels": 16568,
       "river_pixels": 16579,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "yakutsk_crossing": {
       "item_id": "LC09_L2SP_120017_20261010_02_T1",
@@ -61,7 +61,7 @@
       "valid_pixels": 17734,
       "river_pixels": 19988,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "sangar": {
       "item_id": "LC09_L2SP_124015_20261022_02_T1",
@@ -76,7 +76,7 @@
       "valid_pixels": 12039,
       "river_pixels": 12420,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "zhigansk": {
       "item_id": "LC09_L2SP_127013_20261011_02_T1",
@@ -91,7 +91,7 @@
       "valid_pixels": 3146,
       "river_pixels": 5799,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     },
     "kyusyur": {
       "item_id": "LC09_L2SP_128010_20260916_02_T1",
@@ -106,7 +106,7 @@
       "valid_pixels": 12377,
       "river_pixels": 12587,
       "status": "ready",
-      "checked_at": "2026-12-03T00:25:05.924902+00:00"
+      "checked_at": "2026-12-04T05:10:32.459893+00:00"
     }
   }
 }
