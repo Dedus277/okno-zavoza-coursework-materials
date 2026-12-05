@@ -1,0 +1,234 @@
+{
+  "algorithm": "s2-water-v1.1",
+  "parameters": {
+    "mndwi_min": 0.1,
+    "ndvi_max": 0.3,
+    "nir_max": 0.15,
+    "buffer_pixels": 2,
+    "pixel_size_m": 20,
+    "baseline_min_observations": 2,
+    "abstain_scl_water_conflict": true
+  },
+  "pid": "tom_tomsk",
+  "acquired_at": "2026-12-04T05:32:19.024000Z",
+  "product_generated_at": "2026-12-04T07:34:20.000000Z",
+  "processed_at": "2026-12-05T11:27:48.712417+00:00",
+  "source": "Copernicus Sentinel-2 L2A / Microsoft Planetary Computer",
+  "station": {
+    "geometry": {
+      "coordinates": [
+        84.960621,
+        56.447785
+      ],
+      "type": "Point"
+    },
+    "properties": {
+      "basin_code": "01",
+      "basin_name": null,
+      "bo_code": "13",
+      "bo_name": null,
+      "catchment_area_km2": 57000.0,
+      "has_discharge": true,
+      "name": "р.Томь - г.Томск",
+      "opened": "1963-08-15",
+      "post_code": "10251",
+      "subbasin_code": "03",
+      "subbasin_name": null,
+      "vhu_code": "13.01.03.004",
+      "vhu_name": null
+    },
+    "type": "Feature"
+  },
+  "grid": {
+    "crs": "EPSG:32645",
+    "transform": [
+      20.0,
+      0.0,
+      368280.0,
+      0.0,
+      -20.0,
+      6263800.0
+    ],
+    "width": 600,
+    "height": 600
+  },
+  "overlay_coordinates": [
+    [
+      84.86010319340281,
+      56.50336555204117
+    ],
+    [
+      85.0603540539736,
+      56.50336555204117
+    ],
+    [
+      85.0603540539736,
+      56.392322189198055
+    ],
+    [
+      84.86010319340281,
+      56.392322189198055
+    ]
+  ],
+  "statistics": {
+    "total_km2": 144.0,
+    "observed_fraction": 0.06498055555555556,
+    "observed_km2": 9.3572,
+    "water_km2": 0.0,
+    "new_water_km2": 0.0,
+    "comparable_km2": 9.344000000000001,
+    "water_unknown_baseline_km2": 0.0,
+    "scl_water_agreement_iou": null
+  },
+  "observation": {
+    "item_id": "S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420",
+    "acquired_at": "2026-12-04T05:32:19.024000Z",
+    "fetched_at": "2026-12-05T11:27:48.334479+00:00",
+    "generated_at": "2026-12-04T07:34:20.000000Z",
+    "cloud_scene_percent": 79.231489,
+    "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420",
+    "files": {
+      "scenes/S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420/dn.npz": "769d11153f09c47ee3665926e72bdb6489b275e0d0cfa2815ed0ae40a5373d65",
+      "scenes/S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420/product.xml": "c05e45ea26b58059749bae81a7ea0db70536e72cfcdf38514c3d83a41a16c1bc",
+      "scenes/S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420/stac-9aae7be93f8346c6ab9197e5eb836218527c8eb310af310765459006cc9d77c0.json": "9aae7be93f8346c6ab9197e5eb836218527c8eb310af310765459006cc9d77c0",
+      "scenes/S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420/crop.json": "eb38d26d4cbccc321124d793e39d8c51192b07c8e7b2c5c05ce9d8d83bd869ea"
+    },
+    "radiometry": {
+      "quantification": 10000.0,
+      "offsets": {
+        "B02": -1000.0,
+        "B03": -1000.0,
+        "B04": -1000.0,
+        "B08": -1000.0,
+        "B11": -1000.0
+      }
+    }
+  },
+  "references": [
+    {
+      "item_id": "S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515",
+      "acquired_at": "2025-06-27T05:27:11.025000Z",
+      "fetched_at": "2026-11-10T12:49:46.097228+00:00",
+      "generated_at": "2025-06-27T08:55:15.000000Z",
+      "cloud_scene_percent": 0.005215,
+      "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515",
+      "files": {
+        "scenes/S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515/dn.npz": "56d87e4ecc970631ed29c2f806a45e715bfc5296660f161090016cd2f36ac29c",
+        "scenes/S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515/product.xml": "30eea76cab5d70a1d292078c5f37694c8a433d5c723a2f474bfe779e1cbfca72",
+        "scenes/S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515/stac-554f262f3c8e6db315e0e42ad68eea88b7c201e0c49df228a883a5fdb8188861.json": "554f262f3c8e6db315e0e42ad68eea88b7c201e0c49df228a883a5fdb8188861",
+        "scenes/S2C_MSIL2A_20250627T052711_R105_T45VUC_20250627T085515/crop.json": "07bf7bcf60e65e6551d0ce03320c4f68b5d0d9d03b3f5f5f0700ce6161e44a98"
+      },
+      "radiometry": {
+        "quantification": 10000.0,
+        "offsets": {
+          "B02": -1000.0,
+          "B03": -1000.0,
+          "B04": -1000.0,
+          "B08": -1000.0,
+          "B11": -1000.0
+        }
+      }
+    },
+    {
+      "item_id": "S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349",
+      "acquired_at": "2025-07-25T05:36:49.024000Z",
+      "fetched_at": "2026-11-10T12:49:56.337642+00:00",
+      "generated_at": "2025-07-25T07:53:49.000000Z",
+      "cloud_scene_percent": 0.009323,
+      "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349",
+      "files": {
+        "scenes/S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349/dn.npz": "3d4839f866646ba1eb44f409e522a887afb6188fb1dd58a7317d5a1919395ae6",
+        "scenes/S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349/product.xml": "689eae94c823cc3ab662a4f75f0bcc8e366041713147774b3fab8bd6ec2a33a6",
+        "scenes/S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349/stac-24abb1690d52d7aea06136de7e904dc5f2fad48700502fc2ef605b6d1c4e414c.json": "24abb1690d52d7aea06136de7e904dc5f2fad48700502fc2ef605b6d1c4e414c",
+        "scenes/S2B_MSIL2A_20250725T053649_R005_T45VUC_20250725T075349/crop.json": "153106d507f324b8f3218374819fe4e4cc95ae61d5dda61a830fe149d52ed44f"
+      },
+      "radiometry": {
+        "quantification": 10000.0,
+        "offsets": {
+          "B02": -1000.0,
+          "B03": -1000.0,
+          "B04": -1000.0,
+          "B08": -1000.0,
+          "B11": -1000.0
+        }
+      }
+    },
+    {
+      "item_id": "S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307",
+      "acquired_at": "2025-07-05T05:36:49.024000Z",
+      "fetched_at": "2026-11-10T12:50:06.312585+00:00",
+      "generated_at": "2025-07-05T07:43:07.000000Z",
+      "cloud_scene_percent": 7.895621,
+      "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/sentinel-2-l2a/items/S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307",
+      "files": {
+        "scenes/S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307/dn.npz": "75406d0872a9c20ab4c23c6480dc440078cd8bf5ef03e8ab0fdd0c56167351c4",
+        "scenes/S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307/product.xml": "526dfff4907d9b7fe7e0f463a12f9c00a666b51aa13341f5cf36a90000329af3",
+        "scenes/S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307/stac-5a86d9b056ddaaba5521fc1767de3c108d26dcbc117418d3062c56dbef249f92.json": "5a86d9b056ddaaba5521fc1767de3c108d26dcbc117418d3062c56dbef249f92",
+        "scenes/S2B_MSIL2A_20250705T053649_R005_T45VUC_20250705T074307/crop.json": "ef3cd373380e68e31ac98be69f086ef325c6e00f78293f7225e737b18ce66f65"
+      },
+      "radiometry": {
+        "quantification": 10000.0,
+        "offsets": {
+          "B02": -1000.0,
+          "B03": -1000.0,
+          "B04": -1000.0,
+          "B08": -1000.0,
+          "B11": -1000.0
+        }
+      }
+    }
+  ],
+  "selection_window": [
+    "2026-11-21",
+    "2026-12-05"
+  ],
+  "selection": "latest scene with local SCL visibility >=50%, otherwise maximum local visibility",
+  "selection_candidates": [
+    {
+      "item_id": "S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420",
+      "acquired_at": "2026-12-04T05:32:19.024000Z",
+      "local_scl_visible_fraction": 0.06498055555555556
+    },
+    {
+      "item_id": "S2C_MSIL2A_20261202T054211_R005_T45VUC_20261202T090656",
+      "acquired_at": "2026-12-02T05:42:11.025000Z",
+      "local_scl_visible_fraction": 0.0053638888888888885
+    },
+    {
+      "item_id": "S2A_MSIL2A_20261201T053231_R105_T45VUC_20261201T084006",
+      "acquired_at": "2026-12-01T05:32:31.024000Z",
+      "local_scl_visible_fraction": 0.0
+    },
+    {
+      "item_id": "S2C_MSIL2A_20261129T053201_R105_T45VUC_20261129T083607",
+      "acquired_at": "2026-11-29T05:32:01.025000Z",
+      "local_scl_visible_fraction": 0.0
+    },
+    {
+      "item_id": "S2B_MSIL2A_20261127T054159_R005_T45VUC_20261127T073544",
+      "acquired_at": "2026-11-27T05:41:59.024000Z",
+      "local_scl_visible_fraction": 0.0
+    },
+    {
+      "item_id": "S2A_MSIL2A_20261124T054241_R005_T45VUC_20261124T085457",
+      "acquired_at": "2026-11-24T05:42:41.024000Z",
+      "local_scl_visible_fraction": 0.0
+    },
+    {
+      "item_id": "S2B_MSIL2A_20261124T053149_R105_T45VUC_20261124T073031",
+      "acquired_at": "2026-11-24T05:31:49.024000Z",
+      "local_scl_visible_fraction": 0.0
+    },
+    {
+      "item_id": "S2C_MSIL2A_20261122T054141_R005_T45VUC_20261122T085506",
+      "acquired_at": "2026-11-22T05:41:41.025000Z",
+      "local_scl_visible_fraction": 0.0
+    }
+  ],
+  "files": {
+    "mask.npz": "676e0d188611045c6f4ca9b33a50d6c7361bf2ea3c1332f1c02f8ab332741329",
+    "rgb.png": "a945fd35774beccc4eb8839aa28410921e335893c2a3d95696017db5d97624e9",
+    "baseline.png": "e0537daa2e11674b7070b170445ebe93fe8372962d417024cf41f2224417f1db",
+    "overlay.png": "4d1886a1a8102097bc122bc63d992c78a0e5ebd9351a07acab2a746d3e42291b"
+  }
+}
