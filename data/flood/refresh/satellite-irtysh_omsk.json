@@ -2,8 +2,8 @@
   "kind": "satellite",
   "pid": "irtysh_omsk",
   "state": "ok",
-  "checked_at": "2026-12-07T12:35:08.466547+00:00",
-  "last_success_at": "2026-12-07T12:35:08.466547+00:00",
+  "checked_at": "2026-12-08T15:14:10.707547+00:00",
+  "last_success_at": "2026-12-08T15:14:10.707547+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-11-29T06:33:11.024000Z",

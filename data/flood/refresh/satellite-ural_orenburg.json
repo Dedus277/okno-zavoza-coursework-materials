@@ -2,12 +2,12 @@
   "kind": "satellite",
   "pid": "ural_orenburg",
   "state": "ok",
-  "checked_at": "2026-12-07T12:35:02.192778+00:00",
-  "last_success_at": "2026-12-07T12:35:02.192778+00:00",
+  "checked_at": "2026-12-08T15:14:04.346339+00:00",
+  "last_success_at": "2026-12-08T15:14:04.346339+00:00",
   "result": {
     "state": "ok",
-    "acquired_at": "2026-12-04T07:23:11.024000Z",
-    "observed_fraction": 0.0008944444444444445,
-    "version": "S2A_MSIL2A_20261204T072311_R006_T39UYT_20261204T105207"
+    "acquired_at": "2026-12-07T07:23:09.024000Z",
+    "observed_fraction": 0.003036111111111111,
+    "version": "S2B_MSIL2A_20261207T072309_R006_T39UYT_20261207T093224"
   }
 }
