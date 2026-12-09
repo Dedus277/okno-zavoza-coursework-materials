@@ -2,12 +2,12 @@
   "kind": "satellite",
   "pid": "tobol_kurgan",
   "state": "ok",
-  "checked_at": "2026-12-08T15:13:54.465841+00:00",
-  "last_success_at": "2026-12-08T15:13:54.465841+00:00",
+  "checked_at": "2026-12-09T16:33:05.068015+00:00",
+  "last_success_at": "2026-12-09T16:33:05.068015+00:00",
   "result": {
     "state": "ok",
-    "acquired_at": "2026-12-03T06:52:41.025000Z",
-    "observed_fraction": 0.1152611111111111,
-    "version": "S2C_MSIL2A_20261203T065241_R020_T41UPB_20261203T092704"
+    "acquired_at": "2026-12-08T06:52:59.024000Z",
+    "observed_fraction": 0.141525,
+    "version": "S2B_MSIL2A_20261208T065259_R020_T41UPB_20261208T085931"
   }
 }

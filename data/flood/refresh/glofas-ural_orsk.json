@@ -2,14 +2,14 @@
   "kind": "glofas",
   "pid": "ural_orsk",
   "state": "ok",
-  "checked_at": "2026-12-08T15:01:51.581317+00:00",
-  "last_success_at": "2026-12-08T15:01:51.581317+00:00",
+  "checked_at": "2026-12-09T16:24:22.870819+00:00",
+  "last_success_at": "2026-12-09T16:24:22.870819+00:00",
   "result": {
     "state": "ok",
-    "fetched_at": "2026-12-08T15:01:51.574317+00:00",
-    "start": "2026-12-09",
-    "end": "2026-12-15",
+    "fetched_at": "2026-12-09T16:24:22.862081+00:00",
+    "start": "2026-12-10",
+    "end": "2026-12-16",
     "members": 50,
-    "version": "6d8c821bb07e20612c247e287d4a00f72139447fdb37a86c0a4919e1fe30117e"
+    "version": "1abe749a84bcd87a4cab8cefe5feb6b5bea5a7485e0b2b1ca42b5a5333bac16d"
   }
 }

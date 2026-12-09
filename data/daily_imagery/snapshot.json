@@ -1,102 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T15:15:00.833258+00:00",
+  "checked_at": "2026-12-09T16:33:56.248282+00:00",
   "source": "NASA Global Imagery Browse Services (GIBS)",
   "window_km": 80,
   "errors": [],
   "records": [
-    {
-      "point": "kyusyur",
-      "source": "modis_aqua",
-      "date": "2026-11-08",
-      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
-      "bbox": [
-        126.28667437993417,
-        70.3269755300036,
-        128.45952562006582,
-        71.04562446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
-      "bytes": 2324,
-      "nonempty_fraction": 0.0,
-      "status": "no_data",
-      "cloud_quality": "not_assessed",
-      "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
-    },
-    {
-      "point": "kyusyur",
-      "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        126.28667437993417,
-        70.3269755300036,
-        128.45952562006582,
-        71.04562446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
-      "bytes": 2324,
-      "nonempty_fraction": 0.0,
-      "status": "no_data",
-      "cloud_quality": "not_assessed",
-      "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
-    },
-    {
-      "point": "kyusyur",
-      "source": "viirs_noaa20",
-      "date": "2026-11-08",
-      "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
-      "bbox": [
-        126.28667437993417,
-        70.3269755300036,
-        128.45952562006582,
-        71.04562446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
-      "bytes": 2324,
-      "nonempty_fraction": 0.0,
-      "status": "no_data",
-      "cloud_quality": "not_assessed",
-      "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
-    },
-    {
-      "point": "kyusyur",
-      "source": "viirs_noaa21",
-      "date": "2026-11-08",
-      "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
-      "bbox": [
-        126.28667437993417,
-        70.3269755300036,
-        128.45952562006582,
-        71.04562446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
-      "bytes": 2324,
-      "nonempty_fraction": 0.0,
-      "status": "no_data",
-      "cloud_quality": "not_assessed",
-      "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
-    },
     {
       "point": "kyusyur",
       "source": "modis_aqua",
@@ -2316,7 +2224,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2347,7 +2255,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2370,7 +2278,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2393,7 +2301,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2424,7 +2332,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2447,7 +2355,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2470,7 +2378,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2501,7 +2409,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2524,7 +2432,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2547,7 +2455,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2578,7 +2486,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2601,7 +2509,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2624,7 +2532,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2655,7 +2563,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2678,7 +2586,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2701,7 +2609,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2732,7 +2640,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2755,7 +2663,7 @@
         128.45952562006582,
         71.04562446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -2768,96 +2676,81 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "lensk",
+      "point": "kyusyur",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        114.19732849182294,
-        60.368275530003594,
-        115.66707150817705,
-        61.08692446999641
+        126.28667437993417,
+        70.3269755300036,
+        128.45952562006582,
+        71.04562446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "d390d317d1a21716c5470408a132a724c8b38b93c42d5abe9865e618ede21767",
-      "bytes": 109994,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "lensk",
+      "point": "kyusyur",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        114.19732849182294,
-        60.368275530003594,
-        115.66707150817705,
-        61.08692446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "8b32c76eafc367a7ee0c055b1eb6ce3f889c39dabba03d3127ceb9785179f442",
-      "bytes": 68803,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "lensk",
+      "point": "kyusyur",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        114.19732849182294,
-        60.368275530003594,
-        115.66707150817705,
-        61.08692446999641
+        126.28667437993417,
+        70.3269755300036,
+        128.45952562006582,
+        71.04562446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "b13d85183d619e1874781798997dccb4f5102a6babbd511ede210f6409b7958d",
-      "bytes": 133496,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "lensk",
+      "point": "kyusyur",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        114.19732849182294,
-        60.368275530003594,
-        115.66707150817705,
-        61.08692446999641
+        126.28667437993417,
+        70.3269755300036,
+        128.45952562006582,
+        71.04562446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "1218daa9a7540d572fa81c17c4b8e803566aef96e14d6ed73b45fd942073d0e9",
-      "bytes": 132419,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.286674380%2C70.326975530%2C128.459525620%2C71.045624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "lensk",
@@ -5078,7 +4971,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5109,7 +5002,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5132,7 +5025,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5155,7 +5048,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5186,7 +5079,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5209,7 +5102,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5232,7 +5125,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5263,7 +5156,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5286,7 +5179,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5309,7 +5202,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5340,7 +5233,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5363,7 +5256,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5386,7 +5279,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5417,7 +5310,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5440,7 +5333,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5463,7 +5356,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5494,7 +5387,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5517,7 +5410,7 @@
         115.66707150817705,
         61.08692446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -5530,96 +5423,81 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "olekminsk",
+      "point": "lensk",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        119.72118762341901,
-        60.024975530003594,
-        121.175412376581,
-        60.74362446999641
+        114.19732849182294,
+        60.368275530003594,
+        115.66707150817705,
+        61.08692446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "847c773af5933ef20fc1c1a13b0ccf3e561c296f30330e18fb953273e960bf80",
-      "bytes": 93912,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "olekminsk",
+      "point": "lensk",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        119.72118762341901,
-        60.024975530003594,
-        121.175412376581,
-        60.74362446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "fc374bf49645d21f30ba640d0b9285a53b738ea6dcc885236c951c461e41efeb",
-      "bytes": 254156,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "olekminsk",
+      "point": "lensk",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        119.72118762341901,
-        60.024975530003594,
-        121.175412376581,
-        60.74362446999641
+        114.19732849182294,
+        60.368275530003594,
+        115.66707150817705,
+        61.08692446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "f65518573a411b7f0331f4911ea32f7e8be3033fcf9c3cce6e723b6ba5cd189b",
-      "bytes": 128246,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "olekminsk",
+      "point": "lensk",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        119.72118762341901,
-        60.024975530003594,
-        121.175412376581,
-        60.74362446999641
+        114.19732849182294,
+        60.368275530003594,
+        115.66707150817705,
+        61.08692446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "acaa1c38af338b77f8ef8cde8fdd89e235a35442f0b6d59374b283d22a746287",
-      "bytes": 112490,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=114.197328492%2C60.368275530%2C115.667071508%2C61.086924470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "olekminsk",
@@ -7840,7 +7718,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7871,7 +7749,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7894,7 +7772,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7917,7 +7795,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7948,7 +7826,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7971,7 +7849,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -7994,7 +7872,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8025,7 +7903,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8048,7 +7926,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8071,7 +7949,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8102,7 +7980,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8125,7 +8003,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8148,7 +8026,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8179,7 +8057,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8202,7 +8080,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8225,7 +8103,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8256,7 +8134,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8279,7 +8157,7 @@
         121.175412376581,
         60.74362446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -8292,96 +8170,81 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "pokrovsk",
+      "point": "olekminsk",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        128.41241759930764,
-        61.12547553000359,
-        129.91778240069235,
-        61.84412446999641
+        119.72118762341901,
+        60.024975530003594,
+        121.175412376581,
+        60.74362446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "446af439fd005db729ab6df7ab25eeacfb7e9ecda16d70b44885552a92a52e1e",
-      "bytes": 372336,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "pokrovsk",
+      "point": "olekminsk",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        128.41241759930764,
-        61.12547553000359,
-        129.91778240069235,
-        61.84412446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "ebd641649b098d06b1fda328d5055db938cd28286dfaf2c7982e8458a4320cf5",
-      "bytes": 388125,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "pokrovsk",
+      "point": "olekminsk",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        128.41241759930764,
-        61.12547553000359,
-        129.91778240069235,
-        61.84412446999641
+        119.72118762341901,
+        60.024975530003594,
+        121.175412376581,
+        60.74362446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "6b0403e49209ddeaa6610751c004082f70ef78256795fd1bc8c8d29c1838bf52",
-      "bytes": 339082,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "pokrovsk",
+      "point": "olekminsk",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        128.41241759930764,
-        61.12547553000359,
-        129.91778240069235,
-        61.84412446999641
+        119.72118762341901,
+        60.024975530003594,
+        121.175412376581,
+        60.74362446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "d554cc5f29918f9efedcc12089f5d6e9e12325775768ffec9249ad870e48c762",
-      "bytes": 354734,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=119.721187623%2C60.024975530%2C121.175412377%2C60.743624470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "pokrovsk",
@@ -10602,7 +10465,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10633,7 +10496,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10656,7 +10519,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10679,7 +10542,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10710,7 +10573,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10733,7 +10596,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10756,7 +10619,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10787,7 +10650,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10810,7 +10673,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10833,7 +10696,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10864,7 +10727,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10887,7 +10750,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10910,7 +10773,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10941,7 +10804,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10964,7 +10827,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -10987,7 +10850,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -11018,7 +10881,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -11041,7 +10904,7 @@
         129.91778240069235,
         61.84412446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -11054,65 +10917,50 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "sangar",
+      "point": "pokrovsk",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        126.67291237455593,
-        63.56567553000359,
-        128.30788762544404,
-        64.2843244699964
+        128.41241759930764,
+        61.12547553000359,
+        129.91778240069235,
+        61.84412446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "46b83adf051823e0dfda556d29ef4f31f342925e581782e588d95240964b4b73",
-      "bytes": 203648,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "sangar",
+      "point": "pokrovsk",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        126.67291237455593,
-        63.56567553000359,
-        128.30788762544404,
-        64.2843244699964
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "c24c7affc586402b9afae73f2343aa971c623f878075698809113ad3280a7087",
-      "bytes": 364559,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "sangar",
+      "point": "pokrovsk",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        126.67291237455593,
-        63.56567553000359,
-        128.30788762544404,
-        64.2843244699964
+        128.41241759930764,
+        61.12547553000359,
+        129.91778240069235,
+        61.84412446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
       "bytes": 2324,
       "nonempty_fraction": 0.0,
@@ -11120,22 +10968,22 @@
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "sangar",
+      "point": "pokrovsk",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        126.67291237455593,
-        63.56567553000359,
-        128.30788762544404,
-        64.2843244699964
+        128.41241759930764,
+        61.12547553000359,
+        129.91778240069235,
+        61.84412446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=128.412417599%2C61.125475530%2C129.917782401%2C61.844124470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
       "bytes": 2324,
       "nonempty_fraction": 0.0,
@@ -11143,7 +10991,7 @@
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "sangar",
@@ -13364,7 +13212,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13395,7 +13243,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13418,7 +13266,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13441,7 +13289,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13472,7 +13320,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13495,7 +13343,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13518,7 +13366,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13549,7 +13397,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13572,7 +13420,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13595,7 +13443,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13626,7 +13474,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13649,7 +13497,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13672,7 +13520,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13703,7 +13551,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13726,7 +13574,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13749,7 +13597,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13780,7 +13628,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13803,7 +13651,7 @@
         128.30788762544404,
         64.2843244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -13816,96 +13664,81 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "yakutsk_crossing",
+      "point": "sangar",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        129.07570973963323,
-        61.63707553000359,
-        130.6062902603668,
-        62.35572446999641
+        126.67291237455593,
+        63.56567553000359,
+        128.30788762544404,
+        64.2843244699964
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "896f97b2c23b0198e47183505d9269c73e71c0292997477058a9d6ca3aeabe16",
-      "bytes": 372652,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "yakutsk_crossing",
+      "point": "sangar",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        129.07570973963323,
-        61.63707553000359,
-        130.6062902603668,
-        62.35572446999641
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "58139fa4916562ceceed64962c995ecf6ce6eaa4a9b4e0d35f07169901400fb9",
-      "bytes": 374333,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "yakutsk_crossing",
+      "point": "sangar",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        129.07570973963323,
-        61.63707553000359,
-        130.6062902603668,
-        62.35572446999641
+        126.67291237455593,
+        63.56567553000359,
+        128.30788762544404,
+        64.2843244699964
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "28b9019c4aca06ab2ef7e26a74733442143f93a3bd104a2f50dd66d738350819",
-      "bytes": 313794,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "yakutsk_crossing",
+      "point": "sangar",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        129.07570973963323,
-        61.63707553000359,
-        130.6062902603668,
-        62.35572446999641
+        126.67291237455593,
+        63.56567553000359,
+        128.30788762544404,
+        64.2843244699964
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-14T10:02:08.716561+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "16bdcbf1934507b70a34094f04188241ea73ebb112d1d9686ed5d862a8071886",
-      "bytes": 338895,
-      "nonempty_fraction": 1.0,
-      "status": "image",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=126.672912375%2C63.565675530%2C128.307887625%2C64.284324470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "yakutsk_crossing",
@@ -16126,7 +15959,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16157,7 +15990,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16180,7 +16013,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16203,7 +16036,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16234,7 +16067,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16257,7 +16090,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16280,7 +16113,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16311,7 +16144,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16334,7 +16167,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16357,7 +16190,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16388,7 +16221,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16411,7 +16244,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16434,7 +16267,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16465,7 +16298,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16488,7 +16321,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16511,7 +16344,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16542,7 +16375,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16565,7 +16398,7 @@
         130.6062902603668,
         62.35572446999641
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -16578,19 +16411,19 @@
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
     },
     {
-      "point": "zhigansk",
+      "point": "yakutsk_crossing",
       "source": "modis_aqua",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "bbox": [
-        122.43382048500102,
-        66.41787553000358,
-        124.25637951499898,
-        67.1365244699964
+        129.07570973963323,
+        61.63707553000359,
+        130.6062902603668,
+        62.35572446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
       "bytes": 2324,
       "nonempty_fraction": 0.0,
@@ -16598,45 +16431,30 @@
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "zhigansk",
+      "point": "yakutsk_crossing",
       "source": "modis_terra",
-      "date": "2026-11-08",
-      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
-      "bbox": [
-        122.43382048500102,
-        66.41787553000358,
-        124.25637951499898,
-        67.1365244699964
-      ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Terra_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
-      "sha256": "0cc6d453798b94c9b7c6f5a7e220bce82bb35d3c8d7fa417046801d4637c745b",
-      "bytes": 94705,
-      "nonempty_fraction": 1.0,
-      "status": "image",
-      "cloud_quality": "not_assessed",
+      "date": "2026-12-09",
+      "status": "not_published",
       "usage": "visual_review_only",
-      "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "ml_ready": false
     },
     {
-      "point": "zhigansk",
+      "point": "yakutsk_crossing",
       "source": "viirs_noaa20",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "bbox": [
-        122.43382048500102,
-        66.41787553000358,
-        124.25637951499898,
-        67.1365244699964
+        129.07570973963323,
+        61.63707553000359,
+        130.6062902603668,
+        62.35572446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
       "bytes": 2324,
       "nonempty_fraction": 0.0,
@@ -16644,22 +16462,22 @@
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
-      "point": "zhigansk",
+      "point": "yakutsk_crossing",
       "source": "viirs_noaa21",
-      "date": "2026-11-08",
+      "date": "2026-12-09",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "bbox": [
-        122.43382048500102,
-        66.41787553000358,
-        124.25637951499898,
-        67.1365244699964
+        129.07570973963323,
+        61.63707553000359,
+        130.6062902603668,
+        62.35572446999641
       ],
-      "fetched_at": "2026-11-14T10:02:08.716561+00:00",
-      "available_at": "2026-11-13T08:28:02.620752+00:00",
-      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-11-08",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=129.075709740%2C61.637075530%2C130.606290260%2C62.355724470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
       "bytes": 2324,
       "nonempty_fraction": 0.0,
@@ -16667,7 +16485,7 @@
       "cloud_quality": "not_assessed",
       "usage": "visual_review_only",
       "ml_ready": false,
-      "first_received_at": "2026-11-13T08:28:02.620752+00:00"
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     },
     {
       "point": "zhigansk",
@@ -18888,7 +18706,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -18919,7 +18737,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -18942,7 +18760,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-03T00:25:17.928809+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-03",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -18965,7 +18783,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -18996,7 +18814,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19019,7 +18837,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-04T05:10:47.887630+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-04",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19042,7 +18860,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19073,7 +18891,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19096,7 +18914,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-05T11:28:42.202458+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-05",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19119,7 +18937,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19150,7 +18968,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19173,7 +18991,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-06T12:36:04.223218+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-06",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19196,7 +19014,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19227,7 +19045,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19250,7 +19068,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-07T12:36:02.107269+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-07",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19273,7 +19091,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19304,7 +19122,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19327,7 +19145,7 @@
         124.25637951499898,
         67.1365244699964
       ],
-      "fetched_at": "2026-12-08T15:15:00.833258+00:00",
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
       "available_at": "2026-12-08T15:15:00.833258+00:00",
       "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-08",
       "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
@@ -19338,6 +19156,83 @@
       "usage": "visual_review_only",
       "ml_ready": false,
       "first_received_at": "2026-12-08T15:15:00.833258+00:00"
+    },
+    {
+      "point": "zhigansk",
+      "source": "modis_aqua",
+      "date": "2026-12-09",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "bbox": [
+        122.43382048500102,
+        66.41787553000358,
+        124.25637951499898,
+        67.1365244699964
+      ],
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
+      "cloud_quality": "not_assessed",
+      "usage": "visual_review_only",
+      "ml_ready": false,
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
+    },
+    {
+      "point": "zhigansk",
+      "source": "modis_terra",
+      "date": "2026-12-09",
+      "status": "not_published",
+      "usage": "visual_review_only",
+      "ml_ready": false
+    },
+    {
+      "point": "zhigansk",
+      "source": "viirs_noaa20",
+      "date": "2026-12-09",
+      "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+      "bbox": [
+        122.43382048500102,
+        66.41787553000358,
+        124.25637951499898,
+        67.1365244699964
+      ],
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
+      "cloud_quality": "not_assessed",
+      "usage": "visual_review_only",
+      "ml_ready": false,
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
+    },
+    {
+      "point": "zhigansk",
+      "source": "viirs_noaa21",
+      "date": "2026-12-09",
+      "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
+      "bbox": [
+        122.43382048500102,
+        66.41787553000358,
+        124.25637951499898,
+        67.1365244699964
+      ],
+      "fetched_at": "2026-12-09T16:33:56.248282+00:00",
+      "available_at": "2026-12-09T16:33:56.248282+00:00",
+      "url": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=122.433820485%2C66.417875530%2C124.256379515%2C67.136524470&WIDTH=512&HEIGHT=512&FORMAT=image%2Fpng&TRANSPARENT=TRUE&TIME=2026-12-09",
+      "sha256": "6dd7b30ca2443a17023ac30706b5195268943ff4d82c948cfb72ef800e8bbdd5",
+      "bytes": 2324,
+      "nonempty_fraction": 0.0,
+      "status": "no_data",
+      "cloud_quality": "not_assessed",
+      "usage": "visual_review_only",
+      "ml_ready": false,
+      "first_received_at": "2026-12-09T16:33:56.248282+00:00"
     }
   ]
 }

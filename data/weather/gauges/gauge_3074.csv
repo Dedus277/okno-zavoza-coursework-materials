@@ -17499,3 +17499,6 @@ gauge_3074,2026-11-26,-3.8,-5.8,-2.0,1.61,2.2,ERA5 via Open-Meteo archive API
 gauge_3074,2026-11-27,-6.2,-8.0,-3.8,0.0,0.0,ERA5 via Open-Meteo archive API
 gauge_3074,2026-11-28,-3.4,-6.7,-0.6,0.28,0.4,ERA5 via Open-Meteo archive API
 gauge_3074,2026-11-29,-4.2,-7.8,-1.7,2.31,3.3,ERA5 via Open-Meteo archive API
+gauge_3074,2026-11-30,-8.8,-10.8,-7.7,1.89,2.7,ERA5 via Open-Meteo archive API
+gauge_3074,2026-12-01,-10.4,-14.0,-7.6,2.59,3.7,ERA5 via Open-Meteo archive API
+gauge_3074,2026-12-02,-12.1,-16.6,-9.7,0.98,1.4,ERA5 via Open-Meteo archive API

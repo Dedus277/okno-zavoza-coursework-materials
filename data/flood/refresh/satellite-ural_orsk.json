@@ -2,8 +2,8 @@
   "kind": "satellite",
   "pid": "ural_orsk",
   "state": "ok",
-  "checked_at": "2026-12-08T15:14:06.967753+00:00",
-  "last_success_at": "2026-12-08T15:14:06.967753+00:00",
+  "checked_at": "2026-12-09T16:33:10.077537+00:00",
+  "last_success_at": "2026-12-09T16:33:10.077537+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-11-29T07:12:41.025000Z",
