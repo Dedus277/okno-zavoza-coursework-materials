@@ -2,8 +2,8 @@
   "kind": "satellite",
   "pid": "tobol_kurgan",
   "state": "ok",
-  "checked_at": "2026-12-10T18:51:52.104615+00:00",
-  "last_success_at": "2026-12-10T18:51:52.104615+00:00",
+  "checked_at": "2026-12-11T19:49:12.937621+00:00",
+  "last_success_at": "2026-12-11T19:49:12.937621+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-12-08T06:52:59.024000Z",
