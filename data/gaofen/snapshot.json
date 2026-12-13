@@ -2,7 +2,7 @@
   "schema_version": 1,
   "provider": "NSOAS",
   "provider_url": "https://osdds.nsoas.org.cn",
-  "checked_at": "2026-12-12T18:58:29.803570+00:00",
+  "checked_at": "2026-12-13T17:43:36.277319+00:00",
   "query_days": 90,
   "asset_kind": "browse_png",
   "ml_ready": false,
@@ -18,7 +18,7 @@
         114.95975768155664,
         60.741074667624865
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2130637765430153217",
@@ -268,12 +268,12 @@
           "bytes": 1477238,
           "width": 1669,
           "height": 1279,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "olekminsk": {
       "name": "Олёкминск",
@@ -286,8 +286,57 @@
         120.4755667141218,
         60.397774667624866
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
+        {
+          "id": "2131714977298321410",
+          "product_name": "GF3_MYC_FSII_054433_E121.1_N60.4_20261212_L1A_HHHV_L10007521844",
+          "acquired_at_source": "2026-12-12 09:31:07",
+          "acquired_date": "2026-12-12",
+          "time_zone": "unspecified_by_catalogue",
+          "sensor": "FSII",
+          "processing_level": "L1A",
+          "polarization_code": "HHHV",
+          "footprint": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  119.959974,
+                  60.890869
+                ],
+                [
+                  121.883646,
+                  61.085452
+                ],
+                [
+                  122.319931,
+                  59.977589
+                ],
+                [
+                  120.460626,
+                  59.786223
+                ],
+                [
+                  119.959974,
+                  60.890869
+                ]
+              ]
+            ]
+          },
+          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261212/GF3_FSII_L1A_20261212487768_browse.png",
+          "usage": "visual_review_only",
+          "ml_ready": false,
+          "preview": {
+            "file": "previews/6e41426ab18f7a0ef4fa3e83.png",
+            "sha256": "a8f2e4a37387cbfa79077a69a04b51ed6b512f2753b249f5c35f9d306e2efa4c",
+            "bytes": 1962386,
+            "width": 1680,
+            "height": 1663,
+            "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+            "validated_at": "2026-12-13T17:43:36.277319+00:00"
+          }
+        },
         {
           "id": "2125574109537439745",
           "product_name": "GF3_MYC_FSII_054188_E120.3_N60.2_20261125_L1A_HHHV_L10007508772",
@@ -409,13 +458,13 @@
           "ml_ready": false
         }
       ],
-      "catalog_count": 4,
-      "covered_count": 3,
+      "catalog_count": 5,
+      "covered_count": 4,
       "scene": {
-        "id": "2125574109537439745",
-        "product_name": "GF3_MYC_FSII_054188_E120.3_N60.2_20261125_L1A_HHHV_L10007508772",
-        "acquired_at_source": "2026-11-25 09:34:33",
-        "acquired_date": "2026-11-25",
+        "id": "2131714977298321410",
+        "product_name": "GF3_MYC_FSII_054433_E121.1_N60.4_20261212_L1A_HHHV_L10007521844",
+        "acquired_at_source": "2026-12-12 09:31:07",
+        "acquired_date": "2026-12-12",
         "time_zone": "unspecified_by_catalogue",
         "sensor": "FSII",
         "processing_level": "L1A",
@@ -425,43 +474,43 @@
           "coordinates": [
             [
               [
-                119.217229,
-                60.629517
+                119.959974,
+                60.890869
               ],
               [
-                121.126516,
-                60.823449
+                121.883646,
+                61.085452
               ],
               [
-                121.557938,
-                59.715277
+                122.319931,
+                59.977589
               ],
               [
-                119.711919,
-                59.524473
+                120.460626,
+                59.786223
               ],
               [
-                119.217229,
-                60.629517
+                119.959974,
+                60.890869
               ]
             ]
           ]
         },
-        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261125/GF3_FSII_L1A_20261125027753_browse.png",
+        "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261212/GF3_FSII_L1A_20261212487768_browse.png",
         "usage": "visual_review_only",
         "ml_ready": false,
         "preview": {
-          "file": "previews/dbe71007a14059abeb0da496.png",
-          "sha256": "b5ef4c7c754123bb7ca2080efff66b55801e7d2b77d8aabf3795333037ae510a",
-          "bytes": 2005268,
-          "width": 1681,
+          "file": "previews/6e41426ab18f7a0ef4fa3e83.png",
+          "sha256": "a8f2e4a37387cbfa79077a69a04b51ed6b512f2753b249f5c35f9d306e2efa4c",
+          "bytes": 1962386,
+          "width": 1680,
           "height": 1663,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "pokrovsk": {
       "name": "Покровск",
@@ -474,7 +523,7 @@
         129.19332559002595,
         61.49827466762486
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2130260838647271425",
@@ -684,12 +733,12 @@
           "bytes": 2130873,
           "width": 1755,
           "height": 1658,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "yakutsk_crossing": {
       "name": "Переправа Якутск — Нижний Бестях",
@@ -702,7 +751,7 @@
         129.86969838476375,
         62.009874667624864
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2130265415689900034",
@@ -1032,12 +1081,12 @@
           "bytes": 2151731,
           "width": 1751,
           "height": 1658,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "sangar": {
       "name": "Сангар",
@@ -1050,7 +1099,7 @@
         127.52105578595415,
         63.93847466762486
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2130262666835333122",
@@ -1180,12 +1229,12 @@
           "bytes": 2285606,
           "width": 1752,
           "height": 1658,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "zhigansk": {
       "name": "Жиганск",
@@ -1198,7 +1247,7 @@
         123.37927298181246,
         66.79067466762486
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2130996082933436418",
@@ -1279,50 +1328,10 @@
           "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261116/GF3_FSII_L1A_20261116786579_browse.png",
           "usage": "visual_review_only",
           "ml_ready": false
-        },
-        {
-          "id": "2116129645387517954",
-          "product_name": "GF3_MH1_FSII_053813_E123.3_N66.6_20261030_L1A_HHHV_L10007487666",
-          "acquired_at_source": "2026-10-30 09:12:17",
-          "acquired_date": "2026-10-30",
-          "time_zone": "unspecified_by_catalogue",
-          "sensor": "FSII",
-          "processing_level": "L1A",
-          "polarization_code": "HHHV",
-          "footprint": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  121.800451,
-                  67.037235
-                ],
-                [
-                  124.236152,
-                  67.261135
-                ],
-                [
-                  124.834289,
-                  66.160217
-                ],
-                [
-                  122.501881,
-                  65.942563
-                ],
-                [
-                  121.800451,
-                  67.037235
-                ]
-              ]
-            ]
-          },
-          "browse_url": "https://osdds.nsoas.org.cn/loadImg/browse///metadata_135/DDS_IMAGES/browse/GF3/FSII/L1A/20261030/GF3_FSII_L1A_20261030353641_browse.png",
-          "usage": "visual_review_only",
-          "ml_ready": false
         }
       ],
-      "catalog_count": 3,
-      "covered_count": 3,
+      "catalog_count": 2,
+      "covered_count": 2,
       "scene": {
         "id": "2130996082933436418",
         "product_name": "GF3_MH1_FSII_054404_E122.5_N66.4_20261210_L1A_HHHV_L10007520175",
@@ -1368,12 +1377,12 @@
           "bytes": 2151953,
           "width": 1720,
           "height": 1659,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     },
     "kyusyur": {
       "name": "Кюсюр",
@@ -1386,7 +1395,7 @@
         127.41384096075247,
         70.69977466762487
       ],
-      "checked_at": "2026-12-12T18:58:29.803570+00:00",
+      "checked_at": "2026-12-13T17:43:36.277319+00:00",
       "catalog": [
         {
           "id": "2127758234759401473",
@@ -1556,12 +1565,12 @@
           "bytes": 2154606,
           "width": 1706,
           "height": 1658,
-          "downloaded_at": "2026-12-12T18:58:29.803570+00:00",
-          "validated_at": "2026-12-12T18:58:29.803570+00:00"
+          "downloaded_at": "2026-12-13T17:43:36.277319+00:00",
+          "validated_at": "2026-12-13T17:43:36.277319+00:00"
         }
       },
       "status": "ready",
-      "last_success_at": "2026-12-12T18:58:29.803570+00:00"
+      "last_success_at": "2026-12-13T17:43:36.277319+00:00"
     }
   }
 }
