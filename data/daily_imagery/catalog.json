@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-13T17:44:17.747179+00:00",
+  "checked_at": "2026-12-14T19:30:26.099195+00:00",
   "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
   "layers": {
     "modis_aqua": {
@@ -35,7 +35,7 @@
         "2018-02-24/2018-03-12/P1D",
         "2018-03-14/2019-12-31/P1D",
         "2020-01-02/2022-01-12/P1D",
-        "2022-01-14/2026-12-13/P1D"
+        "2022-01-14/2026-12-14/P1D"
       ],
       "title": "Corrected Reflectance (True Color, VIIRS, NOAA-20)"
     },
@@ -45,7 +45,7 @@
         "2023-02-10/2023-02-23/P1D",
         "2023-02-25/2023-03-09/P1D",
         "2023-03-11/2024-02-26/P1D",
-        "2024-02-29/2026-12-13/P1D"
+        "2024-02-29/2026-12-15/P1D"
       ],
       "title": "Corrected Reflectance (True Color, VIIRS, NOAA-21)"
     }

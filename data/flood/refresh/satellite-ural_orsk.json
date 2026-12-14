@@ -1,13 +1,14 @@
 {
   "kind": "satellite",
   "pid": "ural_orsk",
-  "state": "ok",
-  "checked_at": "2026-12-13T17:43:28.581807+00:00",
+  "state": "error",
+  "checked_at": "2026-12-14T19:29:44.655434+00:00",
   "last_success_at": "2026-12-13T17:43:28.581807+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-11-29T07:12:41.025000Z",
     "observed_fraction": 0.007405555555555556,
     "version": "S2C_MSIL2A_20261129T071241_R106_T40UFB_20261129T095704"
-  }
+  },
+  "error": "KeyError"
 }

@@ -1,13 +1,14 @@
 {
   "kind": "satellite",
   "pid": "irtysh_omsk",
-  "state": "ok",
-  "checked_at": "2026-12-13T17:43:32.845941+00:00",
+  "state": "error",
+  "checked_at": "2026-12-14T19:29:47.309794+00:00",
   "last_success_at": "2026-12-13T17:43:32.845941+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-11-29T06:33:11.024000Z",
     "observed_fraction": 0.06931944444444445,
     "version": "S2A_MSIL2A_20261129T063311_R077_T43UCB_20261129T094306"
-  }
+  },
+  "error": "KeyError"
 }
