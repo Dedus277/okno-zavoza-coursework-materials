@@ -1,13 +1,14 @@
 {
   "kind": "satellite",
   "pid": "tom_tomsk",
-  "state": "ok",
-  "checked_at": "2026-12-14T19:29:49.368721+00:00",
+  "state": "error",
+  "checked_at": "2026-12-15T23:08:47.977912+00:00",
   "last_success_at": "2026-12-14T19:29:49.368721+00:00",
   "result": {
     "state": "ok",
     "acquired_at": "2026-12-04T05:32:19.024000Z",
     "observed_fraction": 0.06498055555555556,
     "version": "S2B_MSIL2A_20261204T053219_R105_T45VUC_20261204T073420"
-  }
+  },
+  "error": "KeyError"
 }

@@ -13,451 +13,451 @@
       "latitude": 62.11,
       "longitude": 148.47,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "88cce241bb630acec83b3e4a31241a104a2a5bbf5b302a09be08d6a1cf89d15f"
+      "sha256": "998dd78baecc3851aac3c196b8aa512a19e748ac23af1ea8bbee21b94d513f92"
     },
     "gauge_1010.csv": {
       "latitude": 62.45,
       "longitude": 152.3,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "2ff6c951716740733199b1f82260ba432217b8e7fa6d349ebd533c315785c0e8"
+      "sha256": "cf5fb7fb410cf730888c7313f4289eaaaff9231d1c320e1241c6d8a6db35df14"
     },
     "gauge_1018.csv": {
       "latitude": 65.72,
       "longitude": 150.83,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "e49546ca4d11fb6d5b7d30d05e7668ac7895c45bf5f38908bab6d3d5ed5e1636"
+      "sha256": "931fb65abc408eff23b8f2b1651617d921fc0416639bc0cafe73fb90698d4b8e"
     },
     "gauge_11558.csv": {
       "latitude": 66.03,
       "longitude": 68.73,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "32821a6ec01ed775eca5a38d3d01c99a20676ded31dafe7b4cfa8047334aac95"
+      "sha256": "cfb73b950907ccde3c4d3fa238bd2225f7f5a55f4ef6d1405f88162c70336e66"
     },
     "gauge_11574.csv": {
       "latitude": 64.93,
       "longitude": 77.8,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "344c6651c2a335efde90df72d513fc43ede47add11f92dc2c690ea3997ce1c6a"
+      "sha256": "79fcbf201357f7af6596c38a4554e6d3fa76793f705ded0fcb383c05960317c2"
     },
     "gauge_1176.csv": {
       "latitude": 62.1,
       "longitude": 150.68,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "7afe98b947aaf1832c5999aa174820317c82da62d473827b9e4e9e26640e8291"
+      "sha256": "24f8a2924c476db7cc8dbe3313b5069e555db7aaa0a0d61a48202827891e8eed"
     },
     "gauge_1367.csv": {
       "latitude": 67.13,
       "longitude": 156.55,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "6d291586c23e417b5f9d248d91225d6c4161413efd1a3ab44baec1f349337484"
+      "sha256": "0674f376ad823db66cece3f9923f5834a4aa7033c64e75a217c9344149b1166f"
     },
     "gauge_1397.csv": {
       "latitude": 68.13,
       "longitude": 164.17,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "83202a324396e4a107ae1892def945b3215e8bdb1de80a31b9dda9f0cc415539"
+      "sha256": "b3b54f1565ce918917e38c3c8fe3928b9249884eb6ff0fd8745acfff9fd8a3f2"
     },
     "gauge_1398.csv": {
       "latitude": 68.35,
       "longitude": 161.55,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "e23267cd549a1d75d1106135a1d3c6a4eec9dce629aafa40a5c4dda6661a934a"
+      "sha256": "890ac6906f9c5c3b19400e846e92c298bcc5a8bd270072a4bd0e1e2db53618fc"
     },
     "gauge_1496.csv": {
       "latitude": 65.54,
       "longitude": 168.9,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "ef43fdc95e76fafbb21ebb84dc880c5150ad8d06e6c3a3225811161d0b92e550"
+      "sha256": "72ef67e1c203161bba3fa7a5c75982b64843cfaf1321a8b74bae55071b0eaf93"
     },
     "gauge_1497.csv": {
       "latitude": 64.84,
       "longitude": 168.76,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "bebb369c2b81c2af06229c84f0d0cd05be58e5bef44fe38c121a640037d126d7"
+      "sha256": "65c2ed53868b1be08dab93adca41db377be685b804f641ecad049a56a0602421"
     },
     "gauge_1500.csv": {
       "latitude": 65.51,
       "longitude": 173.27,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "f3cff0e1926f16009f50daad6a28fa47d9a5d8ad0caab5353d832b9e7a27c672"
+      "sha256": "1669bb45864c2a775a2f7c0f4445ade6760ff378432bd334e98ff4d9b224a02c"
     },
     "gauge_1502.csv": {
       "latitude": 65.18,
       "longitude": 167.95,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "603e377b3ece97cd53249d7e60f42b2ed0dc46b83abcea82d2da93758df5b36d"
+      "sha256": "9a47f03424ea809961f08978e4dbee4262dacb35941d4e67db0c45df71012f82"
     },
     "gauge_1504.csv": {
       "latitude": 64.04,
       "longitude": 170.83,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "32701d1622a5d83982eeeeb81e010b9472b3eb25bb4637d1f2f39f104599a5c8"
+      "sha256": "95c1263401be5dda3db7d00ce582ba51099ede2fa2eed3cf9c15f38fc5d2e71e"
     },
     "gauge_1508.csv": {
       "latitude": 66.4,
       "longitude": 173.32,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "d6b580d35b7cc00ba005bc9180c8e343360a2fc30a354dc3896a376dcfd63d2d"
+      "sha256": "0c7353f31e384ba470f8a10e48eb6ab1e2b8bc910aa6b78e4ec82096b3765b3f"
     },
     "gauge_1566.csv": {
       "latitude": 59.75,
       "longitude": 148.66,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "c7f6662e97ad6c58ea4ca34adfb6524037ca49431913d8c2ac812dcc5ed2641c"
+      "sha256": "b5c32b994db691c7cbe1095bb26300c4d372e6a5bb8721a3c6f2359ffcdc7ac5"
     },
     "gauge_1578.csv": {
       "latitude": 65.48,
       "longitude": 151.0,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "d7684228adb5e7993777fd27e464099c5372fef99ee547a932b2ed98c455d52e"
+      "sha256": "eb716ade6fa6175695739c61ca567b89befa278fe25d5f5bd304864de3c89fc3"
     },
     "gauge_1596.csv": {
       "latitude": 68.17,
       "longitude": 161.08,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "e52acce9d565146ef08177fe97cd58b77cd863b0f0126fcd96db8e1bc754198e"
+      "sha256": "8ef19cae26acc83a7cd3dedc7becaeb31b9ad1263635a49b02745cf9cc01990f"
     },
     "gauge_1801.csv": {
       "latitude": 67.45,
       "longitude": 153.73,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "9f2cfc18acf6b9ed3d74c2a5ad7922b224bcc2e62161bbb66480c082117fb47c"
+      "sha256": "629eb0c788ac359352b63fb1b4fbc11678cca2c39af93ea17852c9251db943d0"
     },
     "gauge_1802.csv": {
       "latitude": 68.73,
       "longitude": 158.69,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "137e637a078e7dfac5dd7ffcdcd2350825e50e139a0f2935b95d4176fc4b6bbc"
+      "sha256": "63c27d6a58d4bfc09c1fc495a9e5f2f963dac39a9d13f2aa3cf0609c2358ded9"
     },
     "gauge_1805.csv": {
       "latitude": 68.74,
       "longitude": 161.32,
       "first_date": "1995-01-01",
-      "last_date": "2026-12-07",
-      "rows": 11664,
+      "last_date": "2026-12-08",
+      "rows": 11665,
       "missing_depth": 0,
-      "sha256": "3cf4bdfe84653139880cd95fda77087e1839a269ac7cb06e3cb4db3664bcceaf"
+      "sha256": "fa5ab6c2820f7074276b49f9ca298786add6f3bf71c707ff584e9ff81923fb58"
     },
     "gauge_3003.csv": {
       "latitude": 53.97,
       "longitude": 105.88,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "96dfd9eba90252fc9a166080bac5c86183f6d4b9bb56e3a31ab2255e5cc00c37"
+      "sha256": "e19973d5de3246bfc1ac57abb42315d643dc47367ab478616ad168cfb83d732c"
     },
     "gauge_3074.csv": {
       "latitude": 56.85,
       "longitude": 105.07,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "20b62315875d39a7487e9c62c3440198b3e705e2fb10d3f47581f1be10dfaf06"
+      "sha256": "b8010bd2b237e871595a8bbec38c22ff982a967ae3ba333a63671fe62ced31b7"
     },
     "gauge_3087.csv": {
       "latitude": 57.63,
       "longitude": 108.12,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "fe7d630a9fec2e8a8d53efb7dc5cb69508aa660452428a638ea8083dfda2853a"
+      "sha256": "76eb04cee0c60e3a5778e30ff94cdfe0f54f9ccbffb552a1312bda632a4d2e12"
     },
     "gauge_3156.csv": {
       "latitude": 60.27,
       "longitude": 114.73,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "7bbf3cd36ad25064cb076ebaa76b9221fa0d9f99294ff2954cad621b0a2877bf"
+      "sha256": "81be629866893e756e74d26ec2d67481e78cc35f08ab694bfa341fa7cfabe336"
     },
     "gauge_3157.csv": {
       "latitude": 60.17,
       "longitude": 116.8,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "ab9de8120b468778cb5533da29187b0b9c076e5e55d986adcb30903ca1f835b0"
+      "sha256": "f36d218f2ae0acadc4df6ec6a745b5c5b1555034926e0cb8c45c98b9d1025551"
     },
     "gauge_3198.csv": {
       "latitude": 58.42,
       "longitude": 116.02,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "2261b67a343110c7c4c7fb88fa2a573960191ac8d9ee2ec86c1f62fb059be0be"
+      "sha256": "68dca4888c1fd59591f18dac252d61e4ece93062df6c6ff466b0b4573defd98d"
     },
     "gauge_3202.csv": {
       "latitude": 60.9,
       "longitude": 120.8,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "49ac7166b1f6e16c3e8145667f5cd97b32d0a61015375e0e18f0bd4e94ce2678"
+      "sha256": "47fe5f9e6f71268731dded1a68151e548c116a91b2fcef9d02968dbee6a6926e"
     },
     "gauge_3210.csv": {
       "latitude": 61.05,
       "longitude": 128.65,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "2b03ebc9ae86eacd9ff9e70209477b3b84c10c21128614a090127a23aebaaa8e"
+      "sha256": "39cd40d382244a1ae55cc39ca57ebe9752aa9f633051475456314f739eb9e6fa"
     },
     "gauge_3219.csv": {
       "latitude": 58.97,
       "longitude": 126.27,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "733ad360418e9dea8e37fb9d3f94a431fb8a737b38e1ebd0a2c94c4c05ed3e8b"
+      "sha256": "b49acedb3aa1ef8cbf664541aac4e9c89c3d342e7c875f282ed75a0c7909248a"
     },
     "gauge_3248.csv": {
       "latitude": 58.65,
       "longitude": 127.05,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "49f8c6e5df9bb45dc1126389a8758a64d889a6f56dbea0df3219130bdfe79a4c"
+      "sha256": "f1ad86dbe9858889c5459dbda9438b90f1cea73e35c9c15a764d3d6a1ff6b735"
     },
     "gauge_3277.csv": {
       "latitude": 60.68,
       "longitude": 135.03,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "742a0aa1acd87acc3ab03b3eb54fc6e7e3277e78080ab6b5a949bcf9f1e67edc"
+      "sha256": "6f07fb1b26c73759a429321b5427927ca4c66f8c61d7ed35aa131c10dcbf4e41"
     },
     "gauge_3403.csv": {
       "latitude": 70.13,
       "longitude": 113.97,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "778d9d3fb266a8d13677b9506448ecb2e31bdd9792af41deb2aeeb27918e7927"
+      "sha256": "6cf8a7148a37b17e444ad49a5d656ec825e4f8d87b93ff97d43811e917819f33"
     },
     "gauge_3414.csv": {
       "latitude": 67.34,
       "longitude": 133.38,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "ca3c0fe0d95f1cad8aa7e22bd20ba53f1d7eac69e7e7b7d270d6d5dcd3b377a1"
+      "sha256": "ebdd7c259bb75ef9585c24194d1c51d46fc4f893837315265c65ac2a05d200ca"
     },
     "gauge_3483.csv": {
       "latitude": 68.62,
       "longitude": 134.12,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "966e1a5ff5b6486445d43c10444ed640ee66dbc0bc9e10b6f9f80e324745f356"
+      "sha256": "6ace2b352b189f0a6fa392b7bb26973f6c130482702d8da0548cc36cbb9d00fe"
     },
     "gauge_3489.csv": {
       "latitude": 64.53,
       "longitude": 143.12,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "be16786e43d55f305755c703a34173ae5b96796e231fa88ec11a00e16c8a3ab7"
+      "sha256": "2b20292349b6e3b7f7fe24474e7df282a18a819db252849da9109c1ef1bc99db"
     },
     "gauge_3507.csv": {
       "latitude": 64.4,
       "longitude": 142.0,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "73397079248154ce7e9d34f04032b0b93d28dbf903ea5d2c0943e74e48e54a3d"
+      "sha256": "b24de9c5a0544bf72876bbfca63a82be35e597b5eb3df4c1115e8d5807862bb7"
     },
     "gauge_3518.csv": {
       "latitude": 64.43,
       "longitude": 144.37,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "cc4547606dd663d503d477aae41a3b05cb0d3e8fe209734155c9ba757205d779"
+      "sha256": "4abd06dc4ad58c8879f68b40c48c3fb9c6b80730b735134f7829917a81e436e8"
     },
     "gauge_70043.csv": {
       "latitude": 63.72,
       "longitude": 39.62,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "acfda67bcddf3014d857ac257c9c3df6ce5c5950515d73b0ac80700c1994ffd4"
+      "sha256": "d6e13dd9489d853c0bc76132f214ba2901e95a0063909859c28d4fbedc07f41f"
     },
     "gauge_70047.csv": {
       "latitude": 64.38,
       "longitude": 39.4,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "e34203ecc072f3517efe68d9acddce398ecdfcea48c91360911b91355a5fd0d7"
+      "sha256": "68da18fd9db37c0f81aa5346d5ab6312b368ca42b6f0660c9af5ded92607b5e6"
     },
     "gauge_70275.csv": {
       "latitude": 61.12,
       "longitude": 42.18,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "98f3857eff5cdb59897e386caf41ded50f32fdb5900cbadfbe23fed83c4419c4"
+      "sha256": "3560f9d87aceed0058aa9a453ee50867a533f49fdd7b42d2a2e593dfa2972670"
     },
     "gauge_70302.csv": {
       "latitude": 62.25,
       "longitude": 42.67,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "bdbcb9fd1694544b74614ab29812a16c15c02407c0ffcee60bb6d5f5e88406c1"
+      "sha256": "b146450d83783db9407a885052b7172a454f5de07ae3d6f8a5df82a343d636a3"
     },
     "gauge_70334.csv": {
       "latitude": 64.72,
       "longitude": 43.48,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "1e53eab76835d96ec83cb0ca6a95082bdf25dc009e5cc3048e5fcfa5703f852c"
+      "sha256": "785a5dcaa36a5528cc1781cfd745297b45b3d352bef544f5d7ad1261a01891c5"
     },
     "gauge_70366.csv": {
       "latitude": 64.97,
       "longitude": 43.52,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "7d3f3e22891b73955ba5a7d3b9b64eae91cbf76bde1cd472a7bc97fbce6d0af2"
+      "sha256": "e101fce86206c9f19bff14eaeee629b45c1ef2c6eeac8e42e0ddfed72bcbc6a5"
     },
     "gauge_9372.csv": {
       "latitude": 59.12,
       "longitude": 93.48,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "4e19a564f5483a8c8cd266502568093ff08a222c616642404185cc5d5d402cc9"
+      "sha256": "9b87b2db3c2029b47b4e30b168ce7005c187e6b7ba5c09af16419d8a80fbc2ed"
     },
     "gauge_9380.csv": {
       "latitude": 59.42,
       "longitude": 89.3,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "a9a759a2f609d7e0a4d497123c4c6e860f7c5334fd6d5c9b23f8b708d9394d6c"
+      "sha256": "02366767c10da6b47584f3172f3685e3813a4e18da492106a68927da3f8b724e"
     },
     "gauge_9384.csv": {
       "latitude": 60.35,
       "longitude": 88.33,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "43d188878e801414924f79c2149cf512a2023a1286b3b6b939e7a83ad6d71e63"
+      "sha256": "640ea0c27a12cb149617a06ba80da105510d5c4c17c489f61a86e8cb063674fd"
     },
     "gauge_9422.csv": {
       "latitude": 65.65,
       "longitude": 90.12,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "4f04263866c97838f2fe88f463853d599060a89ce5fe4a50693cf672887fa720"
+      "sha256": "a7a28d22629c3ec08cf7d9c17c303fc0567ce362352b479929439c2f40e86ecb"
     },
     "gauge_9425.csv": {
       "latitude": 65.98,
       "longitude": 84.27,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "6a9bae475b446e8b2a00e9bb3591efdafe9ba862b2edd0af729572feb1cba7fb"
+      "sha256": "847aedc7e68a4d137546a298748dbe6b458cf9d6db26569858a791943babdca0"
     },
     "yakutsk_crossing.csv": {
       "latitude": 62.0,
       "longitude": 129.82,
       "first_date": "1979-01-01",
-      "last_date": "2026-12-07",
-      "rows": 17508,
+      "last_date": "2026-12-08",
+      "rows": 17509,
       "missing_depth": 0,
-      "sha256": "5ca090279f44657e3da8d13333028513f1b20f20ca9cf5411ed208cdc7e846a5"
+      "sha256": "985a84de4feadde5f2a1ebbdffbd45b5158479e252c66446def334cfeb2e04cb"
     }
   }
 }

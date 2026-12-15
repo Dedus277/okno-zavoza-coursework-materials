@@ -2,7 +2,7 @@
   "kind": "satellite",
   "pid": "ural_orsk",
   "state": "error",
-  "checked_at": "2026-12-14T19:29:44.655434+00:00",
+  "checked_at": "2026-12-15T23:08:42.995088+00:00",
   "last_success_at": "2026-12-13T17:43:28.581807+00:00",
   "result": {
     "state": "ok",
