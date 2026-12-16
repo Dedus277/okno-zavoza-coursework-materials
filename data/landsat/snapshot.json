@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T23:09:10.139354+00:00",
+  "checked_at": "2026-12-16T15:14:54.685090+00:00",
   "source": "USGS Landsat Collection 2 Level-2 / Microsoft Planetary Computer",
   "points": {
     "lensk": {
@@ -16,7 +16,7 @@
       "valid_pixels": 3246,
       "river_pixels": 5891,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "olekminsk": {
       "item_id": "LC08_L2SP_126018_20261028_02_T1",
@@ -31,7 +31,7 @@
       "valid_pixels": 7769,
       "river_pixels": 8814,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "pokrovsk": {
       "item_id": "LC08_L2SP_121017_20261009_02_T1",
@@ -46,7 +46,7 @@
       "valid_pixels": 16568,
       "river_pixels": 16579,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "yakutsk_crossing": {
       "item_id": "LC09_L2SP_120017_20261010_02_T1",
@@ -61,7 +61,7 @@
       "valid_pixels": 17734,
       "river_pixels": 19988,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "sangar": {
       "item_id": "LC09_L2SP_124015_20261022_02_T1",
@@ -76,7 +76,7 @@
       "valid_pixels": 12039,
       "river_pixels": 12420,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "zhigansk": {
       "item_id": "LC09_L2SP_127013_20261011_02_T1",
@@ -91,22 +91,22 @@
       "valid_pixels": 3146,
       "river_pixels": 5799,
       "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     },
     "kyusyur": {
-      "item_id": "LC09_L2SP_128010_20260916_02_T1",
-      "date": "2026-09-16",
-      "observed_at": "2026-09-16T03:15:38.085821Z",
-      "platform": "landsat-9",
-      "scene_cloud_cover": 66.11,
-      "published_at": "2026-10-22T19:26:52.343878Z",
-      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_128010_20260916_02_T1",
-      "quality": "usable",
-      "valid_fraction": 0.9833,
-      "valid_pixels": 12377,
+      "item_id": "LC08_L2SP_127011_20260917_02_T1",
+      "date": "2026-09-17",
+      "observed_at": "2026-09-17T03:09:47.136990Z",
+      "platform": "landsat-8",
+      "scene_cloud_cover": 16.77,
+      "published_at": "2026-09-28T15:12:28.321676Z",
+      "catalog_url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_127011_20260917_02_T1",
+      "quality": "cloud_or_nodata",
+      "valid_fraction": 0.0,
+      "valid_pixels": 0,
       "river_pixels": 12587,
-      "status": "ready",
-      "checked_at": "2026-12-15T23:09:10.139354+00:00"
+      "status": "cloudy",
+      "checked_at": "2026-12-16T15:14:54.685090+00:00"
     }
   }
 }
