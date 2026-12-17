@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T15:04:00.018489+00:00",
-  "last_success_at": "2026-12-16T15:04:00.018489+00:00",
+  "checked_at": "2026-12-17T09:39:13.721301+00:00",
+  "last_success_at": "2026-12-17T09:39:13.721301+00:00",
   "observations": [
     {
       "id": "00797c367adcabc771e930c8",
@@ -193,12 +193,12 @@
       "observed_at": "2026-12-13T23:00:00+00:00",
       "first_seen_at": "2026-12-14T19:19:30.417449+00:00",
       "available_at": "2026-12-14T19:19:30.417449+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -412,7 +412,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -435,11 +435,11 @@
       "observed_at": "2026-12-14T20:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "e1ada8dd01f59e6a1494c8f4d5043f782cb52562fc6999e690b4c5b93617009a",
       "note": "Координаты источника отличаются от каталога на 26.2 км."
     },
@@ -574,12 +574,12 @@
       "observed_at": "2026-12-12T22:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "1775a48ed624246d3d457546e226de978a5c4554366be9566161967b80179497",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2c3124f6fd8e6e4ab48c52e8ec4720fbc9e548f3a5895a9bb64371bf7c5a2c8b",
       "note": ""
     },
     {
@@ -754,12 +754,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "342e1fd8c422e3388dda429239a1785ff4cd7b6f1496403aff4d1cbb683eb902",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "765427f30a4fc238da3dfaaafe5944c28e10fc9c632d28453033f1fefb9aa0dd",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -973,12 +973,32 @@
       "observed_at": "2026-12-15T23:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
+      "note": ""
+    },
+    {
+      "id": "1f9264dafe4915eeb9506217",
+      "point_id": "gauge_1805",
+      "region": "yakutia",
+      "station_code": 1805,
+      "station_name": "Черский",
+      "river": "Колыма",
+      "metric": "water_level_cm",
+      "value": 61.0,
+      "observed_at": "2026-12-16T21:00:00+00:00",
+      "first_seen_at": "2026-12-17T09:39:13.721301+00:00",
+      "available_at": "2026-12-17T09:39:13.721301+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
+      "scope": "post",
+      "quality": "measured",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -1192,12 +1212,12 @@
       "observed_at": "2026-12-15T21:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -1212,12 +1232,12 @@
       "observed_at": "2026-12-12T23:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
       "note": ""
     },
     {
@@ -1510,12 +1530,12 @@
       "observed_at": "2026-12-14T22:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "1775a48ed624246d3d457546e226de978a5c4554366be9566161967b80179497",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2c3124f6fd8e6e4ab48c52e8ec4720fbc9e548f3a5895a9bb64371bf7c5a2c8b",
       "note": "Координаты источника отличаются от каталога на 110.8 км."
     },
     {
@@ -1648,12 +1668,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3414&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "cb24397bf53506ecb3f8410b651377e75a4f38cfb434cf3b15ee94db99afabeb",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "471c8f580ea92c55c6d1764afecd0c5013bbe7afdd395e8e81e0581dcf4caf2f",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -1887,12 +1907,12 @@
       "observed_at": "2026-12-10T23:00:00+00:00",
       "first_seen_at": "2026-12-11T19:40:37.976654+00:00",
       "available_at": "2026-12-11T19:40:37.976654+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -1947,12 +1967,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "ae4abb8bc434a1b22bab142d59c565eef9ba0ff971766c53ae815cf43f1f4a16",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "827d37b31dbed53c7bb5facaeff4ee858b81dcc5328c1564fb5c7eb6d6bf57ce",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -2087,12 +2107,12 @@
       "observed_at": "2026-12-11T23:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -2213,6 +2233,26 @@
       "source": "meteo_dv",
       "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-11-21+00%3A00&time_offset=0",
       "raw_sha256": "fb867f1b4a773d59477f080af7a8eab93858d63158ac667ff84775efcd63d920",
+      "note": ""
+    },
+    {
+      "id": "47f7eaa2b8f95a5fd9279ce0",
+      "point_id": "yakutsk_crossing",
+      "region": "yakutia",
+      "station_code": 3045,
+      "station_name": "Якутск",
+      "river": "Лена",
+      "metric": "water_level_cm",
+      "value": -44.0,
+      "observed_at": "2026-12-16T23:00:00+00:00",
+      "first_seen_at": "2026-12-17T09:39:13.721301+00:00",
+      "available_at": "2026-12-17T09:39:13.721301+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
+      "scope": "reference_post",
+      "quality": "measured",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -2861,12 +2901,12 @@
       "observed_at": "2026-12-12T23:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -3021,11 +3061,11 @@
       "observed_at": "2026-12-14T20:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "1b356d235ff754e57531f802240e5d71761265e4647cc1b94e6aaf328bf0bba1",
       "note": "Координаты источника отличаются от каталога на 17.2 км."
     },
@@ -3141,12 +3181,12 @@
       "observed_at": "2026-12-13T21:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "9facf4c7488dfff3838d8ee94ce6fdc2df85f3e3bfe40f1a608b32ff99e850ec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "48631ad88712e7e308bb23913f73527232566084f808399eceaca1b5d84455a0",
       "note": ""
     },
     {
@@ -3241,12 +3281,12 @@
       "observed_at": "2026-12-14T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -3321,12 +3361,12 @@
       "observed_at": "2026-12-13T23:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
       "note": ""
     },
     {
@@ -3460,12 +3500,12 @@
       "observed_at": "2026-12-13T22:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "b95966ca402595cf71b4f2cb3daedb3ea8285aa9a6e500303a12244641c1e821",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dfb3e7bd08c0c76a4988876f9b7199134b50743f2a643caf21b1ee61eeecd919",
       "note": ""
     },
     {
@@ -3600,12 +3640,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3a61b1fae3d4a27f9dabbb079dfa910c6ece91367be100f586269cd2afa4bfdb",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "26b9fc68075ef001c64c66523e6889b57f4a41552d80f43dd4cd61bd8fa3c6c6",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -3760,12 +3800,12 @@
       "observed_at": "2026-12-10T21:00:00+00:00",
       "first_seen_at": "2026-12-11T19:40:37.976654+00:00",
       "available_at": "2026-12-11T19:40:37.976654+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -3780,12 +3820,12 @@
       "observed_at": "2026-12-14T22:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "b95966ca402595cf71b4f2cb3daedb3ea8285aa9a6e500303a12244641c1e821",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dfb3e7bd08c0c76a4988876f9b7199134b50743f2a643caf21b1ee61eeecd919",
       "note": "Координаты источника отличаются от каталога на 25.6 км."
     },
     {
@@ -3840,12 +3880,12 @@
       "observed_at": "2026-12-14T23:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
       "note": ""
     },
     {
@@ -4058,11 +4098,11 @@
       "observed_at": "2026-12-09T08:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "e1ada8dd01f59e6a1494c8f4d5043f782cb52562fc6999e690b4c5b93617009a",
       "note": ""
     },
@@ -4297,11 +4337,11 @@
       "observed_at": "2026-12-09T20:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "e1ada8dd01f59e6a1494c8f4d5043f782cb52562fc6999e690b4c5b93617009a",
       "note": "Координаты источника отличаются от каталога на 26.2 км."
     },
@@ -4317,12 +4357,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "53f829f81d2cf8906ce661a4a4fec5d543f3688d653cad7e2e3d707aed66d4c5",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "843243e8f770c9c0defba586e2065363b8576290d9f15318db04a6c947c0d55d",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -4357,12 +4397,12 @@
       "observed_at": "2026-12-12T22:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "b95966ca402595cf71b4f2cb3daedb3ea8285aa9a6e500303a12244641c1e821",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dfb3e7bd08c0c76a4988876f9b7199134b50743f2a643caf21b1ee61eeecd919",
       "note": ""
     },
     {
@@ -4377,11 +4417,11 @@
       "observed_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "e1ada8dd01f59e6a1494c8f4d5043f782cb52562fc6999e690b4c5b93617009a",
       "note": ""
     },
@@ -4577,11 +4617,11 @@
       "observed_at": "2026-12-09T21:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "4b77a5a8393fa501f2bc6d4b6c8a1efe9e9d296478ebaa5e982fd384e0b45ea6",
       "note": ""
     },
@@ -4637,12 +4677,12 @@
       "observed_at": "2026-12-09T22:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "b95966ca402595cf71b4f2cb3daedb3ea8285aa9a6e500303a12244641c1e821",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dfb3e7bd08c0c76a4988876f9b7199134b50743f2a643caf21b1ee61eeecd919",
       "note": "Координаты источника отличаются от каталога на 25.6 км."
     },
     {
@@ -4677,12 +4717,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "07001379dff67a03237ea37bcc51eca36395359b3ffad97fb36204d708714161",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "f7f91fbd3f8b9693ca7ef440326b8894e5a0c0202201ede01686505c9d58e9ac",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -4737,12 +4777,12 @@
       "observed_at": "2026-12-09T21:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "9facf4c7488dfff3838d8ee94ce6fdc2df85f3e3bfe40f1a608b32ff99e850ec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "48631ad88712e7e308bb23913f73527232566084f808399eceaca1b5d84455a0",
       "note": ""
     },
     {
@@ -4876,11 +4916,11 @@
       "observed_at": "2026-12-14T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "4b77a5a8393fa501f2bc6d4b6c8a1efe9e9d296478ebaa5e982fd384e0b45ea6",
       "note": ""
     },
@@ -4936,12 +4976,12 @@
       "observed_at": "2026-12-09T21:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -5016,12 +5056,12 @@
       "observed_at": "2026-12-11T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -5251,11 +5291,11 @@
       "observed_at": "2026-12-14T08:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-17+00%3A00&time_offset=0",
       "raw_sha256": "1b356d235ff754e57531f802240e5d71761265e4647cc1b94e6aaf328bf0bba1",
       "note": ""
     },
@@ -5271,12 +5311,12 @@
       "observed_at": "2026-12-14T23:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -5311,12 +5351,12 @@
       "observed_at": "2026-12-12T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -5431,12 +5471,12 @@
       "observed_at": "2026-12-11T23:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
       "note": ""
     },
     {
@@ -5689,12 +5729,12 @@
       "observed_at": "2026-12-09T22:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "1775a48ed624246d3d457546e226de978a5c4554366be9566161967b80179497",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2c3124f6fd8e6e4ab48c52e8ec4720fbc9e548f3a5895a9bb64371bf7c5a2c8b",
       "note": "Координаты источника отличаются от каталога на 110.8 км."
     },
     {
@@ -6265,12 +6305,12 @@
       "observed_at": "2026-12-12T21:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "9facf4c7488dfff3838d8ee94ce6fdc2df85f3e3bfe40f1a608b32ff99e850ec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "48631ad88712e7e308bb23913f73527232566084f808399eceaca1b5d84455a0",
       "note": ""
     },
     {
@@ -6564,12 +6604,12 @@
       "observed_at": "2026-12-13T21:00:00+00:00",
       "first_seen_at": "2026-12-14T19:19:30.417449+00:00",
       "available_at": "2026-12-14T19:19:30.417449+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "3008edbddf43a1c57680ad37729bbaa0ee4504b74a7fc7c657df7c72c3baed2b",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
       "note": ""
     },
     {
@@ -6664,12 +6704,12 @@
       "observed_at": "2026-12-13T22:00:00+00:00",
       "first_seen_at": "2026-12-16T15:04:00.018489+00:00",
       "available_at": "2026-12-16T15:04:00.018489+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "1775a48ed624246d3d457546e226de978a5c4554366be9566161967b80179497",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2c3124f6fd8e6e4ab48c52e8ec4720fbc9e548f3a5895a9bb64371bf7c5a2c8b",
       "note": ""
     },
     {
@@ -6704,7 +6744,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -6787,7 +6827,7 @@
       "observed_at": "2022-12-29T00:00:00+00:00",
       "first_seen_at": "2026-11-12T21:51:16.561936+00:00",
       "available_at": "2026-11-12T21:51:16.561936+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "yakutia_bulletin",
@@ -7110,12 +7150,12 @@
       "observed_at": "2026-12-14T21:00:00+00:00",
       "first_seen_at": "2026-12-15T23:00:06.496736+00:00",
       "available_at": "2026-12-15T23:00:06.496736+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "9facf4c7488dfff3838d8ee94ce6fdc2df85f3e3bfe40f1a608b32ff99e850ec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "48631ad88712e7e308bb23913f73527232566084f808399eceaca1b5d84455a0",
       "note": ""
     },
     {
@@ -7348,12 +7388,12 @@
       "observed_at": "2026-12-09T23:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
       "note": ""
     },
     {
@@ -7428,12 +7468,12 @@
       "observed_at": "2026-12-09T23:00:00+00:00",
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "reference_post",
       "quality": "measured",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "note": ""
     },
     {
@@ -7508,12 +7548,12 @@
       "observed_at": null,
       "first_seen_at": "2026-12-10T18:39:57.367193+00:00",
       "available_at": "2026-12-10T18:39:57.367193+00:00",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00",
       "scope": "post",
       "quality": "undated",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1805&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "6112a6668c7ec350829897a0defa53fee860a137efdaddf0bf84c47120bd7a32",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1e2b00952d6dfc994abdab064f87ce01d93a3e4c9da1a11353e9653d412fbd57",
       "note": "Дата замера не указана источником; значение не используется как текущее."
     },
     {
@@ -7631,7 +7671,7 @@
       "text": "11/12/2025 Ноябрь в Архангельской области характеризовался аномально теплой погодой с большим количеством осадков. Средняя месячная температура воздуха составила 0,-2°, что выше климатической нормы на 3-5°. Осадков выпало 55-112 мм (122-224% нормы), в Турчасово 43 мм (98% нормы). В первой декаде температура воздуха распределялась от -3 до +4°, 3 ноября ночью на северо-востоке области температура понижалась до -10°; в середине декады дневной максимум достигал +10°. Средняя декадная температура воздуха составила 0,+3°, что выше климатической нормы на 3-4°. Выпало от 21 до 44 мм осадков (120-273% нормы), в Пинеге 14 мм (78% нормы). Вторая декада оказалась теплее обычного на 1-4° (-1,-3°). Температура воздуха находилась в пределах ночью от 0 до -12°, 13 и 14 ноября местами было +3°; днем от +1 до -5°, в начале декады местами повышалась до +6°. Осадки распределились неравномерно. За декаду их выпало 20-46 мм (125-277% нормы), на западе области местами 4-13 мм (27-69% нормы), в Онеге 20 мм (105% нормы), в Мезени 15 мм (100% нормы). Средняя температура воздуха за третью декаду превысила климатическую норму на 3-6° и составила -1,-4°. Ночью было от +1 до -7°, местами до -13°; днем от +2 до -5°. Осадков выпало 14-32 мм (100-255% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (9, 10, 14, 15, 19, 25, 30 ноября), - туманы (4, 5, 6, 7, 8, 9, 12, 15, 18, 19, 20, 22, 24, 29 ноября), - сильный снег (1, 3, 4, 6, 9, 10, 11, 12, 14, 18, 19, 23, 24, 25, 26 ноября), - гололедно-изморозевые отложения (1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 ноября), - метель (14 ноября). Переход температуры воды через +3º в сторону понижения на реках Онеге, Ваге, Вычегде (в границах Архангельской области), Пинеге и Северной Двине произошел в период с 1 по 13 ноября, что позже обычных значений от 19 до 30 дней; на реке Мезени – с 23 по 31 октября, что позже на 20-22 дня. Начавшееся 1-4 ноября ледообразование на реках Пинеге и Мезени из-за потепления оказалось неустойчивым. Возобновление ледообразования произошло на Мезени с 10 ноября, на Пинеге с 15 ноября. На реках Вычегде (в границах Архангельской области), Онеге, Северной Двине и Ваге появление льда отмечалось в период с 13 по 16 ноября. Ледообразование на территории Архангельской области началось позже нормы 6-21 день. Уровни воды при появлении льда на реках Ваге, Онеге, Северной Двине, Вычегде и Мезени находились в пределах нормы и ниже на 30-75 см; на реке Пинеге в пределах нормы и выше на 20-65 см. Среднемесячные уровни воды были на реках Онеге, Ваге и Вычегде ниже нормы на 40-100 см; на Северной Двине и Мезени в пределах обычных значений и ниже до 100 см; на Пинеге около нормы.",
       "published_at": "2025-12-11T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18347/",
-      "raw_sha256": "5579ee12de7f60e5564be2273d00b0fb53a9fe30adfda3ed43c3b843e85eef81",
+      "raw_sha256": "7f5b5b762dfbc1702a9f4401a7d15488aa29f2cd35f513956cc2b129116c650d",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -7759,7 +7799,7 @@
       "text": "15/01/2026 Декабрь на территории Архангельской области характеризовался неустойчивой погодой с резкими потеплениями и похолоданиями. Средняя месячная температура воздуха распределялась от -3 до -12°, что выше климатической нормы на 1-4°, на юго-востоке области около нормы. Осадков выпало 44-88 мм (110-181% нормы). В первой декаде преобладала контрастная погода с неравномерным распределением осадков. Температура воздуха была 0,-10°, днем местами максимум достигал +3°; с середины декады похолодало до -11,-20°, ночью на юго-востоке области столбики термометров опускались до -29°. Средняя декадная температура воздуха оказалась выше климатической нормы на 1-4° (-2,-8°). Выпало 9-33 мм осадков (75-113%, местами 127-194% нормы). Во второй декаде погода была неустойчивой. Температура воздуха находилась в пределах от -4 до -18°, в начале и конце декады повышалась до 0,+2°, в середине декады на северо-востоке области понижалась ночью до -30°, днем до -25°. Средняя декадная температура воздуха составила -4,-15°, что в западной половине области выше нормы на 1-2°, в восточной половине ниже нормы на 1-4° (в Котласе и Красноборске около нормы). Осадков выпало 19-52 мм (140-306% нормы). В третьей декаде температура воздуха распределялась от -3 до -16°, в начале и середине декады местами повышалась до 0,+1°, ночью в начале декады на востоке области минимум достигал -20,-28°. Средняя декадная температура воздуха составила -4,-14°, что выше нормы на 1-5°, на юго-востоке области около нормы. Выпало от 11 до 25 мм осадков (80-153% нормы, местами 71-79% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (13 декабря), - туман (2, 3, 5, 7, 10, 11, 14, 15, 17, 18, 19, 20, 21, 24, 25, 26, 27, 28 декабря), - сильный снег (3, 10, 11, 12, 13, 17, 18, 19, 20, 21, 25, 28 декабря), - гололедно-изморозевые отложения (1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 декабря). Установление ледостава произошло в пределах обычных сроков и позже до 24 дней. Толщина льда на 15-25 декабря составила от 10 до 34 см. По данным на 29 декабря на реке Онеге в порту Онега наблюдался густой ледоход; на реке Мезени по г/п Каменка ледоход от густого до среднего, выше по течению – ледостав. Образование устойчивого снежного покрова на большей части Архангельской области отмечалось в пределах обычных сроков и позже до 16 дней. Распределение снегозапасов соответствовало 65-114% нормы. Среднемесячные уровни воды в декабре на реках Онеге, Ваге, Вычегде (на территории Архангельской области) находились в пределах нормы; на Северной Двине в пределах нормы и ниже на 35-60 см; на Мезени и Пинеге в пределах обычных значений и выше на 40-100 см.",
       "published_at": "2026-01-15T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18494/",
-      "raw_sha256": "10044445a94603a64f4f357cae07a514fb6ca515594ca818179c3537bf82b5f7",
+      "raw_sha256": "832be8aab5129bbc6dc8159ee8ab7f36ac2669883061edea48cd309b6c5c6ff0",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -7861,7 +7901,7 @@
       "text": "08/02/2026 Январь в Архангельской области характеризовался морозной погодой. Средняя месячная температура воздуха составила -12,-18°, что ниже климатической нормы на 2-4°. Осадков выпало 14-33 мм, что соответствует 33-91% нормы. Первая декада выдалась холодной. Температура воздуха была -11,-23°, местами понижалась до -29,-32°. Средняя декадная температура оказалась ниже нормы на 4-9° и составила -15,-24°. Осадков выпало 2-13 мм (18-108% нормы). Во второй декаде температура воздуха в ночные часы находилась в пределах -10,-20°, на востоке области местами понижалась до -26,-29°, во второй половине декады температурный фон повысился и составил -3,-13°; днем было -2,-10°, в первой половине декады местами до -15°. Средняя декадная температура воздуха превысила климатическую норму на 1-2º, на юго-востоке области была около нормы. Выпало от 4 до 16 мм осадков (29-118% нормы). Третья декада характеризовалась холодной погодой. Температура воздуха была -10,-25°, в начале и конце декады местами понижалась до -30°, в ночные часы до -37°, в прибрежных районах в середине декады днем местами повышалась до -5°. Средняя температура воздуха составила -14,-23°, что ниже климатической нормы на 2-6º. Осадков выпало 2-12 мм (15-92% нормы), в Мезени 15 мм (136% нормы). Из неблагоприятных явлений погоды наблюдались: - туманы (1, 2, 5, 7, 8, 9, 10, 11, 12, 22, 23, 24, 27, 28, 29, 30 января), - гололедно-изморозевые явления (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24 января), -сильный снег (6, 17, 23, 25, 28, 31 января). Опасные явления: с 8 по 18 января сильное гололедно-изморозевое отложение (в Мосеево диаметр сложного отложения достигал 39-50 мм); с 29 по 31 января аномально холодная погода (отклонение средней суточной температуры воздуха от климатической нормы на 7° и более). В январе на реках наблюдался ледостав, местами отмечались участки с торосами. На 20 января толщина льда составила 20-55 см, что в пределах нормы и ниже до 11 см (р.Северная Двина - г. Котлас ниже на 19 см, р.Пинега – д. Засурье ниже на 15 см; р.Мезень - д. Малонисогорская и р.Мезень - с. Дорогорское выше на 7-8 см). Высота снежного покрова в лесу составила в бассейнах рек Онеги 30-45 см, что ниже нормы 8-22 см (н.п. Конево в пределах нормы); Ваги 26-45 см, что ниже нормы от 6 до 26 см; Пинеги 36-52 см, что в пределах нормы и ниже до 14 см; Мезени 43-68 см, что пределах нормы и выше до 11 см; Северной Двины 33-49 см, что ниже нормы на 10-14 см (н.п. Красноборск в пределах нормы); Вычегды 45-65 см, что в пределах нормы и ниже до 13 см. Распределение снегозапасов соответствовало 75-119% нормы. Среднемесячные уровни воды находились в пределах обычных значений на Онеге, Ваге и в нижнем течении Вычегды; на Северной Двине, Пинеге, Мезени были в пределах нормы и выше на 40-60 см.",
       "published_at": "2026-02-08T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18627/",
-      "raw_sha256": "1c87e4734e838a68df9c9ba2f673fe2e6198516f9836db68416cdc9838b7a860",
+      "raw_sha256": "27743b55f757f329a8084690a029e69e9d60d7f91f556c11bfeb14a4b7c8a558",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -8023,7 +8063,7 @@
       "text": "10/07/2025 Июнь на территории Архангельской области характеризовался прохладной и дождливой погодой. Средняя месячная температура воздуха составила +10,+15°, что около нормы. Осадков выпало от 44 до 129 мм (66-205% нормы). В первой декаде преобладала теплая погода. Температура воздуха была ночью +10,+17°, в первой половине декады местами понижалась до +2°; днем воздух прогревался до +15,+26°. Средняя декадная температура оказалась выше климатической нормы на 2-4° и составила +13,+17°. Выпало 20-95 мм осадков (124-528% нормы), местами 14-16 мм (88-114% нормы). Во второй декаде погода была контрастной. Температура воздуха ночью составила +1,+14°; днем было от +10 до +20°, на юге области до +24°. Средняя декадная температура воздуха находилась в пределах +9,+15°, что ниже климатической нормы на 1-2º, на юге области около нормы. Осадков выпало 3-23 мм, что соответствует 13-110% нормы. В третьей декаде было холоднее обычного на 2-5° (+9,+14°). Температурный фон составил ночью +2,+13°, в начале декады наблюдались заморозки до -2°; днем +10,+23°. Осадки распределялись неравномерно - за декаду их выпало от 10 до 100 мм (81-455%, местами на юге области 38-71% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (4, 8, 10 июня), - туманы (1, 3, 4, 5, 7, 11, 12, 15, 16, 18, 19, 27, 29, 30 июня), - сильный дождь (2, 4, 7, 9, 10, 25, 26, 27, 29, 30 июня), - гроза (1, 3, 4, 7, 8, 9, 10, 15, 18, 19, 24, 25, 26, 27, 30 июня). Опасные явления: с 1 по 6 июня местами чрезвычайная пожароопасность (5 класс по региональной шкале - более 3000° по формуле Нестерова); в ночные часы 20-23 июня местами заморозки до -2°. В июне на большинстве рек Архангельской области наблюдался спад уровней воды. Среднемесячные уровни воды на реках Онеге, Северной Двине и Вычегде были ниже нормы на 40-80 см; на Ваге и Мезени были близки к норме и ниже до 55 см; на Пинеге ниже нормы на 55-100 см.",
       "published_at": "2025-07-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/17602/",
-      "raw_sha256": "4b12afab3bfdbc36a52f69ce5e735b8b1e0550ae44a134c74057bdb6fab263de",
+      "raw_sha256": "b2b560d756586f76557537b4d6eb1bb57d104b9715d2af0d2a1d4787f7f9b2a7",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -8741,7 +8781,7 @@
       "text": "13/07/2026 Июнь в Архангельской области характеризовался теплой погодой с неравномерным распределением осадков по территории. Средняя месячная температура воздуха составила +14,+17°, что выше нормы на 1-3°. Осадков выпало 18-86 мм (26-126% нормы). Первая декада оказалась на 1-4° теплее обычного. В ночные часы температура воздуха находилась в пределах +2,+16°, 2 и 4 июня местами понижалась до -2°; днем было +8,+18°, во второй половине декады температурный фон повысился и составил +15,+29°. Выпало от 1 до 19 мм осадков, что соответствует 3-95% нормы. Во второй декаде преобладала жаркая погода. Температура воздуха ночью была +6,+18°; дневной максимум достигал +21,+32°, во второй половине декады +13,+24°. Средняя температура воздуха за декаду превысила норму на 3-8º и составила +17,+20°. Осадков выпало 17-62 мм (81-248% нормы), на северо-востоке области местами 7-15 мм (25-71% нормы). Третья декада характеризовалась прохладной погодой с неравномерным распределением осадков. Температурный фон в ночные часы находился в пределах +2,+16°; днем было +10,+22°, в начале и конце декады местами воздух прогревался до 28° тепла. Средняя декадная температура воздуха составила +12,+16°, что около нормы, в восточной половине области на 1-3° ниже нормы. Осадков выпало 1-28 мм (4-104% нормы), в Красноборске 31 мм (135% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (14, 15, 16, 17, 30 июня), - туман (3, 6, 8, 14, 15, 16, 18, 20, 21, 22, 25, 26, 27, 29 июня), - сильный дождь (14, 15, 16, 17, 18, 19, 23, 25 июня), - гроза (3, 6, 7, 8, 10, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 30 июня). Опасные явления: 2 и 4 июня в ночные и утренние часы местами заморозки до -2°; с 10 по 17 июня аномально жаркая погода с отклонением средней суточной температуры воздуха от климатической нормы на 7-14° в сторону тепла; с 10 по 21 июня чрезвычайная пожароопасность (5 класс по региональной шкале – более 3000° по формуле Нестерова). Выпадение обильных дождей ливневого характера в конце третьей декады мая – в начале июня вызвало прохождение дождевого паводка на реках. Среднемесячные уровни воды в июне были ниже нормы: на реке Онеге на 80-110 см; на реке Ваге на 40-90 см (по г/п Филяевская ниже на 110 см); на реке Пинеге на 30-60 см; на реке Мезени на 70-90 см; на реке Северной Двине на 105-180 см (по г/п Демьяново ниже на 55 см).",
       "published_at": "2026-07-13T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19573/",
-      "raw_sha256": "350be62e0da7bbea40108034e4c61d2eecd83d9548ac6a659be9f068c64af742",
+      "raw_sha256": "d2a569fc357f736bfb545cf468f4f6a685fe26ac52867e6173eab600fc0902a5",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -8791,7 +8831,7 @@
       "text": "11/09/2026 Август характеризовался контрастной погодой с большим количеством осадков. Средняя месячная температура воздуха была +13,+15°, что около климатической нормы. Осадков выпало от 46 до 203 мм (70-272% нормы). Первая декада оказалась теплой – на 1-2° выше климатической нормы. Температура воздуха в ночные часы находилась в пределах +4,+18°; днем воздух прогревался до +15,+28°. Осадки распределились неравномерно. За декаду их сумма составила 7-29 мм, что соответствует 39-116% нормы, на севере области 30-90 мм (125-360% нормы). Во второй и третьей декадах августа преобладала контрастная погода. Температура воздуха ночью была +5,+15°, во второй половине третьей декады 0,+10°, местами наблюдались заморозки до -2°; дневной максимум температуры достигал +10,+23°. Средняя температура воздуха за вторую декаду составила +12,+15° (около нормы, на крайнем северо-востоке области на 1-2° выше нормы, на юго-западе ниже на 1-2°). Осадков выпало в избытке – 28-122 мм (133-469% нормы), в Койнасе – 25 мм (109% нормы), в Вилегодском – 22 мм (96% нормы). В третьей декаде средняя температура воздуха оказалась в пределах климатической нормы и составила +11,+13°. Распределение осадков было неравномерным, всего их выпало от 8 до 65 мм (41-211% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (2, 3, 4, 5, 7, 12, 13, 20, 28 августа), - туман (4, 7, 8, 10, 12, 15, 16, 17, 18, 19, 21, 22, 23, 25, 29, 30, 31 августа), - сильный дождь (2, 3, 4, 7, 8, 9, 12, 13, 14, 16, 17, 23, 24, 25 августа), - гроза (1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 18, 19, 21, 25 августа). Опасные явления: очень сильный дождь (3 августа; 12-14 августа), заморозки до -2º (28-31 августа). В результате осадков, выпавших с 12 августа, на реках прошли дождевые паводки с амплитудой подъема в бассейне Ваги до 250 см, на Северной Двине до 140 см, в бассейне Онеги до 170 см, в бассейне Пинеги до 100 см, в бассейне Мезени до 70 см. Среднемесячные уровни воды были на реке Онеге около нормы и выше на 35 см; на реках Северной Двине, Вычегде, Пинеге и Мезени в пределах нормы и ниже на 40 см; на реке Ваге выше на 55-85 см.",
       "published_at": "2026-09-11T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19904/",
-      "raw_sha256": "f5cf7c977958e1931ecfb5c364802c92809a983a628a976e9df764c3cfefa9a1",
+      "raw_sha256": "eec10711f2a63e462371248f152d011bafbb80a94946d55cb4e91fe433d41f0e",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -10070,7 +10110,7 @@
       "text": "Гидрологическая обстановка на реках и водохранилищах Иркутской области по спутниковым данным за 7-11 декабря 2026 г. 11.12.2026 По данным спутникового мониторинга на реках Иркутской области наблюдается ледостав, в нижних бьефах ГЭС Ангарского каскада продолжаются процессы ледообразования. 11 декабря кромки льда на Ангаре были зафиксированы: – на Иркутском водохранилище – в 4 км ниже д. Бурдаковка, длина полыньи составила 35 км; – в нижнем бьефе Иркутской ГЭС – в 13 км ниже г. Усолье-Сибирское, длина полыньи – 108 км; – в нижнем бьефе Братской ГЭС – в 35 км ниже г. Братск, длина полыньи – 42 км; – в нижнем бьефе Усть-Илимской ГЭС – в 14 км выше урочища Кеуль, длина полыньи – 40 км. Толщина льда на реках области по состоянию на 10 декабря составила 16-53 см. На участке Лены р.п. Жигалово – с. Подымахино толщина льда преимущественно выше нормы на 5-16 см, на реках Иркут, Белая, Уда, Киренга, Нижняя Тунгуска, р. Ия в городе Тулуне, в верхнем течении р. Бирюса – около нормы, на остальных реках области – ниже нормы на 5-18 см. К концу первой декады декабря толщина льда на Братском водохранилище у с. Тангуй и п. Балаганск составила 34-35 см, на Усть-Илимском водохранилище у п. Игирма и п. Брусничный – 24-25 см, на остальных гидрологических постах водохранилищ фиксируется тонкий лед. На участке Братского водохранилища п. Карда – п. Прибойный остается участок открытой воды. Использованы материалы: ФГБУ «Иркутское УГМС» .",
       "published_at": "2026-12-11T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2310/",
-      "raw_sha256": "fe78edfd0366a0fb27cb2ac33b03fff387ba93ef7dfe9b213c45827eb95e2c21",
+      "raw_sha256": "2beb269d844492050538dc21da39544b96f9d7e81a0fe576767f78adec1ca129",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -10215,7 +10255,7 @@
       "text": "25/08/2025 Июль на территории Архангельской области оказался холодным в начале месяца и жарким в конце, с неравномерным распределением осадков. Средняя месячная температура воздуха составила +14,+19°, что около климатической нормы; в Мезени и Койнасе ниже нормы на 2°. Осадков выпало 15-72 мм (23-111% нормы), в Койнасе и Котласе 70-97 мм (124-127% нормы). В первой декаде преобладала холодная погода. Температура воздуха была ночью +4,+16°, 9 июля на юго-востоке +21°; днем +11,+19°, на юге области повышалась до +27°. Средняя декадная температура воздуха оказалась ниже климатической нормы на 1-3° (+11,+17°). Выпало от 15 до 86 мм осадков (128-358%, местами 68-105% нормы). Во второй декаде ночной фон температуры воздуха находился в пределах +7,+16°, в отдельные ночи минимум достигал +2°, днем воздух прогревался до +22,+29°, на северо-востоке области в отдельные дни до +10,+15°. Средняя декадная температура воздуха составила +12,+19° (ниже нормы на 1-4°, в западных районах около нормы). Наблюдался дефицит осадков – 1-10 мм (4-56% нормы), на отдельных станциях осадков не отмечалось, в Каргополе 51 мм (213% нормы). В третьей декаде преобладала жаркая погода. Температурный фон составил ночью +9,+21°, днем +22,+32°; на северо-востоке области в первой пятидневке ночью температура воздуха понижалась до +1,+6°; днем было +13,+20°. Средняя температура воздуха за декаду превысила климатическую норму на 1-5° и составила +17,+22°. Осадков выпало 1-11 мм (3-48% нормы), в Архангельске, Холмогорах, Шенкурске и Красноборске осадков не наблюдалось. Из неблагоприятных явлений погоды наблюдались: - ветер (7, 8, 9, 23 июля), - туман (1, 3, 7, 10, 18, 21, 22, 23, 24 июля), - сильный дождь (2, 3, 5, 8, 9 июля), - гроза (1, 2, 3, 4, 8, 10, 12, 13, 19, 22, 23 июля). Опасные явления: с 16 июля местами чрезвычайная пожарная опасность (5 класс по региональной шкале - более 3000° по формуле Нестерова); с 26 июля местами аномально жаркая погода с отклонением среднесуточной температуры воздуха на 7-10° в сторону тепла. Выпадение обильных дождей ливневого характера в конце третьей декады июня – начале июля вызвало прохождение дождевого паводка на реках. Амплитуда подъема уровней воды составила 23-179 см. Среднемесячные уровни воды в июле на реках Ваге и Пинеге были около нормы; на Онеге, Северной Двине, Вычегде в пределах нормы и ниже до 70 см; на Мезени около нормы и выше до 70 см. Минимальные уровни воды отмечались в третьей декаде июля и оказались близки к средним многолетним минимумам на реках Пинеге и Мезени; на реках Онеге и Ваге в пределах нормы и ниже до 60 см, на реках Северной Двине и Вычегде ниже до 80 см.",
       "published_at": "2025-08-25T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/17863/",
-      "raw_sha256": "b5752d64c6604cd6895bd61f18c08d2d98d8a34b36cf44ee998408ca25e42a57",
+      "raw_sha256": "8db1038c8f17b40b65d57c53f4c17d8c0f9f7a010ae7ede21822f50bd4bc208d",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -11453,7 +11493,7 @@
       "text": "Гидрологическая обстановка на реках и водохранилищах Красноярского края по спутниковым данным за 5-7 декабря 2026 г. 07.12.2026 По данным спутникового мониторинга на территории Красноярского края сохраняется спокойная гидрологическая обстановка, на крупных реках продолжаются процессы ледообразования. 7 декабря на Енисее при установлении ледостава в районе д. Подкаменная Тунгуска уровень воды повысился на 179 см. Кромка льда на Енисее, в нижнем бьефе Красноярской ГЭС, 5 декабря находилась в 8 км выше д. Бахта. 6 декабря кромка льда продвинулась на 61 км вверх по течению и была зафиксирована в 69 км выше д. Бахта. 7 декабря кромка занимает положение в 15 км ниже д. Подкаменная Тунгуска. На участке Енисея д. Подкаменная Тунгуска – с. Ворогово наблюдаются забереги и густой ледоход, на участке г. Енисейск – с. Ярцево – забереги и густой шугоход, в районе пгт. Стрелка и с. Казачинское – забереги. На участке Ангары с. Рыбное – д. Татарка отмечаются забереги и шугоход различной интенсивности, на участке с. Богучаны – п. Орджоникидзе – забереги, густой ледоход, выше пгт. Мотыгино наблюдается ледостав протяженностью 23 км. На реке Чулым у пгт. Балахта наблюдается ледяной покров, на р. Туба у с. Курагино – забереги и густая шуга. На Богучанском водохранилище преимущественно установился ледостав, остается открытым небольшой участок воды в районе Богучанской ГЭС. На Красноярском водохранилище продолжаются зимние процессы становления льда. Использованы материалы: ФГБУ «Среднесибирское УГМС» .",
       "published_at": "2026-12-07T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2304/",
-      "raw_sha256": "fc49b5390ebf4830b854d4894f8f915a8a81c513539aeeda1b511df05144d752",
+      "raw_sha256": "afa62b39c0bb48ae112231d931d897ca6b7c2d6cd4b29a6d87cc4688c6e27f8c",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -11503,7 +11543,7 @@
       "text": "Гидрологическая обстановка на реках Красноярского края по спутниковым данным за 28 ноября-3 декабря 2026 г. 03.12.2026 По данным спутникового мониторинга в Красноярском крае сохраняется стабильная гидрологическая обстановка, на реках продолжаются процессы ледообразования. 30 ноября кромка льда на Енисее, в нижнем бьефе Красноярской ГЭС, находилась в 25 км выше с. Верещагино, за сутки сместилась на 34 км вверх по течению и 1 декабря зафиксирована в 59 км выше с. Верещагино. 3 декабря кромка занимает положение в 28 км ниже с. Верхнеимбатск. На участке Енисея д. Подкаменная Тунгуска – с. Верхнеимбатск наблюдаются забереги и густой ледоход, в районе с. Ворогово – густой ледоход, на участке г. Енисейск – с. Ярцево – забереги и шуга различной интенсивности. На участке Ангары п. Манзя – д. Татарка отмечаются забереги и шугоход различной интенсивности, в районе с. Богучаны – средняя шуга. Использованы материалы: ФГБУ «Среднесибирское УГМС» .",
       "published_at": "2026-12-03T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2300/",
-      "raw_sha256": "41216d224dde639d3d492326c16da59c7913c5bd3899e821aebac4bf490335f5",
+      "raw_sha256": "ec805bcc0d26d20c5c74728dec8dd5d2c062f372dbea4dbaee5bce5fe5862349",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -11994,7 +12034,7 @@
       "text": "11/12/2026 Ноябрь характеризовался тёплой погодой с неравномерным распределением осадков. Средняя месячная температура воздуха составила +1,-1°, что выше климатической нормы на 4-6°. Осадков выпало 40-88 мм (82-147% нормы). В первой декаде температура воздуха была -1,+7°, 8 ноября ночью местами понижалась до -6°. Средняя температура за декаду составила 0,+3°, что выше климатической нормы на 3-5°. Осадки распределились неравномерно, всего их выпало от 7 до 35 мм (39-200% нормы). Во второй декаде температура воздуха ночью и днём находилась в пределах от -4 до +3°. Средняя декадная температура воздуха превысила норму на 4-6° и составила -1,+1°. Выпало 16-28 мм осадков (94-187% нормы). Третья декада оказалась теплее обычного на 4-7°. В ночные часы температура понижалась до +1,-8°; днём было +3,-5°. Средняя декадная температура воздуха составила -1,-3°. Осадков выпало от 11 до 35 мм (79-193% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (5, 6, 13, 14, 15, 25, 26 ноября), - туманы (3, 4, 5, 7, 11, 12, 20, 21, 24, 25, 30 ноября), - сильный снег (5, 7, 12, 14, 19, 23, 25, 26 ноября), - гололёдно-изморозевые отложения (3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30 ноября). Переход температуры воды через 3° в сторону понижения на реках Онеге, Северной Двине, Ваге, Пинеге, Мезени, Вычегде произошёл в период с 4 по 13 ноября, что позже нормы на 18-27 дней (на реке Ваге по г/п Шенкурск 21 октября, что в пределах нормы). Продолжительное тепло на Севере ЕТР вызвало значительную задержку в развитии ледовых процессов на реках. Появление льда началось на реке Мезени в период с 11 по 21 ноября (позже нормы на 13-28 дней); на реке Пинеге с 20 по 27 ноября (позже нормы от 23 до 32 дней); на реке Ваге 26-28 ноября (позже на 26-27 дней); на реке Северной Двине 25-27 ноября (позже от 22 до 27 дней); на реке Онеге 25-28 ноября (позже на 17-23 дня); на реке Вычегде 27 ноября (позже на 28 дней). Уровни воды при появлении льда на реках Мезени, Пинеге, Онеге и Северной Двине находились в пределах обычных значений; на реке Ваге превысили норму на 70-85 см, на реке Вычегде были ниже на 50 см. Среднемесячные уровни воды на реках Северной Двине, Ваге и Мезени оказались в пределах нормы и ниже до 45 см; на реке Вычегде ниже нормы до 90 см; на реке Пинеге близки к норме и ниже до 65 см.",
       "published_at": "2026-12-11T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/20428/",
-      "raw_sha256": "4b99be1868172bdddbeef504977c186246999fb68e4e32082a7ec206ab23a8a2",
+      "raw_sha256": "1eb10f7a129aa0e523afb087146b55f3a09e826e251e60935138659976aa1d8b",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -12186,7 +12226,7 @@
       "text": "13/11/2026 Октябрь в Архангельской области выдался теплым с неравномерным распределением осадков по территории. Средняя месячная температура воздуха составила +3,+6°, что выше климатической нормы на 1-3°. Осадков выпало 23-46 мм (41-75% нормы), на востоке области местами 51-73 мм (82-132% нормы). В первой декаде погода была контрастной. Температура воздуха в ночные часы находилась в пределах от 0 до +9°, в середине декады местами понижалась до -10°; днем было от +5 до +13°. Средняя декадная температура воздуха составила +3,+8°, что около нормы, в Онеге выше нормы на 2°. Выпало 12-26 мм осадков (63-119% нормы), в северных районах 24-41 мм (135-205% нормы). Во второй и третьей декадах октября преобладала теплая погода. Температура воздуха была ночью -3,+8°, в начале третьей декады местами понижалась до -7°; дневной фон температуры колебался от 0 до +12°. Средняя температура воздуха за вторую декаду превысила норму на 1-3° и составила +3,+6. Осадков выпало 5-26 мм (33-114% нормы), на юго-востоке области 27-49 мм (123-233% нормы). Третья декада оказалась теплее обычного на 2-5°, средняя температура воздуха составила +2,+6°. На большей части территории отмечался дефицит осадков (1-9 мм, или 4-40% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (6, 19 октября), - туманы (1, 2, 3, 11, 12, 13, 14, 15, 16, 21, 22, 23, 24, 29, 30, 31 октября), - сильный снег (13, 14 октября), - сильный дождь (6, 10, 14, октября), - гололедно-изморозевые отложения (13, 16, 22, 23 октября). Переход температуры воды через +10° в сторону понижения произошел на реках Онеге и Северной Двине в период 2-6 октября (позже нормы на 15-19 дней), Вычегде (в границах области), Пинеге, Мезени и Ваге 29 сентября – 3 октября (позже нормы на 15-23 дня). Переход температуры воды через +5° зафиксирован 12-24 октября (позже обычных сроков на 7-19 дней). Выпавшие в конце первой - начале второй декадах октября осадки вызвали прохождение дождевого паводка на реках Сухоне, Ваге, Северной Двине, Вычегде, Пинеге, Мезени в период с 7 по 25 октября с амплитудой подъема уровней воды 28-160 см. Среднемесячные уровни воды находились в пределах нормы и ниже до 46 см на реках Северной Двине, Ваге, Пинеге, Мезени; выше нормы на 45-104 см на реке Онеге; ниже нормы до 104 см на реке Вычегде.",
       "published_at": "2026-11-13T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/20262/",
-      "raw_sha256": "a011f1168ba941c9194fa2b8aaa1a95667534537774aba1a804f3bb364223483",
+      "raw_sha256": "943a1dba25d0e04648043e93857fe51c6649f4b8fb3857e320d97a0a4981f3cb",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -12794,7 +12834,7 @@
       "text": "10/10/2025 Сентябрь на территории Архангельской области характеризовался теплой погодой с недостаточным количеством осадков. Средняя месячная температура воздуха распределялась от +10 до +13°, что выше климатической нормы на 1-3°. Осадков выпало 26-64 мм (42-94% нормы). В первой декаде наблюдалась теплая погода. Температура воздуха была ночью +1,+14°, в конце декады на востоке области местами понижалась до -1°; днем +12,+24°. Средняя декадная температура превысила климатическую норму на 1-3° и составила +12,+14°. Осадков выпало 1-15 мм (2-79% нормы), в Красноборске 20 мм (125% нормы), в Коноше 26 мм (108% нормы), в Шенкурске 30 мм (167% нормы). Во второй декаде сохранялась теплая погода с дефицитом осадков. Температура воздуха ночью находилась в пределах 0,+13°, днем +12,+22°. Средняя температура воздуха за декаду оказалась выше нормы на 2-6° (+11,+15°). Выпало от 1 до 16 мм осадков (3-67% нормы). В третьей декаде преобладала контрастная погода. Ночной фон температуры воздуха колебался от 0 до +10°, в конце декады местами температура понижалась до -3°; днем было от +5 до +18°. Средняя температура воздуха составила +6,+9°, что около нормы. Осадков выпало 19-47 мм (127-253% нормы), на юге области 8-18 мм (50-90% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (22, 23, 26 сентября), - туманы (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 19, 20, 21, 22, 27, 28, 29, 30 сентября), - сильный дождь (1, 22 сентября), - гроза (1, 22 сентября). В период с 1 по 7 сентября на реке Сухоне наблюдался дождевой паводок. Амплитуда подъема уровней воды составила 65-120 см. В результате этого с 4 по 15 сентября на реке Северной Двине зафиксирован рост уровней воды с величиной подъема 26-82 см. Среднемесячные уровни воды на реке Ваге были около нормы; на реках Пинеге, Северной Двине и Мезени в пределах нормы и ниже до 80 см; на реках Онеге и Вычегде ниже нормы на 55-80 см.",
       "published_at": "2025-10-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18339/",
-      "raw_sha256": "09292a526c182d04c90d486edc68743074a3f5239ebd264d56faf739a625eab1",
+      "raw_sha256": "dbe37a42b772c051ced610ea62605ea945dfdea8a5a1a573fc1f8566024b1046",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -14316,7 +14356,7 @@
       "text": "10/04/2026 Март в Архангельской области характеризовался холодной погодой в начале и аномально теплой во второй половине месяца. Средняя месячная температура воздуха составила -4,+1°, что выше климатической нормы на 3-6°. Осадков выпало 8-33 мм (25-73% нормы), в северной половине области местами 80-103% нормы, в Суре 34 мм (126% нормы), в Пинеге 46 мм (150% нормы). В первой декаде преобладала холодная и снежная погода. Температура воздуха была ночью -6,-19°, местами столбики термометров опускались до -31°, в конце декады до -38°; дневной фон температуры распределялся от -1 до -14°, 7 и 8 марта местами температура воздуха понижалась до -22°, в начале и конце декады повышалась до +2°. Средняя декадная температура составила -5,-18° (ниже климатической нормы на 1-10°, на юго-западе области около нормы). Выпало 11-38 мм осадков (120-380% нормы), в Вельске и Койнасе 8-10 мм (89-91% нормы). Вторая декада оказалась теплой. Средняя температура воздуха на 8-10º превысила климатическую норму и составила +2,+6°. Ночью было от +5 до -10°, днем от +2 до +15°. Осадков выпало 1-11 мм, что соответствует 11-111% нормы, в Суре 16 мм (178% нормы). Третья декада характеризовалась исключительно теплой погодой с дефицитом осадков. Температурный фон находился в пределах -4,+12°, в отдельные ночи температура понижалась до -8°, во второй пятидневке днем повышалась до +13,+16°. Средняя температура воздуха за декаду оказалась выше климатической нормы на 8-10º и составила +4,+6°. Осадков выпало 1-4 мм (11-50% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (7, 15, 16, 24, 25, 26, 28 марта), - туманы (3, 11, 12, 13, 18 марта), - гололедно-изморозевые отложения (1, 2, 3, 4, 6, 10, 11, 12, 14, 16 марта), - метель (7 марта) - сильный снег (1, 6, 7, 9, 10, 11 марта). На 20 марта толщина льда была близка к среднемноголетним значениям и ниже до 26 см (на Северной Двине от 34 до 50 см, что меньше обычных значений до 26 см; на Онеге от 32 до 35 см, что меньше от 10 до 19 см; на Ваге и Устье от 29 до 58 см, что в пределах нормы и выше нормы до 10 см ( по г/п р.Устья – с. Шангалы и р. Вага – с. Усть-Сюма ниже от 9-21 см); на Пинеге от 40 до 57 см, что в пределах обычных значений и ниже до 14 см; на Мезени от 52 до 63 см, что в пределах нормы и ниже до 8 см; на Вычегде от 39 до 65 см, что соответствует обычным значениям и ниже до 8 см). Высота снежного покрова в лесу составила в бассейне Онеги 33-56 см, что ниже нормы до 36 см; Ваги 20-61 см, что ниже нормы от 24 до 37 см (н.п. Пуминовская - р.Вель в пределах нормы); Пинеги 40-54 см, что нормы ниже от 14 до 28 см; Мезени 28-74 см, что ниже нормы до 38 см; Северной Двины 25-53 см, что ниже нормы до 34 см; Вычегды 41-81 см, что в пределах нормы и ниже до 27 см. Распределение запасов воды в снеге соответствовало 63-102% нормы (бассейн Емцы 48%). Во второй половине дня 26 марта на реке Ваге на участке г. Вельск – г/п Филяевская произошло вскрытие ледяного покрова, что раньше нормы на 21 день (самая ранняя дата вскрытия за весь ряд наблюдений по г/п Филяевская 30 марта 2020 года), началось формирование затора льда ниже г/п Филяевская (349 км от устья), разрушение которого произошло 30 марта. По данным на 30 марта на участке г/п Филяевская – г/п Шелашский (349-179 км от устья) наблюдался ледоход интенсивностью от среднего до густого. На конец месяца на реке Северной Двине наблюдался ледостав с закраинами и полыньями, разводья. На реке Онеге в районе г/п Турчасово (143 км от устья) 29, 30 марта были зафиксированы интенсивные подвижки льда, ниже ледостав с закраинами и полыньями. На Пинеге и Мезени сохранялся ледостав. Среднемесячные уровни воды в марте на реках области находились в пределах нормы (на р. Северная Двина – р.п. Березник выше нормы на 58 см; р. Вычегда – г. Сольвычегодск ниже нормы на 56 см).",
       "published_at": "2026-04-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19018/",
-      "raw_sha256": "dc8715e4196e970d6363df9df60fcf7b1dec09f02759fff1017030c5876759ff",
+      "raw_sha256": "33329fc0251f3594fc849b3d350f0794166f9a3b346ff38abdfd981e205e7af5",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -14725,7 +14765,7 @@
       "text": "14/10/2026 Сентябрь в Архангельской области характеризовался теплой погодой с неравномерным распределением осадков. Средняя месячная температура воздуха была +12,+14°, что выше климатической нормы на 3-5°. Осадков выпало 64-212 мм (121-299% нормы), на юго-востоке области 26-40 мм (46-67% нормы). В первой декаде наблюдалась теплая погода. Температурный фон находился в пределах ночью +3,+15°; днем +10,+21°. Средняя декадная температура превысила норму на 2-3° и составила +12,+14°. Выпало от 18 до 86 мм осадков (106-447% нормы), в Вилегодском 13 мм (68% нормы). Во второй декаде теплая погода сохранялась. Температура воздуха была ночью +3,+13°, 16 и 17 сентября местами понижалась до -1°; днем +10,+21°. Средняя температура воздуха за декаду оказалась выше климатической нормы на 2-5° и составила +11,+13°. Осадков выпало 3-23 мм (14-92% нормы), на западе области 27-93 мм (117-404% нормы). В третьей декаде преобладала теплая погода. Температура воздуха колебалась в ночные часы от +1 до +16°; днем от +9 до +26°. Средняя температура воздуха составила +11,+14°, что выше климатической нормы на 4-7°. Сумма выпавших осадков составила 3-13 мм (15-72% нормы), на юго-западе и северо-востоке области 15-34 мм (94-156% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (6, 19 сентября), - туманы (1, 2, 3, 4, 7, 8, 9, 10, 12, 13, 14, 15, 18, 22, 23, 24 сентября), - сильный дождь (2, 3, 5, 6, 7, 11, 13, 14 сентября), - гроза (1, 2, 4, 10, 13, 18, 22 сентября). ОЯ не наблюдалось. В результате интенсивных дождей в сентябре в бассейнах рек Ваги и Онеги, а также на реке Северной Двине прошла серия дождевых паводков с амплитудой подъема уровней воды от 11 до 263 см. Среднемесячные уровни воды оказались выше нормы на реке Онеге на 150-270 см, на реке Северной Двине на 20-80 см, на реке Ваге 45-190 см; на реках Вычегде, Пинеге и Мезени в пределах нормы и выше до 40 см.",
       "published_at": "2026-10-14T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/20109/",
-      "raw_sha256": "07f9259ddc0d3199faed702570af87b14a301577e86ce81d7deb006feb2eca57",
+      "raw_sha256": "62eeec9df692f8276badc903ef3a789093f07495d902c7047f856c2a1160b713",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -16748,7 +16788,7 @@
       "text": "Гидрологическая обстановка на реках Республики Бурятия по спутниковым данным за 23-30 ноября 2026 г. 30.11.2026 По данным спутникового мониторинга на реках Республики Бурятия сохраняется спокойная гидрологическая обстановка, продолжаются процессы ледообразования и становления льда. На р. Баргузин у с. Могойто, р. Селенга у с. Кабанск и пгт. Наушки наблюдается неполный ледостав. На р. Селенга у с. Усть-Кяхта, п. Новоселенгинск, г. Улан-Удэ, р. Чикой у с. Чикой, р. Уда у г. Улан-Удэ, отдельных участках рек Иркут, Джида, Желтура и Зун-Мурин отмечаются забереги и шуга. По данным на 30 ноября толщина льда составляет: на р. Витим 36-50 см, р. Верхняя Ангара 28-57 см, р. Хилок у с. Малый Куналей 12 см, р. Уда у с. Первомаевка 19 см. Использованы материалы: Бурятский ЦГМС - филиал ФГБУ «Забайкальское УГМС» .",
       "published_at": "2026-11-30T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2297/",
-      "raw_sha256": "82e7dd5afa574f1243832baee8734d073740001140c1861088da415918fc0d2f",
+      "raw_sha256": "69352f61f29fcc406b82b3ff7d57380ca4dfc03a3d7602dd4f120dc98955443f",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -18047,7 +18087,7 @@
       "text": "10/04/2025 Март характеризовался тёплой погодой с большим количеством осадков в виде снега, мокрого снега и дождя. Средняя месячная температура воздуха составила 0,-3°, что превышает климатическую норму на 3-5°. Осадков выпало 33-76 мм (114-263% нормы), на юго-востоке области 30-33 мм (98-112% нормы), в Яренске 27 мм (78% нормы). В первой декаде преобладала тёплая погода. Температура воздуха была ночью 0,-10°, днём +3,-4°. Средняя декадная температура оказалась выше климатической нормы на 4-6° и составила -1,-4°. Выпало 11-30 мм осадков (138-333% нормы), на востоке области местами 8-10 мм (73-111% нормы). Во второй декаде преобладала контрастная погода с большим количеством осадков. Температура воздуха составила ночью 0,-12°, 11 и 18 марта местами понижалась до -15,-20°; днём +2,-5°, 11 и 14 марта на юге области повышалась до +6,+8°. Средняя температура воздуха за декаду находилась в пределах -2,-6°, что около нормы, на юго-востоке области выше климатической нормы на 2-3º. Осадков выпало 13-56 мм (100-520% нормы). Третья декада оказалась теплее обычного на 5-8º (0,+3°), наблюдался дефицит осадков (1-8 мм, или 10-80% нормы). Температурный фон составил ночью +3,-10°, в начале декады местами понижался до -19,-23°; днём было 0,+11°, в конце декады в южных районах области воздух прогревался до +16°. Из неблагоприятных явлений погоды наблюдались: - ветер (14, 15, 16, 17, 19, 22, 25 марта), - туманы (1, 5, 7, 10, 13, 14, 27, 28, 30, 31 марта), - гололедно-изморозевые явления (1, 2, 5, 6, 7, 8, 10, 13, 14, 15, 19 марта), - метель (17, 19 марта) - сильный снег (1, 5, 7, 8, 9, 14, 15, 16, 17, 18, 19, 22 марта). Днём 19 марта в Приморском районе наблюдалось ОЯ - очень сильный северо-западный ветер порывами 26-28 м/с. В марте на реках Архангельской области наблюдался ледостав. Толщина льда по данным на 20 марта была близка к среднемноголетним значениям и ниже до 21 см (на Северной Двине 38-52 см, что в пределах обычных значений и меньше до 19 см; на Онеге 37-45 см, что меньше до 16 см; на Ваге и Устье 32-36 см, что ниже до 21 см; на Пинеге 36-55 см, что в пределах обычных значений и ниже до 20 см; на Мезени 50-60 см, что ниже до 21 см; на Вычегде 44-62 см, что соответствует обычным значениям). Высота снежного покрова в лесу на 25 марта составила в бассейнах рек Онеги 45-84 см, что в пределах обычных значений и ниже до 26 см (превышение на 11-18 см зафиксировано в н.п. Конёво и н.п. Кодино); Ваги 31-60 см, что ниже до 27 см; Вычегды 42-77 см, что ниже до 27 см; Мезени 59-97 см, что в пределах нормы и выше до 22 см (ниже нормы на 30 см н.п. Кослань); Северной Двины 49-74 см, что в пределах нормы и ниже до 8 см (ниже нормы на 30 см н.п. Ломоватка); Пинеги 60-85 см, что в пределах нормы и выше до 13 см. По данным снегомерной съёмки распределение снегозапасов на территории Севера Европейской части России характеризовалось относительно ровным фоном и соответствовало 75-135% от нормы. Среднемесячные уровни воды в марте на реках области находились в пределах обычных значений (исключение р. Северная Двина - р.п. Березник, где ниже нормы на 53 см, и р. Северная Двина - д. Абрамково, где выше нормы на 35 см). НЯ и ОЯ на территории обслуживания не наблюдались.",
       "published_at": "2025-04-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/17054/",
-      "raw_sha256": "f5415bfe075af01dff2bb3993cee1fa39f398144ed6dbe86261bc4017b9eae3a",
+      "raw_sha256": "b444ab9e61a5c50e23eaf77fe9d95d0bfe17d1b461d17e563bf7785f6d7cec4b",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -18546,7 +18586,7 @@
       "text": "18/05/2026 Апрель в Архангельской области характеризовался контрастной погодой, с осадками в виде снега, мокрого снега и дождя. Средняя температура воздуха за месяц составила +1,+4°, что выше климатической нормы на 1-2°. Осадков выпало от 26 до 80 мм (82-241% нормы), в Верхней Тойме 25 мм (77% нормы), в Онеге 16 мм (57% нормы). Первая декада выдалась теплой (выше нормы на 2-4°). Температурный фон в ночные часы находился в пределах +4,-11°, днем было +2,+13°, 1 апреля на юге области воздух прогревался до +18°. Выпало от 1 до 10 мм осадков, что соответствует 5-100% нормы, на юге области местами 13-23 мм (130-230% нормы). Во второй декаде погода была теплой и сухой. Температура воздуха была ночью +3,-7°, 11 апреля местами понижалась до -11°; днем +1,+11°, в начале и середине декады на юге области повышалась до +17°. Средняя декадная температура воздуха превысила климатической норму на 1-3º и составила +2,+5°. Осадков на большей части территории не наблюдалось, на северо-востоке и востоке области местами их выпало 1-2 мм (8-14% нормы). Третья декада характеризовалась прохладной погодой с избыточным количеством осадков. Ночью было +3,-2°, в первой половине декады местами температура понижалась до -8°; днем +1,+14°. Средняя температура воздуха составила +1,+4°, что ниже климатической нормы на 1-3º, в восточной половине области около нормы. Осадков выпало от 16 до 67 мм (160-670% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (7, 8, 22, 23, 27, 28 апреля), - туманы (1, 3, 6, 15, 21, 22, 26, 30 апреля), - гололедно-изморозевые явления (23, 24, 25, 26, 27, 28, 29 апреля), - сильный снег (8, 23, 24, 25, 26, 27, 28, 29, 30 апреля). ОЯ не наблюдалось. Река Северная Двина вскрылась в период с 31 марта по 8 апреля, раньше нормы на 17-24 дня. Максимальные уровни при ледоходе были ниже обычных значений на 80-320 см. Вскрытие реки Ваги произошло 27-30 марта (раньше нормы на 21-24 дня). Максимальные уровни воды при ледоходе были ниже нормы на 170-265 см. Река Онега на участке г/п Турчасово – г/п Порог вскрылась 1-5 апреля, что раньше средних многолетних дат на 22 дня; максимумы при ледоходе оказались ниже нормы на 140 см. Вскрытие реки Пинеги происходило участками в период с 2 по 16 апреля, что раньше обычного на 15-27 дней. Максимальные уровни воды были ниже нормы на 100-290 см (по г/п Усть-Покшеньга выше нормы на 70 см из-за длительного стояния затора льда ниже поста). Вскрытие реки Мезени отмечалось 7-16 апреля (раньше нормы на 24-26 дней); максимальные ледоходные уровни были ниже нормы на 100-240 см. Река Вычегда вскрылась в период с 3 по 9 апреля, что раньше обычных сроков на 19-23 дня. Ледоходные максимумы оказались ниже нормы на 120-210 см. Среднемесячные уровни воды были выше нормы на реке Северной Двине на 70‑220 см, на реке Пинеге на 60-140 см, на реке Вычегде (в границах Архангельской области) на 160 см, на реке Мезени на 100-120 см (с. Койнас в пределах нормы); на реках Ваге и Онеге в пределах обычных значений и выше до 100 см.",
       "published_at": "2026-05-18T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19244/",
-      "raw_sha256": "322b8e2d029d231c8e7fc7828af7244eaf85875bfc4d64db3beaf105c612dd3f",
+      "raw_sha256": "d5ca09ab4bd02df13afb043bb92095d2090eabb028bc9c50430fb9a72e4788c2",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -18919,7 +18959,7 @@
       "text": "12/03/2026 Февраль в Архангельской области характеризовался холодной погодой. Средняя месячная температура воздуха составила -13,-17°, что ниже климатической нормы на 2-4º. Осадков выпало 25-50 мм (84-147% нормы), на северо-востоке области 10-22 мм (42-72% нормы). В первой декаде преобладала контрастная погода с неравномерным распределением осадков. Температура воздуха была -10,-22°, ночью в начале и конце декады местами понижалась до -34,-39°, днем в середине декады повышалась до -2°. Средняя декадная температура составила -13,-17°, что около нормы, в южной половине области ниже нормы на 1-4°, в Койнасе выше нормы на 2°. Выпало 4-14 мм осадков (33-122% нормы), местами 15-20 мм (125-222% нормы). Во второй декаде температура воздуха в ночные часы находилась в пределах -12,-27°, днем -6,-17°; в первой половине декады температура местами понижалась ночью до -36°, днем до -25°. Средняя декадная температура воздуха оказалась ниже климатической нормы на 2-10° и составила -14,-23°. Осадков выпало 1-19 мм (13-67% нормы, в западной половине и в юго-восточных районах области 89-173% нормы). Третья декада характеризовалась преимущественно холодной погодой. Температура воздуха была ночью -8,-20°, местами понижалась до -27°; днем -4,-13°, 28 февраля на юго-западе области повышалась до +1°. Средняя температура воздуха составила -8,-14°, что ниже климатической нормы на 1-3º. Осадков выпало 8-18 мм (89-200% нормы), на северо-востоке 4-6 мм (57-75% нормы). Из неблагоприятных явлений погоды наблюдались: - туман (1, 2, 3, 7, 8, 9, 12, 13, 14, 15, 25, 26 февраля), - ветер (4, 20, 22 февраля), - метель (19, 20 февраля), - гололедно-изморозевые явления (1, 3, 4, 5, 28 февраля), - сильный снег (2, 19, 20, 28 февраля). С 29 января по 2 февраля наблюдалось опасное явление «аномально холодная погода» (отклонение средней суточной температуры воздуха от климатической нормы в сторону холода составило 7-19º). В феврале на всех реках Архангельской области наблюдался ледостав. На конец месяца толщина льда была близка к среднемноголетним значениям и ниже до 26 см (на Северной Двине от 36 до 45 см, что меньше обычных значений до 22 см; на Онеге от 30 до 37 см, что меньше до 11 см; на Ваге и Устье от 21 до 46 см, что в пределах нормы (по г/п Шангалы ниже на 26 см); на Пинеге от 43 до 52 см, что в пределах обычных значений и ниже до 12 см; на Мезени от 57 до 68 см, что выше нормы от 4 до 9 см). Высота снежного покрова в лесу на 28 февраля составила: в бассейнах рек Онеги 52-72 см, что в пределах нормы ниже 11-15 см (н.п. Конево выше нормы на 7 см); Ваги 44-64 см, что в пределах нормы и ниже до 11 см (н.п. Шангалы ниже нормы на 21 см); Пинеги 54-64 см, что в пределах нормы ниже до 12 см; Мезени 56-78 см, что в пределах нормы и ниже до 18 см (выше нормы на 6-7 см по н.п. Сафоново и н.п. Койнас); Северной Двины 53-67 см, что ниже нормы на 8-13 см (н.п. Красноборск в пределах нормы); Вычегды 64-86 см, что в пределах нормы и выше до 14 см). Распределение снегозапасов на территории Севера ЕТР соответствовало 75-110% нормы (бассейн Устьи 66%). Среднемесячные уровни воды в феврале на реках Онеге, Ваге, Пинеги, Мезени и Северной Двине находились в пределах нормы (р. Вага – с. Усть-Сюма ниже нормы на 50 см).",
       "published_at": "2026-03-12T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18845/",
-      "raw_sha256": "abaf789591dcd25dbbae14ab9443a6a999448a3cbc9526eea41001f95fe2170f",
+      "raw_sha256": "1fbadd96e3d3668d74a8881b1d1e1d76216f5d35b4296f03cc350a160ec230e1",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -19031,7 +19071,7 @@
       "text": "24/08/2026 Июль на территории Архангельской области характеризовался теплой погодой с неравномерным распределением осадков. Средняя месячная температура воздуха была +17,+20°, что выше климатической нормы на 1-2°, в западных районах – близко к норме. Сумма осадков составила 43-168 мм, что около и больше нормы до двух раз (83-223%), в Вилегодском и Котласе – меньше нормы (61-73%). Первая декада выдалась теплее обычного на 1-3°. Максимальная температура повышалась до +20,+31°, на северо-востоке области в первой пятидневке месяца не превышала +13,+18°. Осадков, в основном, выпало больше средних многолетних значений (105-386%), на юге и юго-востоке области их сумма соответствовала 15-88% от нормы. Во второй декаде преобладала теплая и преимущественно сухая погода. Температура воздуха ночью составила +6,+20°, в конце декады на востоке и юго-востоке области опускалась до +1°, днем +25,+33°, на северо-востоке и севере области в отдельные дни +13,+18°, 16 июля в Яренске максимум составил +10°. Средняя декадная температура воздуха составила +16,+20° (выше климатической нормы на 1-2°). Осадки были в дефиците, около нормы (81-112%) выпало в Мезени, Пинеге и Котласе, больше нормы (133-229%) – в Двинском Березнике, Коноше и Шангалах. Третья декада характеризовалась теплой, с обильными дождями погодой. Средняя декадная температура воздуха составила +16,+21°, что в пределах нормы и выше нее на 1‑2° в восточных районах области. Минимум температуры воздуха (+7,+14°) наблюдался 21 и 25 июля; максимум (+23,+30°, на юго-востоке области +32,+35) отмечался во второй половине декады. В целом за декаду выпало от 25 до 105 мм (136‑375%, в Шангалах, Яренске, Суре, Каргополе, Красноборске, Турчасово 89-114% нормы). В Котласе и Онеге наблюдался дефицит осадков, здесь сумма осадков составила 8 мм (28% нормы) и 19 мм (68% нормы) соответственно. ОЯ: 2-3 июля и с 10 по 15 июля местами по Архангельской области устанавливалась чрезвычайная пожароопасность – 5 класс (более 3000° по формуле Нестерова). Из неблагоприятных явлений погоды наблюдались: -ветер (6,7,9,13 июля), -туманы (3,5,6,10,11,16,22,23 июля), -сильный дождь (1,3,4,6,10,14,16,22,23 июля), -гроза (1,3,5,6,7,9,10,11,12,13,14,15,18,21,22,23 июля). На реке Северной Двине с 28 июня по 10 июля в результате выхода паводочной волны с бассейна реки Вычегды наблюдался рост уровней воды. Амплитуда подъема на Северной Двине составила 35-103 см. На реке Онеге в период с 4 по 11 июля наблюдалось прохождение дождевого паводка, максимальная амплитуда подъема составила до 89 см (г/п Турчасово). На реках бассейна Ваги в период с 23 июля по 3 августа наблюдалось прохождение дождевого паводка с максимальной амплитудой подъема до 77 см (г/п Филяевская). Среднемесячные уровни воды были ниже нормы на Онеге, Вычегде, Ваге и Мезени на 5-50 см; на Северной Двине и Пинеге на 20-85 см.",
       "published_at": "2026-08-24T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19801/",
-      "raw_sha256": "b8866a5cc4ac365ecc2837e01b1dcc671d7f87f5914fab0191ec77d2abff7339",
+      "raw_sha256": "d433b6cf1fe7fe8b475043fc6d26a1a8ffe2483c41f59f99256dfba0dabd5198",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -19166,7 +19206,7 @@
       "text": "10/11/2025 Октябрь на территории Архангельской области характеризовался теплой погодой с неравномерным распределением осадков. Средняя месячная температура воздуха составила +3,+5°, что выше климатической нормы на 1-3°. Осадков выпало 25-71 мм (40 127% нормы). В первой декаде преобладала теплая и сухая погода. Температура воздуха была ночью +1,+8°, местами понижалась до -4°; днем +8,+15°. Средняя декадная температура воздуха оказалась на 1-3° выше климатической нормы (+5,+8°). Выпало от 1 до 7 мм осадков (3-30% нормы). Во второй декаде погода была контрастной. Температура воздуха находилась в пределах: ночью 1,+5°, в конце декады местами понижалась до -8°; днем 0,+7°, в начале декады на юге области повышалась до +10,+16°. Средняя декадная температура воздуха составила +2,+4° (выше климатической нормы на 1-2°, на юге области около нормы). Осадков выпало 14-55 мм (64-118% нормы, на севере области 129-275% нормы). В третьей декаде преобладала теплая погода. Температура воздуха была 0,+8°, ночью местами понижалась до -2,-6°. Средняя температура воздуха за декаду превысила норму на 3-4° и составила +2,+4°. Выпало 5-19 мм осадков (31-106% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (16 октября), - туманы (1, 2, 4, 7, 8, 9, 10, 14, 17, 18, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31 октября), - снег (15 октября), - гололедно-изморозевые отложения (14, 15, 22, 27 октября). Переход температуры воды через +10° в сторону понижения на реках Вычегде, Онеге, Северной Двине, Пинеге, Мезени и Ваге произошел в период 23-30 сентября (р. Вага – г/п Пасьва 2 сентября), что позже нормы на 6-10 дней, на Пинеге и Мезени на 14-17 дней. Среднемесячные уровни воды на реках были ниже обычных значений на 35-151см. Минимальные уровни воды оказались ниже нормы на 12-124 см. На гидрологических постах р. Северная Двина – д. Сидоровская, р. Виледь – д. Инаевская, р. Емца – с. Емецк, р. Пинега – д. Согры минимумы были выше минимального за весь ряд наблюдений в октябре от 3 до 5 см. По гидрологическому посту р. Выя – д. Гаврилово минимальный зафиксированный уровень воды был на 5 см ниже абсолютного минимума октября.",
       "published_at": "2025-11-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/18207/",
-      "raw_sha256": "5f558d3f2c4ddb1b59bb7f3efff5a4a0feb5cb22f217cc8bdf9521df3c8f66b1",
+      "raw_sha256": "85917667c612a58c2d39fca767f94e10e224fa0de312c37360a496f326c34aad",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -19264,7 +19304,7 @@
       "text": "10/06/2025 Май характеризовался холодной погодой в начале месяца и очень теплой в конце, с неравномерным распределением осадком по территории области. Средняя месячная температура воздуха составила +7,+11°, что на 1-2° выше нормы. Осадков выпало 20-132 мм (43-203% от нормы). В первой декаде преобладала холодная погода. Температура воздуха составила ночью +6,-5°, в начале декады местами понижалась до -10°; днем +3,+16°. Средняя декадная температура составила +3,+6°, что на 1-4° ниже нормы, на северо-востоке округа около нормы. Осадки распределились неравномерно, выпало 3-18 мм (23-115% от нормы), на северо-востоке и юго-западе округа 15-53 мм (150-312% от нормы). Во второй декаде преобладала контрастная погода. Температура воздуха была ночью 0,+10°, при прояснениях до -4°; днем +7,+19°, 14 мая на юге области повышалась до +24°. Средняя декадная температура воздуха составила +5,+10°, что около нормы. Осадков выпало 1-20 мм, что соответствует 5-120% от нормы, на юге области 23-49 мм (128-288% от нормы). Третья декада характеризовалась очень теплой погодой. Температурный фон составил ночью +7,+15°, в первой пятидневке на северо-востоке и в южных районах области температура понижалась до -1,-2°; днем +24,+30°, в отдельные дни на севере и северо-востоке области +11,+21°. Средняя температура воздуха составила +14,+18°, что выше нормы на 5-7°. Количество осадков выпало меньше обычного в центральных районах 5-13 мм (26-65% от нормы), больше нормы на севере и северо-западе области 18‑47 мм (129‑247% от нормы), а также в Коноше 43 мм (159% от нормы). Из неблагоприятных явлений погоды наблюдались: -ветер (4,5,6,11,14,26,27,30,31 мая), -туманы (13,15,22,23,31 мая), -сильный дождь (5,15,31 мая), -гроза (5,14,25,26,27,28,30,31 мая). С 24 мая местами в Архангельской области установилась «чрезвычайная пожароопасность» (5 класс по региональной шкале - более 3000° по формуле Нестерова). С 26 по 31 мая местами по Архангельской области аномально-жаркая погода с отклонением средней суточной температуры воздуха от климатической нормы на 7 градусов и более в сторону тепла. В период с 6 по 16 мая на территории бассейна реки Ваги были зафиксированы ливневые дожди до 71 мм, что соответствует 2,0-3,0 декадным нормам. В результате этого на реке Ваге наблюдалось два дождевых паводка. Интенсивность подъёма уровней воды составляла 30-50 см за сутки. Максимальные уровни дождевого паводка были ниже максимальных при половодье на 29-89 см. На реке Мезени в связи с перебойным характером снеготаяния отмечалось до четырех пиков половодья. Формирование максимальных уровней на чистой воде на всем протяжении реки отмечалось в период 18-21 мая на отметках ниже нормы на 35-58 см (по г/п Малонисогорская в пределах обычных значений, по г/п Дорогорское ниже нормы на 96 см). Формирование максимальных уровней произошло позже нормы от 4 до 9 дней. На Северной Двине в период прохождения ледохода и половодья наблюдалось три пика (по г/п Усть-Пинега было зафиксировано пять пиков). Максимальные уровни весеннего половодья на реке Северной Двине сформировались в результате выхода паводковой волны с рек Сухоны, Юг и Ваги (вследствие формирования дополнительного подъёма на спаде весеннего половодья), а также половодной волны с реки Вычегды. Максимальные уровни отмечались в период с 18 по 23 мая, что позже нормы от 9 до 18 дней (исключение г/п Демьяново, где максимум сформировался 24 апреля в пределах обычных сроков). На участке г/п Котлас - г/п Телегово уровни были ниже обычных значений на 45-69 см; на участке г/п Абрамково - г/п Березник на отметках ниже нормы на 100-184 см; на участке г/п Звоз – г/п Усть-Пинега ниже на 250-272 см. На территории Архангельской области при прохождении ледохода и половодья отмечалось одно неблагоприятное явление на р. Вычегда – с. Межог. Среднемесячные уровни воды на реке Онеге были ниже нормы на 60-100 см; на реках Ваге, Пинеге, Мезени и Вычегде в пределах обычных значений и ниже до 40 см (по г/п Малонисогорская выше на 38 см); на Северной Двине на участке г/п Демьяново – г/п Котлас ниже на 15-40 см; на участке г/п Телегово - г/п Усть-Пинега ниже нормы на 50-100 см.",
       "published_at": "2025-06-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/17451/",
-      "raw_sha256": "2a697fa4b55b6c5da6b7b98ddc6df720e3088d15ae46f7c6004712d900fd9b03",
+      "raw_sha256": "e6fe405906d82d22bb481bc92c4f112cc1a6c626d339933aa1973d21a4609be7",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -19522,7 +19562,7 @@
       "text": "10/09/2025 Август в Архангельской области характеризовался теплой погодой с неравномерным распределением осадков. Средняя месячная температура воздуха была +14,+16° (выше климатической нормы на 1-3°, на юго-западе области – норма). Осадков выпало 58-182 мм (77-125%, местами 132-276% нормы), в ряде северо-восточных районов 36-51 мм (49-70% нормы). Первая декада августа оказалась жаркой. Температура воздуха была ночью +8,+20°; днем повышалась до +22,+32°, во второй половине декады до +17,+25°. Средняя декадная температура воздуха превысила климатическую норму на 3-6° и составила +18,+21°. Выпало от 25 до 132 мм осадков, что соответствует 132-695% нормы, на севере области 4-30 мм (16-120% нормы). Вторая декада была теплой. Температура воздуха ночью находилась в пределах +5,+15°, 19 и 20 августа минимум достигал +1°; днем воздух прогревался до +17,+28°, в конце декады температурный фон понизился и составил +13,+20°. Средняя декадная температура воздуха оказалась выше климатической нормы на 1-3° (+15,+17°). Осадков выпало 4-24 мм (14-100% нормы), на юге области местами 29-40 мм (143-167% нормы). В третьей декаде преобладала прохладная погода. Температура воздуха была ночью +2,+11°, в начале декады местами наблюдались слабые заморозки; днем +13,+20°. Средняя температура воздуха за декаду составила +10,+12°, что ниже нормы на 1-2°. Выпало от 7 до 41 мм осадков (30-96% нормы, в Онеге, Котласе, Вилегодском 123-164% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (3 августа), - туман (2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 августа), - сильный дождь (4, 5, 6, 7, 8, 9, 18, 25 августа), - гроза (2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 16, 17, 18, 20, 22, 24, 25, 26, 27, 28, 30 августа). Опасные явления: 8 августа в отдельных районах очень сильный дождь; 23 августа местами заморозки до -1°; сохранение по 5 августа аномально жаркой погоды (средняя суточная температура воздуха выше климатической нормы на 7-10°), по 7 августа чрезвычайной пожарной опасности (5 класс по региональной шкале - более 3000° по формуле Нестерова). В результате осадков, выпавших в конце первой декады августа, на реках отмечался рост уровней воды. Максимальная амплитуда уровней воды наблюдалась на реке Пинеге и составила до 260 см. Среднемесячные уровни воды оказались около нормы на реке Ваге; в пределах нормы и ниже до 90 см на реках Онеге, Северной Двине, Вычегде, Мезени (верхнее течение); выше нормы до 25 см на реках Пинеге (за исключением гидрологического поста Согры, где ниже нормы на 25 см) и Мезени (среднее течение).",
       "published_at": "2025-09-10T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/17959/",
-      "raw_sha256": "6a5c62eb816c180b4feb9b6bb3685eab7e10f0e7a27a4ebbbf5af5fd4e5e4c47",
+      "raw_sha256": "90b192154e5ac3dadc80b0c84f610f570d2de31ef02cc6b52af0cd422ee13cbf",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -20147,7 +20187,7 @@
       "text": "15/06/2026 Май в Архангельской области характеризовался теплой погодой с неравномерным распределением осадков по территории. Средняя месячная температура воздуха составила +9,+13°, что на 3-5° выше нормы. Осадков выпало 58-114 мм (118-233% нормы), на юго-западе области 26-65 мм (46-109% нормы). В первой декаде преобладала теплая погода. Температурный фон в ночные часы находился в пределах -4,+11°, днем было +6,+22°. Средняя декадная температура воздуха на 1-2° превысила климатическую норму и составила +4,+10°. Осадков выпало 3-19 мм (21-108% нормы), местами 13-17 мм (131-170% нормы). Вторая декада оказалась теплее обычного на 6-9° с дефицитом осадков на большей части территории. Температура воздуха была ночью +2,+18°, в начале декады местами понижалась до -5°; днем +17,+24°, во второй половине декады повышалась до +30°. Выпало от 1 до 14 мм осадков, что соответствует 5-82% нормы, в Котласе 23 мм (144% нормы), в Красноборске 20 мм (133% нормы). Третья декада характеризовалась теплой и дождливой погодой. Минимум температуры воздуха распределялся от +3 до +16°; максимум – от +12 до +20°, местами до +28°. Средняя температура воздуха составила +11,+15°, что выше нормы на 1-6°. Осадков выпало 27-98 мм (135-467% нормы), в Каргополе 19 мм (95% нормы). Из неблагоприятных явлений погоды наблюдались: - ветер (5, 6, 16, 21, 22, 28, 29 мая), - туманы (2, 3, 4, 13, 14, 16, 21, 22, 23, 25, 26, 27, 28, 29, 31 мая), - дождь (21, 22, 23, 27, 28 мая), - гроза (5, 6, 8, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 мая). Опасные явления: с 15 по 24 мая чрезвычайная пожароопасность (5 класс по региональной шкале – более 3000° по формуле Нестерова); с 14 по 23 мая аномально жаркая погода с отклонением средней суточной температуры воздуха от климатической нормы на 7-15° в сторону тепла. В связи с прохождением циклона 27-28 апреля и выпадением осадков смешанного типа в бассейне реки Ваги возобновился рост уровней воды. Максимумы были зафиксированы в период с 29 апреля по 3 мая на отметках ниже нормы на 191-312 см и превысили максимальные значения предыдущих пиков. С 28 апреля в бассейне реки Онеги начался резкий рост уровней воды и формирование максимальных пиков снего-дождевого паводка. Прохождение максимумов отмечалось на последнем пике в период с 5 по 7 мая на отметках ниже обычных значений на 173-293 см (по г/п Каргополь ниже на 40 см). В результате перебойного снеготаяния на реке Пинеге было зафиксировано до пяти пиков. Прохождение максимальных уровней воды наблюдалось на последнем пике с 7 по 9 мая на отметках ниже обычных на 167-320 см. На реке Мезени максимумы отмечались на последнем пике на отметках ниже нормы на 133-206 см. Максимальные уровни воды на всем протяжении реки Вычегды наблюдались в период с 9 по 12 мая на отметках ниже обычных значений на 130-175 см. На территории Архангельской области максимумы были зафиксированы 12 мая на отметках ниже нормы на 175 см. На Северной Двине максимальные уровни воды были зафиксированы на третьем пике (кроме г/п Усть-Пинега, где максимумы отмечались при прохождении ледохода). Максимальные уровни воды на участке г/п Котлас – г/п Усть-Пинега были ниже нормы на 156-348 см. Среднемесячные уровни воды на реках Онеге, Ваге, Северной Двине и в нижнем течении реки Вычегды были ниже нормы на 90-230 см; на реке Мезени ниже нормы на 50-70 см.",
       "published_at": "2026-06-15T23:59:59+00:00",
       "source_url": "https://www.sevmeteo.ru/weather/gidro/19416/",
-      "raw_sha256": "1c0d329a77b33e5f469c377f84b0c94817b96e89d85519557f4c1fb9fecdfe34",
+      "raw_sha256": "6fe8ed29c8ae8b4c4a99528497d776f493bd26a817d9010e95cfd3ad0bc3e30c",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -21423,7 +21463,7 @@
       "text": "Гидрологическая обстановка на реках Иркутской области по спутниковым данным за 27 ноября – 1 декабря 2026 г. 01.12.2026 По данным спутникового мониторинга на реках Иркутской области наблюдалась спокойная гидрологическая обстановка, продолжалось установление ледостава. По состоянию на 30 ноября на реках области толщина льда составила 10–45 см. На р. Лена в районе сел Орлинга и Подымахино толщина льда выше нормы на 10–19 см, на р. Ока в с. Усть-Када, р. Ия в г. Тулун, р. Лена в с. Коношаново, г. Усть-Кут и с. Марково, р. Киренга в с. Казачинское, р. Нижняя Тунгуска в с. Ербогачен толщина льда около нормы, на р. Иркут в с. Тибельти, р. Ока в с. Ухтуй, р. Бирюса на участке Бирюсинск – Шиткино, р. Топорок, р. Лена в г. Киренск, р. Витим в г. Бодайбо, р. Нижняя Тунгуска в с. Преображенка толщина льда ниже нормы на 5–15 см. На остальных реках отмечались забереги 10–80%, шугоход 10–80%, неполный ледостав. Использованы материалы: ФГБУ «Иркутское УГМС» .",
       "published_at": "2026-12-01T23:59:59+00:00",
       "source_url": "https://www.rcpod.ru/news/2298/",
-      "raw_sha256": "f0480333920595ef3746f67b63ecdf10fafa7f905c30de3b6d29c95fda534867",
+      "raw_sha256": "e8be6f2f037c0b526a0cf202482feca054c2ea9d9aefa232f038c72760d6c376",
       "scope": "river_reach",
       "point_ids": []
     },
@@ -21825,6 +21865,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "e1ada8dd01f59e6a1494c8f4d5043f782cb52562fc6999e690b4c5b93617009a",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "6929ae812f6817dee1c0fbe8a7fea8baae5e335e6f86c8619cb9b27da9d57fbb",
       "fetched_at": "2026-11-12T20:55:38.255076+00:00"
@@ -21893,6 +21938,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "1b356d235ff754e57531f802240e5d71761265e4647cc1b94e6aaf328bf0bba1",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1504&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1b356d235ff754e57531f802240e5d71761265e4647cc1b94e6aaf328bf0bba1",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -22010,6 +22060,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1566&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4b77a5a8393fa501f2bc6d4b6c8a1efe9e9d296478ebaa5e982fd384e0b45ea6",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "282b9e386a47c63882a5b87cca542c1fd90202d1c4c0d3931c38808dc76d2600",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -22123,6 +22178,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "9facf4c7488dfff3838d8ee94ce6fdc2df85f3e3bfe40f1a608b32ff99e850ec",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "48631ad88712e7e308bb23913f73527232566084f808399eceaca1b5d84455a0",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1802&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -22305,6 +22365,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2f3d8187e59bc8ea6495df59a4b2e2db80bee14191d5efcd59dd082763463bf8",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "2b4a821689871d896ed64f6c11b957da5e7f01aed903aa579b9c95898051fb33",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -22440,6 +22505,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "08753f71c6a0f762e82693d2bd84a38be6a5c0fc2bd7bb5792e098ed69d0e736",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -22553,6 +22623,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "66ad585513fc82b62bb87b0605eb1fa1be61b63cc74ffbba21b129de7554a242",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4697141776f9a7a9b7e0d8d2a0c6463fbaa8184b49f4ca044bc7f20ce91bf2f7",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -22670,6 +22745,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dfb3e7bd08c0c76a4988876f9b7199134b50743f2a643caf21b1ee61eeecd919",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "16322f8a4a0eebe431a146cd415ab7c742eb87f698bc8561a2ede47373a54921",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -22783,6 +22863,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "1775a48ed624246d3d457546e226de978a5c4554366be9566161967b80179497",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "2c3124f6fd8e6e4ab48c52e8ec4720fbc9e548f3a5895a9bb64371bf7c5a2c8b",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_info.php?regions=all&type=2&date_time_type=Last&date_loc=2025-02-01+00%3A00&time_offset=0",
@@ -22928,6 +23013,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_info.php?regions=all&type=2&date_time_type=Last&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "da80b91db3d227332a740247cd5b34a432b0841526fcfa4e8389bc22b77b5e7c",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_info.php?regions=all&type=2&date_time_type=Last&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "4dbe071373ae788a1800de3bbe0977f896fcc98886086cbda2979400f064f005",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1018&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -23170,6 +23260,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1500&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "827d37b31dbed53c7bb5facaeff4ee858b81dcc5328c1564fb5c7eb6d6bf57ce",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1504&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "92d16e34b1beb747af061f88ec0fc3b28015a7b1b9bdfcde319c65ae0f3ed6b4",
       "fetched_at": "2026-11-12T20:55:38.255076+00:00"
@@ -23238,6 +23333,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1504&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "129aad6868d008b8aa3c40ec33bd2f2cc0bb6919cd6aa91acf93318a5b6ff016",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1504&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "93163a0aca9b1296bbc9563b0efb64901be230b4b256453331228891db4a2130",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1566&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -23355,6 +23455,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1566&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "dc9f8612a0b2cae27390e34bc85a35973b5cbdb2ab4e3ff5a6a0168d2bcc06a5",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "7e3fb74b20668662abd7f6b8b8d728af10d10d07b347f1f4438e813252c23cc9",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -23468,6 +23573,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "3a61b1fae3d4a27f9dabbb079dfa910c6ece91367be100f586269cd2afa4bfdb",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1801&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "26b9fc68075ef001c64c66523e6889b57f4a41552d80f43dd4cd61bd8fa3c6c6",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1802&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -23650,6 +23760,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=1805&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1e2b00952d6dfc994abdab064f87ce01d93a3e4c9da1a11353e9653d412fbd57",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "089b3335ad99baa365b2fc8f5a63f13e698b67389c3b54ed2eb3c1ace9eb200a",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -23785,6 +23900,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "843243e8f770c9c0defba586e2065363b8576290d9f15318db04a6c947c0d55d",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "351cb5b1443bee6a994c6c5a91f60cce5937c0cea9327fc871b082d9ebe0cffd",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -23898,6 +24018,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "07001379dff67a03237ea37bcc51eca36395359b3ffad97fb36204d708714161",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3219&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "f7f91fbd3f8b9693ca7ef440326b8894e5a0c0202201ede01686505c9d58e9ac",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3414&date_loc=2026-11-12+00%3A00&time_offset=0",
@@ -24015,6 +24140,11 @@
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
     {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3414&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "471c8f580ea92c55c6d1764afecd0c5013bbe7afdd395e8e81e0581dcf4caf2f",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3489&date_loc=2026-11-12+00%3A00&time_offset=0",
       "raw_sha256": "75b172b6f66209238928b3a93d2ec8d99825c51a99822780e6c7b09616759029",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
@@ -24128,6 +24258,11 @@
       "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3489&date_loc=2026-12-16+00%3A00&time_offset=0",
       "raw_sha256": "342e1fd8c422e3388dda429239a1785ff4cd7b6f1496403aff4d1cbb683eb902",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+    },
+    {
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_modal_info.php?station_code=3489&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "765427f30a4fc238da3dfaaafe5944c28e10fc9c632d28453033f1fefb9aa0dd",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://meteoinfo.ru/novosti/22720-gidrologicheskij-obzor-10-noyabrya-2026-g",
@@ -26031,6 +26166,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/",
+      "raw_sha256": "86216d24ad4c6e70da15406cab9c3dfb72ac49393b5026393617e0943794fecc",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/",
       "raw_sha256": "891380d92a80f6ee0b5e88418e3c19e664f137d8c8f216352d87a1f4bd8cd508",
       "fetched_at": "2026-11-12T21:10:09.233286+00:00"
     },
@@ -27341,6 +27481,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2294/",
+      "raw_sha256": "67834ea248663ad5034e27425eae7fa78a397873dee835b4779935510e69151e",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2294/",
       "raw_sha256": "81440af22faff2198195e8e6be63dbba825bfd096c1c464cd6a7d69816a66fb4",
       "fetched_at": "2026-12-11T19:40:37.976654+00:00"
     },
@@ -27423,6 +27568,11 @@
       "url": "https://www.rcpod.ru/news/2297/",
       "raw_sha256": "42cdb668c5b8e236f057556fe1a7cd7f7f9d2e1fa7cefdaf065b35fce737e84b",
       "fetched_at": "2026-12-08T15:01:02.985621+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2297/",
+      "raw_sha256": "69352f61f29fcc406b82b3ff7d57380ca4dfc03a3d7602dd4f120dc98955443f",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2297/",
@@ -27536,6 +27686,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2298/",
+      "raw_sha256": "e8be6f2f037c0b526a0cf202482feca054c2ea9d9aefa232f038c72760d6c376",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2298/",
       "raw_sha256": "e8e8284ac7353584cc3e848d5e96cc0bba031a7b56e1894f6639a92402f3bf7d",
       "fetched_at": "2026-12-04T04:56:01.434693+00:00"
     },
@@ -27611,6 +27766,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2300/",
+      "raw_sha256": "ec805bcc0d26d20c5c74728dec8dd5d2c062f372dbea4dbaee5bce5fe5862349",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2300/",
       "raw_sha256": "f8eafad1ce1538e275c94759726db7bb411d1af1864ca2f561e260d69ef42449",
       "fetched_at": "2026-12-10T18:39:57.367193+00:00"
     },
@@ -27661,6 +27821,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2302/",
+      "raw_sha256": "b4bdea54ee52de26e9777c46f56ebb5a082f69817a5ec30b86a9a16f086d7ed4",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2302/",
       "raw_sha256": "b5452740acfdc5c5163f9519b167b5e2e34c9572ab0f73f3e9341facf3cf329a",
       "fetched_at": "2026-12-16T15:04:00.018489+00:00"
     },
@@ -27703,6 +27868,11 @@
       "url": "https://www.rcpod.ru/news/2304/",
       "raw_sha256": "a8bb87c9afeb857c8f37555c667cbbdb7aba2ce1a7215855ab4cc2f5e18c610e",
       "fetched_at": "2026-12-14T19:19:30.417449+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2304/",
+      "raw_sha256": "afa62b39c0bb48ae112231d931d897ca6b7c2d6cd4b29a6d87cc4688c6e27f8c",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2304/",
@@ -27756,6 +27926,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2305/",
+      "raw_sha256": "ab80f7a04685cf07d373d64f7b426b146473d019eeb45a5344547e2c18f5239c",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2305/",
       "raw_sha256": "bee30a585e5a283427fb7fa9246f28aaa5c631ca271eeb0ce523365f5facc5d5",
       "fetched_at": "2026-12-11T19:40:37.976654+00:00"
     },
@@ -27778,6 +27953,11 @@
       "url": "https://www.rcpod.ru/news/2307/",
       "raw_sha256": "67cf224d88eaf3fe75d7170eff0224ad1943e5b5a56249bbd8591005ddc8df80",
       "fetched_at": "2026-12-10T18:39:57.367193+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2307/",
+      "raw_sha256": "7217718c4c9b22867bb47a145f8f06f6b1101e088a538288f608a0dca08d732f",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2307/",
@@ -27831,6 +28011,11 @@
     },
     {
       "url": "https://www.rcpod.ru/news/2308/",
+      "raw_sha256": "8efe41716c8aafc39ea31c13fe0b9d376e9b211f012b3fe0c08d94a563539997",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2308/",
       "raw_sha256": "ba2dd45a05bf140a391c56532957935874a8ca44218b27a8ecf33a3670276af7",
       "fetched_at": "2026-12-11T19:40:37.976654+00:00"
     },
@@ -27848,6 +28033,11 @@
       "url": "https://www.rcpod.ru/news/2310/",
       "raw_sha256": "10b60036e8836428f210a6d2fbc05b5852cc5bfca8b5126e8d032f59a8e445fe",
       "fetched_at": "2026-12-13T17:26:05.346190+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2310/",
+      "raw_sha256": "2beb269d844492050538dc21da39544b96f9d7e81a0fe576767f78adec1ca129",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2310/",
@@ -27878,6 +28068,11 @@
       "url": "https://www.rcpod.ru/news/2312/",
       "raw_sha256": "62616a49cb75a8b68e0de6b34aa28f3ff8aef3dd1d428df7492b9bfed0bdd72b",
       "fetched_at": "2026-12-15T23:00:06.496736+00:00"
+    },
+    {
+      "url": "https://www.rcpod.ru/news/2312/",
+      "raw_sha256": "b785d4e47fe874cf8df888abea8002c074ecf7bf3007d1d856d789aca730c5e3",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.rcpod.ru/news/2312/",
@@ -27998,6 +28193,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/",
       "raw_sha256": "731d28f493ee48f0308155bea80b7c275fd546fd399a48352b1ab57f3e066531",
       "fetched_at": "2026-12-07T12:22:42.143030+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/",
+      "raw_sha256": "73b6b7560f766929ab6b046df91538d4cba5ae30f7aaa25a606b19dabb135608",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/",
@@ -28781,6 +28981,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/17054/",
+      "raw_sha256": "b444ab9e61a5c50e23eaf77fe9d95d0bfe17d1b461d17e563bf7785f6d7cec4b",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/17054/",
       "raw_sha256": "b738961bb89cfb46a4c8916b7d8dc420cefecf2ed2fe6864fd4f4433a1fa5944",
       "fetched_at": "2026-12-13T17:26:05.346190+00:00"
     },
@@ -28981,6 +29186,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/17451/",
+      "raw_sha256": "e6fe405906d82d22bb481bc92c4f112cc1a6c626d339933aa1973d21a4609be7",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/17451/",
       "raw_sha256": "ebb6957d3f63de6b5e2a221c1cc2076a194a2434262c08f139d8ad7a8695729f",
       "fetched_at": "2026-11-13T11:21:41.767379+00:00"
     },
@@ -29126,6 +29336,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/17602/",
+      "raw_sha256": "b2b560d756586f76557537b4d6eb1bb57d104b9715d2af0d2a1d4787f7f9b2a7",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/17602/",
       "raw_sha256": "b87457271d2815e9edb1fcc6f0ec408f90ec20123a4b8eed970d35cfe3a2d8c8",
       "fetched_at": "2026-12-11T19:40:37.976654+00:00"
     },
@@ -29263,6 +29478,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/17863/",
       "raw_sha256": "7be2db2c9a372ad91df50674fc283d5f83b9fdef87c36234b2c70edc83962d9f",
       "fetched_at": "2026-11-22T10:49:15.375277+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/17863/",
+      "raw_sha256": "8db1038c8f17b40b65d57c53f4c17d8c0f9f7a010ae7ede21822f50bd4bc208d",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/17863/",
@@ -29441,6 +29661,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/17959/",
+      "raw_sha256": "90b192154e5ac3dadc80b0c84f610f570d2de31ef02cc6b52af0cd422ee13cbf",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/17959/",
       "raw_sha256": "93c7b1f909e8f0eea8823e8f24c51de8aa59946e33625e9d96b091f80f2fec69",
       "fetched_at": "2026-11-15T10:56:24.016419+00:00"
     },
@@ -29593,6 +29818,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/18207/",
       "raw_sha256": "82c25688f86b2284571960b358cc7f10f1ab7e21a3a9d73a022520b9ff06031a",
       "fetched_at": "2026-12-08T15:01:02.985621+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18207/",
+      "raw_sha256": "85917667c612a58c2d39fca767f94e10e224fa0de312c37360a496f326c34aad",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18207/",
@@ -29771,6 +30001,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18339/",
+      "raw_sha256": "dbe37a42b772c051ced610ea62605ea945dfdea8a5a1a573fc1f8566024b1046",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18339/",
       "raw_sha256": "e2df2eb34e7280e1d7a241dd04a69f9ae7856035681aec2fb8929621886acf4b",
       "fetched_at": "2026-11-22T10:49:15.375277+00:00"
     },
@@ -29868,6 +30103,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/18347/",
       "raw_sha256": "6ca2ae5561fe9c9031bc2d04fa37d0c034f4aa258520e45fe0669ba3c7ca3731",
       "fetched_at": "2026-11-19T12:23:30.801107+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18347/",
+      "raw_sha256": "7f5b5b762dfbc1702a9f4401a7d15488aa29f2cd35f513956cc2b129116c650d",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18347/",
@@ -30051,6 +30291,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18494/",
+      "raw_sha256": "832be8aab5129bbc6dc8159ee8ab7f36ac2669883061edea48cd309b6c5c6ff0",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18494/",
       "raw_sha256": "88c3f3e3b372cf114756c263555b6e0220547bbc382aa4220fc0d3178cf26ce7",
       "fetched_at": "2026-11-12T21:18:17.546207+00:00"
     },
@@ -30133,6 +30378,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/18627/",
       "raw_sha256": "1f03497fe0ae8186c97bd0e9c944e79405243dfb942186dfc0eb913a417a227d",
       "fetched_at": "2026-11-28T12:37:42.434407+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18627/",
+      "raw_sha256": "27743b55f757f329a8084690a029e69e9d60d7f91f556c11bfeb14a4b7c8a558",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18627/",
@@ -30283,6 +30533,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/18845/",
       "raw_sha256": "1a714692113303c6079551de516441851fba575392053511265c8357a3fb1890",
       "fetched_at": "2026-12-05T11:19:16.920885+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/18845/",
+      "raw_sha256": "1fbadd96e3d3668d74a8881b1d1e1d76216f5d35b4296f03cc350a160ec230e1",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/18845/",
@@ -30438,6 +30693,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/19018/",
       "raw_sha256": "2f835d150847fd720184413312f4707cc49c255e0213e14ec431ee52fb1283bf",
       "fetched_at": "2026-11-28T12:37:42.434407+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19018/",
+      "raw_sha256": "33329fc0251f3594fc849b3d350f0794166f9a3b346ff38abdfd981e205e7af5",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19018/",
@@ -30701,6 +30961,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19244/",
+      "raw_sha256": "d5ca09ab4bd02df13afb043bb92095d2090eabb028bc9c50430fb9a72e4788c2",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19244/",
       "raw_sha256": "d898fe5122789a73d482ca40acf952b371b3ad205da6145604e49eb9f0d02903",
       "fetched_at": "2026-11-22T10:49:15.375277+00:00"
     },
@@ -30803,6 +31068,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/19416/",
       "raw_sha256": "6b6b34e5b2206513509543c7775ae90e9f34c09f92af9202e8542adf30a088b0",
       "fetched_at": "2026-11-13T11:21:41.767379+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19416/",
+      "raw_sha256": "6fe8ed29c8ae8b4c4a99528497d776f493bd26a817d9010e95cfd3ad0bc3e30c",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19416/",
@@ -31001,6 +31271,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19573/",
+      "raw_sha256": "d2a569fc357f736bfb545cf468f4f6a685fe26ac52867e6173eab600fc0902a5",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19573/",
       "raw_sha256": "d2afe3f394391b78935d482d5e5fd07cb008dca72ed3f9f0ac273d51f9bfe728",
       "fetched_at": "2026-12-05T11:19:16.920885+00:00"
     },
@@ -31163,6 +31438,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/19801/",
       "raw_sha256": "c2d6051cb55ee4fe4c10185e26b4910fe4425c11f793012bb650bb0b29916704",
       "fetched_at": "2026-11-29T11:54:25.430221+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19801/",
+      "raw_sha256": "d433b6cf1fe7fe8b475043fc6d26a1a8ffe2483c41f59f99256dfba0dabd5198",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19801/",
@@ -31336,6 +31616,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/19904/",
+      "raw_sha256": "eec10711f2a63e462371248f152d011bafbb80a94946d55cb4e91fe433d41f0e",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/19904/",
       "raw_sha256": "f1920123c34c9ed7d49501363bf7afd66aa5265bbfd8ab6758bdd563dc347aba",
       "fetched_at": "2026-11-28T12:37:42.434407+00:00"
     },
@@ -31413,6 +31698,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/20109/",
       "raw_sha256": "59e0d167f5d87b768288ccc7529a27519e07267e903e0d3aae3ff8ebcf35ff24",
       "fetched_at": "2026-12-07T12:22:42.143030+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/20109/",
+      "raw_sha256": "62eeec9df692f8276badc903ef3a789093f07495d902c7047f856c2a1160b713",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/20109/",
@@ -31581,6 +31871,11 @@
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/20262/",
+      "raw_sha256": "943a1dba25d0e04648043e93857fe51c6649f4b8fb3857e320d97a0a4981f3cb",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/20262/",
       "raw_sha256": "948aa278df87788e911207e0877746c90e924adbe704428abd83988e7521271b",
       "fetched_at": "2026-12-08T15:01:02.985621+00:00"
     },
@@ -31658,6 +31953,11 @@
       "url": "https://www.sevmeteo.ru/weather/gidro/20428/",
       "raw_sha256": "0a6c046427f9ab5f7c620c6893123a4c0b79590ab6a0f65bfa5cf415747777eb",
       "fetched_at": "2026-12-11T19:40:37.976654+00:00"
+    },
+    {
+      "url": "https://www.sevmeteo.ru/weather/gidro/20428/",
+      "raw_sha256": "1eb10f7a129aa0e523afb087146b55f3a09e826e251e60935138659976aa1d8b",
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://www.sevmeteo.ru/weather/gidro/20428/",
@@ -32462,7 +32762,7 @@
     {
       "url": "https://ykuthydromet.ru/reki/",
       "raw_sha256": "7a45c1548b421971453b3444ad3ef22addb57818174c9630e2e14d1313b48032",
-      "fetched_at": "2026-12-16T15:04:00.018489+00:00"
+      "fetched_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "url": "https://ykuthydromet.ru/reki/",
@@ -32534,7 +32834,7 @@
     {
       "source": "meteo_dv",
       "status": "ok",
-      "checked_at": "2026-12-16T15:04:00.018489+00:00",
+      "checked_at": "2026-12-17T09:39:13.721301+00:00",
       "url": "https://meteo-dv.ru/hydro_dfo/",
       "matched_posts": 9
     },
@@ -32542,7 +32842,7 @@
       "source": "yakutia_bulletins",
       "status": "ok",
       "url": "https://ykuthydromet.ru/reki/",
-      "checked_at": "2026-12-16T15:04:00.018489+00:00"
+      "checked_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "source": "www.meteorf.gov.ru",
@@ -32560,13 +32860,13 @@
       "source": "www.rcpod.ru",
       "status": "ok",
       "url": "https://www.rcpod.ru/news/",
-      "checked_at": "2026-12-16T15:04:00.018489+00:00"
+      "checked_at": "2026-12-17T09:39:13.721301+00:00"
     },
     {
       "source": "www.sevmeteo.ru",
       "status": "ok",
       "url": "https://www.sevmeteo.ru/weather/gidro/",
-      "checked_at": "2026-12-16T15:04:00.018489+00:00"
+      "checked_at": "2026-12-17T09:39:13.721301+00:00"
     }
   ],
   "policies": {

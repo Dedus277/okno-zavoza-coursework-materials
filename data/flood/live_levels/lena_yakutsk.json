@@ -26,8 +26,8 @@
     },
     "type": "Feature"
   },
-  "checked_at": "2026-12-16T15:04:33.729446+00:00",
-  "last_success_at": "2026-12-16T15:04:33.729446+00:00",
+  "checked_at": "2026-12-17T09:39:48.886322+00:00",
+  "last_success_at": "2026-12-17T09:39:48.886322+00:00",
   "records": [
     {
       "id": "d6bedfbb7697e2d21d3199ab",
@@ -893,8 +893,8 @@
       "available_at": "2026-12-10T18:40:27.624552+00:00",
       "first_seen_at": "2026-12-10T18:40:27.624552+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -907,8 +907,8 @@
       "available_at": "2026-12-11T19:41:30.432038+00:00",
       "first_seen_at": "2026-12-11T19:41:30.432038+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -921,8 +921,8 @@
       "available_at": "2026-12-15T23:00:48.901577+00:00",
       "first_seen_at": "2026-12-15T23:00:48.901577+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -935,8 +935,8 @@
       "available_at": "2026-12-15T23:00:48.901577+00:00",
       "first_seen_at": "2026-12-15T23:00:48.901577+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -949,8 +949,8 @@
       "available_at": "2026-12-14T19:20:07.041507+00:00",
       "first_seen_at": "2026-12-14T19:20:07.041507+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -963,8 +963,8 @@
       "available_at": "2026-12-15T23:00:48.901577+00:00",
       "first_seen_at": "2026-12-15T23:00:48.901577+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     },
     {
@@ -977,8 +977,22 @@
       "available_at": "2026-12-16T15:04:32.846164+00:00",
       "first_seen_at": "2026-12-16T15:04:32.846164+00:00",
       "source": "meteo_dv",
-      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
+      "units": "cm above gauge zero"
+    },
+    {
+      "id": "9a9b52f0ad18070b52091688",
+      "pid": "lena_yakutsk",
+      "station_code": "3045",
+      "value_cm": -44.0,
+      "observed_at": "2026-12-16T23:00:00+00:00",
+      "observation_precision": "instant",
+      "available_at": "2026-12-17T09:39:48.152732+00:00",
+      "first_seen_at": "2026-12-17T09:39:48.152732+00:00",
+      "source": "meteo_dv",
+      "source_url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
       "units": "cm above gauge zero"
     }
   ],
@@ -987,11 +1001,11 @@
       "source": "meteo_dv",
       "state": "ok",
       "records": 8,
-      "raw_sha256": "e5f6c665583398239afe0226d5f9012ae97657a5f588a9ac977c6621483c1bec",
-      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-16+00%3A00&time_offset=0",
+      "raw_sha256": "1ea8e80f4278b0ebaf090cb592b3f410693f9efb0b17e18cff8df329b0be2d6b",
+      "url": "https://meteo-dv.ru/hydro_dfo/cgi/get_hydro_graph.php?station_code=3045&date_loc=2026-12-17+00%3A00&time_offset=0",
       "request": {
         "station_code": "3045",
-        "date_loc": "2026-12-16 00:00",
+        "date_loc": "2026-12-17 00:00",
         "time_offset": 0
       }
     },
@@ -999,12 +1013,12 @@
       "source": "level_satellite",
       "state": "no_data",
       "records": 0,
-      "raw_sha256": "48544b2204cef46efa118addfa553970f55bd6bb1d0f19acad9b89f783fe310d",
+      "raw_sha256": "34bc83ef5dc14f23f43c2e506cfe7bbc3dda8283b61c3ef4e23d25ba07f8d8e3",
       "url": "https://level-satellite.ru/api/series",
       "request": {
         "post_code": "3045",
-        "date_from": "2026-11-01",
-        "date_to": "2026-12-16"
+        "date_from": "2026-11-02",
+        "date_to": "2026-12-17"
       }
     }
   ]
