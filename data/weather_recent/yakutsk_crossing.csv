@@ -1,31 +1,31 @@
 point_id,date,temperature_2m_mean,temperature_2m_min,temperature_2m_max,snowfall_sum,precipitation_sum,is_forecast,source,fetched
-yakutsk_crossing,2026-12-06,-31.1,-34.8,-28.1,1.68,2.4,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-07,-35.1,-38.3,-33.2,0.49,0.7,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-08,-36.9,-39.5,-34.5,0.84,1.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-09,-36.8,-38.3,-35.8,0.28,0.4,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-10,-41.0,-43.7,-37.5,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-11,-44.0,-45.1,-42.3,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-12,-44.5,-45.5,-43.2,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-13,-42.6,-43.9,-40.9,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-14,-39.3,-43.6,-35.7,0.28,0.4,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-15,-34.2,-37.4,-28.1,1.26,1.8,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-16,-30.9,-35.5,-26.4,0.56,0.8,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-17,-33.5,-35.4,-31.1,0.35,0.5,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-18,-38.4,-42.2,-34.7,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-19,-45.1,-48.3,-42.2,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-20,-49.7,-50.8,-48.3,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-20
-yakutsk_crossing,2026-12-21,-50.3,-51.0,-49.2,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-22,-49.3,-50.9,-45.0,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-23,-46.0,-47.6,-44.5,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-24,-44.0,-47.3,-39.1,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-25,-40.2,-42.5,-38.6,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-26,-41.3,-43.2,-37.7,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-27,-38.8,-41.5,-37.7,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-28,-42.0,-43.7,-40.6,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-29,-42.8,-43.8,-41.6,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-30,-40.6,-42.2,-38.5,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2026-12-31,-40.4,-41.8,-38.5,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2027-01-01,-38.4,-40.9,-35.1,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2027-01-02,-34.0,-37.1,-32.5,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2027-01-03,-36.4,-37.6,-32.7,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
-yakutsk_crossing,2027-01-04,-37.8,-43.0,-34.3,0.0,0.0,True,Open-Meteo прогноз,2026-12-20
+yakutsk_crossing,2026-12-07,-35.1,-38.3,-33.2,0.49,0.7,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-08,-36.9,-39.5,-34.5,0.84,1.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-09,-36.8,-38.3,-35.8,0.28,0.4,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-10,-41.0,-43.7,-37.5,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-11,-44.0,-45.1,-42.3,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-12,-44.5,-45.5,-43.2,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-13,-42.6,-43.9,-40.9,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-14,-39.3,-43.6,-35.7,0.28,0.4,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-15,-34.2,-37.4,-28.1,1.26,1.8,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-16,-30.9,-35.5,-26.4,0.56,0.8,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-17,-33.5,-35.4,-31.1,0.35,0.5,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-18,-38.4,-42.2,-34.7,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-19,-45.1,-48.3,-42.2,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-20,-49.8,-51.3,-48.3,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-21,-51.3,-52.0,-50.7,0.0,0.0,False,Open-Meteo оперативный анализ,2026-12-21
+yakutsk_crossing,2026-12-22,-49.2,-51.7,-45.6,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-23,-47.4,-48.1,-45.9,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-24,-44.0,-47.7,-39.3,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-25,-39.0,-42.5,-37.6,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-26,-43.2,-44.4,-42.4,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-27,-44.9,-45.7,-44.3,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-28,-45.2,-45.9,-44.4,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-29,-43.5,-45.2,-39.2,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-30,-39.7,-41.9,-38.7,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2026-12-31,-41.1,-41.9,-39.9,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2027-01-01,-40.9,-42.6,-39.5,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2027-01-02,-41.0,-42.6,-39.1,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2027-01-03,-39.9,-41.1,-38.3,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2027-01-04,-39.9,-42.4,-37.2,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
+yakutsk_crossing,2027-01-05,-41.9,-48.1,-37.0,0.0,0.0,True,Open-Meteo прогноз,2026-12-21
